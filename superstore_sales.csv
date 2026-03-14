@@ -1,0 +1,2001 @@
+Order ID,Order Date,Ship Mode,Segment,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+ORD-2021-100000,2022-10-16,Same Day,Corporate,West,Furniture,Sofas,1069.4,3,0.2,51.47
+ORD-2021-100001,2023-07-01,Standard Class,Home Office,West,Technology,Monitors,450.32,1,0.1,95.08
+ORD-2021-100002,2021-02-21,First Class,Consumer,East,Furniture,Office Chairs,2108.35,3,0.2,218.95
+ORD-2021-100003,2022-10-28,Second Class,Consumer,Central,Furniture,Tables,461.64,3,0.3,19.32
+ORD-2021-100004,2021-09-21,Second Class,Consumer,West,Office Supplies,Binders,1002.9,12,0.0,249.76
+ORD-2021-100005,2022-07-24,Same Day,Consumer,Central,Furniture,Desks,845.28,2,0.2,37.52
+ORD-2021-100006,2021-04-07,First Class,Home Office,Central,Office Supplies,Staples,176.24,8,0.2,56.2
+ORD-2021-100007,2021-10-30,Same Day,Corporate,South,Office Supplies,Paper,355.55,13,0.3,58.63
+ORD-2021-100008,2023-05-16,First Class,Corporate,West,Furniture,Bookcases,1153.77,2,0.0,104.05
+ORD-2021-100009,2021-12-07,First Class,Consumer,East,Office Supplies,Staples,127.19,3,0.0,34.12
+ORD-2021-100010,2023-03-02,First Class,Home Office,South,Furniture,Sofas,492.31,2,0.1,53.73
+ORD-2021-100011,2022-11-28,First Class,Consumer,West,Technology,Tablets,1203.64,2,0.1,150.55
+ORD-2021-100012,2023-01-31,Second Class,Corporate,South,Office Supplies,Staples,956.28,10,0.1,298.0
+ORD-2021-100013,2022-08-14,Standard Class,Home Office,West,Furniture,Tables,2077.88,4,0.3,186.76
+ORD-2021-100014,2021-01-08,Second Class,Home Office,South,Technology,Laptops,893.46,1,0.1,167.32
+ORD-2021-100015,2023-02-09,First Class,Consumer,East,Furniture,Bookcases,378.18,1,0.0,28.57
+ORD-2021-100016,2021-10-20,Standard Class,Home Office,West,Furniture,Office Chairs,3523.3,4,0.0,166.32
+ORD-2021-100017,2022-08-29,Second Class,Consumer,East,Office Supplies,Paper,804.76,11,0.0,180.21
+ORD-2021-100018,2023-06-13,Standard Class,Consumer,South,Furniture,Tables,734.64,1,0.0,62.38
+ORD-2021-100019,2022-07-15,Same Day,Consumer,Central,Office Supplies,Staples,195.6,7,0.1,36.16
+ORD-2021-100020,2021-08-17,Second Class,Corporate,Central,Furniture,Office Chairs,943.18,2,0.1,71.79
+ORD-2021-100021,2021-04-12,Standard Class,Consumer,East,Office Supplies,Staples,540.9,5,0.0,176.62
+ORD-2021-100022,2023-08-31,Same Day,Consumer,South,Furniture,Bookcases,622.21,1,0.2,38.97
+ORD-2021-100023,2021-06-26,Standard Class,Consumer,Central,Office Supplies,Binders,204.31,3,0.0,57.29
+ORD-2021-100024,2023-03-26,Second Class,Consumer,West,Technology,Keyboards,1205.6,1,0.1,238.3
+ORD-2021-100025,2022-04-21,Standard Class,Home Office,East,Furniture,Sofas,367.06,1,0.0,44.33
+ORD-2021-100026,2021-02-17,First Class,Corporate,East,Technology,Monitors,2507.41,2,0.3,681.28
+ORD-2021-100027,2023-11-25,Same Day,Consumer,South,Office Supplies,Envelopes,115.82,1,0.0,19.12
+ORD-2021-100028,2023-10-23,First Class,Corporate,West,Office Supplies,Pens,680.35,8,0.0,111.63
+ORD-2021-100029,2021-12-20,Standard Class,Consumer,West,Office Supplies,Paper,923.37,9,0.0,268.24
+ORD-2021-100030,2023-09-27,Same Day,Home Office,South,Furniture,Desks,499.3,1,0.0,63.86
+ORD-2021-100031,2022-09-26,Standard Class,Consumer,South,Office Supplies,Staples,947.76,19,0.1,230.42
+ORD-2021-100032,2023-06-20,Same Day,Consumer,West,Office Supplies,Paper,185.69,5,0.2,47.25
+ORD-2021-100033,2022-03-27,Same Day,Consumer,South,Office Supplies,Staples,478.49,8,0.3,141.26
+ORD-2021-100034,2022-04-26,First Class,Consumer,Central,Office Supplies,Pens,70.11,5,0.0,13.1
+ORD-2021-100035,2022-04-30,Standard Class,Home Office,West,Office Supplies,Envelopes,364.85,16,0.3,68.07
+ORD-2021-100036,2021-09-29,Same Day,Consumer,Central,Office Supplies,Envelopes,229.68,5,0.0,39.97
+ORD-2021-100037,2021-07-11,Standard Class,Home Office,East,Technology,Laptops,356.63,2,0.0,67.22
+ORD-2021-100038,2022-11-27,Same Day,Corporate,East,Furniture,Sofas,246.01,3,0.3,10.37
+ORD-2021-100039,2023-10-31,Standard Class,Corporate,Central,Office Supplies,Envelopes,1226.76,12,0.1,279.25
+ORD-2021-100040,2023-11-19,Second Class,Consumer,South,Office Supplies,Pens,1309.38,12,0.0,268.15
+ORD-2021-100041,2022-12-20,Standard Class,Consumer,Central,Technology,Monitors,1257.45,2,0.2,131.01
+ORD-2021-100042,2023-08-19,Standard Class,Corporate,Central,Furniture,Desks,614.48,1,0.1,107.82
+ORD-2021-100043,2022-02-12,First Class,Consumer,South,Office Supplies,Pens,424.29,5,0.1,83.89
+ORD-2021-100044,2022-06-28,Same Day,Corporate,East,Office Supplies,Binders,647.48,13,0.0,213.09
+ORD-2021-100045,2023-11-07,Standard Class,Consumer,West,Office Supplies,Pens,2172.08,19,0.0,539.99
+ORD-2021-100046,2023-11-03,First Class,Consumer,East,Furniture,Office Chairs,2161.99,3,0.0,114.09
+ORD-2021-100047,2022-01-20,Standard Class,Home Office,East,Office Supplies,Paper,177.24,12,0.2,50.98
+ORD-2021-100048,2023-09-04,Same Day,Consumer,West,Technology,Keyboards,274.33,1,0.3,31.62
+ORD-2021-100049,2022-10-11,First Class,Home Office,West,Office Supplies,Staples,774.2,19,0.1,236.46
+ORD-2021-100050,2021-01-13,First Class,Consumer,West,Technology,Monitors,1477.26,2,0.2,344.76
+ORD-2021-100051,2022-03-15,Same Day,Consumer,Central,Office Supplies,Binders,41.96,1,0.3,8.17
+ORD-2021-100052,2022-08-01,Standard Class,Home Office,West,Office Supplies,Envelopes,536.36,5,0.1,107.59
+ORD-2021-100053,2023-12-27,Same Day,Consumer,West,Furniture,Office Chairs,1954.44,3,0.0,324.75
+ORD-2021-100054,2021-07-05,Same Day,Consumer,West,Office Supplies,Staples,571.59,8,0.1,126.13
+ORD-2021-100055,2022-08-11,Standard Class,Corporate,South,Furniture,Tables,1335.25,4,0.0,166.09
+ORD-2021-100056,2022-09-29,Standard Class,Consumer,South,Office Supplies,Envelopes,885.64,10,0.2,298.06
+ORD-2021-100057,2023-12-15,First Class,Consumer,Central,Technology,Laptops,1080.27,2,0.3,182.09
+ORD-2021-100058,2021-10-27,Standard Class,Consumer,East,Office Supplies,Binders,62.01,6,0.1,17.88
+ORD-2021-100059,2023-04-10,Standard Class,Corporate,East,Office Supplies,Envelopes,678.34,14,0.0,129.57
+ORD-2021-100060,2022-01-28,Second Class,Corporate,Central,Office Supplies,Binders,28.89,2,0.2,7.09
+ORD-2021-100061,2022-03-18,Second Class,Home Office,East,Office Supplies,Staples,244.94,15,0.2,57.34
+ORD-2021-100062,2023-12-10,First Class,Corporate,South,Office Supplies,Pens,1348.74,18,0.0,308.12
+ORD-2021-100063,2022-03-11,Second Class,Corporate,East,Office Supplies,Binders,1163.41,19,0.2,336.84
+ORD-2021-100064,2021-02-20,Same Day,Consumer,Central,Office Supplies,Paper,137.51,2,0.1,29.67
+ORD-2021-100065,2022-03-15,First Class,Corporate,East,Furniture,Office Chairs,2608.35,4,0.0,170.75
+ORD-2021-100066,2021-07-30,Second Class,Consumer,Central,Office Supplies,Pens,48.5,5,0.0,10.62
+ORD-2021-100067,2023-09-07,Standard Class,Consumer,East,Technology,Laptops,724.87,2,0.0,162.57
+ORD-2021-100068,2021-10-31,First Class,Consumer,South,Furniture,Bookcases,518.76,1,0.3,64.13
+ORD-2021-100069,2023-02-28,First Class,Corporate,Central,Furniture,Desks,314.69,3,0.2,23.71
+ORD-2021-100070,2022-05-05,Same Day,Consumer,East,Office Supplies,Pens,795.01,15,0.2,135.93
+ORD-2021-100071,2022-08-10,First Class,Consumer,South,Technology,Laptops,481.33,1,0.1,99.56
+ORD-2021-100072,2022-10-05,Standard Class,Corporate,West,Office Supplies,Paper,1542.33,17,0.0,405.47
+ORD-2021-100073,2022-06-30,Second Class,Consumer,Central,Furniture,Desks,350.89,1,0.0,25.69
+ORD-2021-100074,2023-06-02,Same Day,Consumer,South,Furniture,Tables,113.07,1,0.1,5.79
+ORD-2021-100075,2021-01-06,First Class,Home Office,East,Office Supplies,Paper,491.96,6,0.3,139.58
+ORD-2021-100076,2021-07-24,Same Day,Corporate,West,Furniture,Desks,829.0,3,0.2,56.31
+ORD-2021-100077,2022-07-09,Second Class,Consumer,Central,Technology,Smartphones,1687.82,1,0.0,330.59
+ORD-2021-100078,2021-12-19,Standard Class,Home Office,West,Furniture,Sofas,744.1,1,0.0,44.23
+ORD-2021-100079,2023-06-29,Second Class,Home Office,East,Office Supplies,Pens,1136.59,14,0.3,382.56
+ORD-2021-100080,2021-02-22,Second Class,Corporate,South,Technology,Monitors,4318.5,3,0.0,1050.04
+ORD-2021-100081,2022-07-27,Same Day,Corporate,South,Office Supplies,Envelopes,541.31,13,0.1,144.89
+ORD-2021-100082,2022-04-26,Second Class,Corporate,Central,Furniture,Bookcases,553.54,1,0.0,91.85
+ORD-2021-100083,2021-12-31,Standard Class,Consumer,East,Technology,Monitors,2168.65,2,0.2,271.23
+ORD-2021-100084,2021-12-08,Second Class,Consumer,Central,Furniture,Bookcases,851.28,3,0.0,51.11
+ORD-2021-100085,2022-08-11,Standard Class,Consumer,Central,Office Supplies,Pens,631.34,13,0.0,110.8
+ORD-2021-100086,2023-02-28,First Class,Corporate,West,Furniture,Sofas,1453.78,3,0.2,173.25
+ORD-2021-100087,2021-09-06,Standard Class,Consumer,South,Furniture,Bookcases,854.7,2,0.0,147.54
+ORD-2021-100088,2023-08-13,Second Class,Consumer,Central,Technology,Smartphones,1350.4,1,0.2,359.27
+ORD-2021-100089,2021-04-25,Standard Class,Consumer,West,Office Supplies,Paper,1118.16,11,0.0,268.55
+ORD-2021-100090,2023-08-11,Standard Class,Home Office,West,Technology,Tablets,3018.25,3,0.0,518.6
+ORD-2021-100091,2022-03-12,First Class,Consumer,West,Technology,Laptops,3110.11,3,0.0,827.7
+ORD-2021-100092,2023-09-27,Standard Class,Consumer,East,Office Supplies,Binders,234.82,7,0.0,43.0
+ORD-2021-100093,2022-12-28,Second Class,Consumer,Central,Furniture,Bookcases,813.56,4,0.1,84.82
+ORD-2021-100094,2021-12-06,Same Day,Consumer,West,Technology,Keyboards,1933.38,3,0.2,266.39
+ORD-2021-100095,2022-09-11,Second Class,Consumer,West,Furniture,Office Chairs,240.99,2,0.1,33.73
+ORD-2021-100096,2021-04-23,Second Class,Corporate,East,Furniture,Desks,1062.53,3,0.0,183.24
+ORD-2021-100097,2021-06-20,Same Day,Consumer,East,Office Supplies,Paper,698.69,8,0.0,108.59
+ORD-2021-100098,2022-09-16,Same Day,Consumer,Central,Technology,Keyboards,3874.34,3,0.2,890.12
+ORD-2021-100099,2021-06-04,Standard Class,Home Office,South,Office Supplies,Pens,744.99,16,0.1,124.7
+ORD-2021-100100,2022-12-06,Second Class,Home Office,West,Technology,Monitors,1311.51,1,0.0,324.13
+ORD-2021-100101,2022-11-15,Same Day,Consumer,Central,Office Supplies,Pens,468.74,9,0.0,111.2
+ORD-2021-100102,2022-06-18,Standard Class,Home Office,West,Office Supplies,Staples,1650.46,17,0.1,407.59
+ORD-2021-100103,2022-12-08,First Class,Consumer,East,Furniture,Sofas,851.59,2,0.0,96.74
+ORD-2021-100104,2022-06-30,First Class,Corporate,East,Office Supplies,Paper,50.9,5,0.2,14.27
+ORD-2021-100105,2023-03-13,Standard Class,Consumer,West,Technology,Keyboards,563.71,1,0.0,123.85
+ORD-2021-100106,2021-02-21,First Class,Consumer,East,Office Supplies,Envelopes,265.35,11,0.0,49.59
+ORD-2021-100107,2023-09-30,Same Day,Consumer,South,Technology,Keyboards,4021.59,3,0.0,1089.35
+ORD-2021-100108,2022-08-15,First Class,Consumer,East,Office Supplies,Envelopes,181.96,11,0.3,58.1
+ORD-2021-100109,2022-01-20,First Class,Consumer,East,Furniture,Desks,418.49,1,0.0,57.07
+ORD-2021-100110,2021-10-25,Standard Class,Corporate,Central,Technology,Smartphones,2697.31,3,0.2,422.47
+ORD-2021-100111,2021-04-05,First Class,Corporate,Central,Technology,Smartphones,4154.36,3,0.2,962.98
+ORD-2021-100112,2023-01-30,Standard Class,Corporate,South,Office Supplies,Binders,147.6,15,0.1,23.44
+ORD-2021-100113,2021-05-12,First Class,Consumer,East,Technology,Keyboards,2848.0,3,0.3,758.68
+ORD-2021-100114,2023-06-27,First Class,Consumer,South,Office Supplies,Staples,27.77,3,0.0,7.28
+ORD-2021-100115,2021-12-12,Second Class,Consumer,Central,Office Supplies,Paper,697.23,13,0.2,191.86
+ORD-2021-100116,2021-01-24,First Class,Home Office,West,Office Supplies,Paper,960.88,13,0.3,217.92
+ORD-2021-100117,2021-02-11,Second Class,Consumer,West,Office Supplies,Staples,673.96,16,0.3,218.86
+ORD-2021-100118,2021-05-01,Standard Class,Consumer,Central,Technology,Tablets,1176.2,2,0.2,298.18
+ORD-2021-100119,2021-04-30,First Class,Consumer,South,Technology,Laptops,1910.86,3,0.2,517.83
+ORD-2021-100120,2023-03-25,Standard Class,Home Office,South,Office Supplies,Pens,89.81,8,0.1,30.4
+ORD-2021-100121,2021-02-10,First Class,Consumer,West,Office Supplies,Paper,621.46,6,0.1,192.75
+ORD-2021-100122,2021-10-12,Same Day,Corporate,Central,Office Supplies,Pens,1156.56,18,0.0,334.48
+ORD-2021-100123,2022-10-12,First Class,Corporate,West,Furniture,Sofas,1111.34,2,0.0,115.62
+ORD-2021-100124,2021-02-08,Same Day,Home Office,West,Technology,Laptops,692.93,1,0.0,138.0
+ORD-2021-100125,2021-03-30,Second Class,Consumer,Central,Furniture,Bookcases,182.39,1,0.3,30.14
+ORD-2021-100126,2022-12-27,First Class,Corporate,South,Furniture,Sofas,420.72,1,0.2,32.56
+ORD-2021-100127,2023-02-15,Same Day,Home Office,South,Office Supplies,Staples,911.31,10,0.1,155.99
+ORD-2021-100128,2023-08-21,Second Class,Consumer,South,Technology,Monitors,332.83,3,0.3,46.98
+ORD-2021-100129,2021-11-11,Second Class,Consumer,East,Office Supplies,Envelopes,1291.09,17,0.0,338.23
+ORD-2021-100130,2023-04-14,Second Class,Consumer,Central,Office Supplies,Envelopes,121.04,2,0.1,26.43
+ORD-2021-100131,2023-11-04,Standard Class,Corporate,West,Office Supplies,Staples,260.64,12,0.1,42.61
+ORD-2021-100132,2023-01-11,First Class,Home Office,South,Technology,Monitors,2125.99,3,0.2,262.38
+ORD-2021-100133,2023-04-24,Same Day,Consumer,East,Technology,Laptops,2554.87,2,0.0,328.58
+ORD-2021-100134,2023-06-24,Second Class,Corporate,South,Furniture,Sofas,1168.8,4,0.1,60.23
+ORD-2021-100135,2022-04-19,Standard Class,Consumer,South,Technology,Monitors,1706.97,1,0.0,366.89
+ORD-2021-100136,2021-09-09,Second Class,Home Office,East,Furniture,Bookcases,815.19,4,0.2,131.68
+ORD-2021-100137,2023-08-10,First Class,Consumer,South,Office Supplies,Pens,1273.17,15,0.1,306.5
+ORD-2021-100138,2022-11-07,Same Day,Home Office,West,Office Supplies,Staples,1217.18,14,0.1,328.23
+ORD-2021-100139,2021-12-23,Same Day,Corporate,West,Furniture,Office Chairs,2256.07,4,0.0,188.27
+ORD-2021-100140,2021-11-16,First Class,Corporate,East,Furniture,Desks,454.92,1,0.3,78.87
+ORD-2021-100141,2021-06-06,Same Day,Home Office,West,Furniture,Office Chairs,978.18,2,0.0,67.93
+ORD-2021-100142,2023-08-25,Second Class,Corporate,West,Technology,Tablets,286.14,1,0.0,32.66
+ORD-2021-100143,2021-08-08,First Class,Corporate,Central,Office Supplies,Paper,412.43,17,0.0,140.35
+ORD-2021-100144,2023-02-16,First Class,Corporate,West,Technology,Laptops,2539.36,2,0.2,539.75
+ORD-2021-100145,2023-06-14,Second Class,Corporate,South,Office Supplies,Pens,171.05,3,0.0,27.05
+ORD-2021-100146,2023-08-13,Standard Class,Consumer,West,Technology,Tablets,1228.09,3,0.2,226.75
+ORD-2021-100147,2022-12-17,First Class,Consumer,West,Office Supplies,Pens,388.95,9,0.0,96.71
+ORD-2021-100148,2023-07-10,Same Day,Consumer,East,Office Supplies,Envelopes,125.16,5,0.0,27.43
+ORD-2021-100149,2022-04-26,Same Day,Corporate,South,Furniture,Desks,2428.96,4,0.1,303.3
+ORD-2021-100150,2022-01-29,First Class,Consumer,South,Furniture,Desks,631.61,2,0.2,81.11
+ORD-2021-100151,2021-09-18,Second Class,Consumer,South,Office Supplies,Staples,583.55,5,0.0,187.25
+ORD-2021-100152,2022-01-29,Same Day,Consumer,East,Technology,Keyboards,2256.74,2,0.0,490.58
+ORD-2021-100153,2022-10-18,First Class,Corporate,West,Furniture,Sofas,1215.78,3,0.0,125.87
+ORD-2021-100154,2021-06-09,Same Day,Corporate,East,Furniture,Desks,1435.31,4,0.2,181.42
+ORD-2021-100155,2022-12-28,First Class,Corporate,West,Furniture,Tables,469.2,1,0.0,65.1
+ORD-2021-100156,2023-12-17,First Class,Consumer,East,Office Supplies,Staples,95.71,5,0.0,32.29
+ORD-2021-100157,2022-07-10,First Class,Consumer,South,Technology,Keyboards,437.19,2,0.0,74.99
+ORD-2021-100158,2022-09-28,Same Day,Home Office,East,Technology,Smartphones,1537.57,3,0.1,289.05
+ORD-2021-100159,2023-03-14,Same Day,Home Office,West,Technology,Keyboards,376.14,1,0.1,43.97
+ORD-2021-100160,2022-02-14,Same Day,Home Office,Central,Technology,Smartphones,286.24,2,0.2,60.46
+ORD-2021-100161,2023-01-11,Standard Class,Corporate,South,Office Supplies,Pens,429.16,16,0.1,135.34
+ORD-2021-100162,2021-12-15,Standard Class,Corporate,West,Technology,Tablets,1263.7,1,0.2,324.44
+ORD-2021-100163,2021-12-25,First Class,Consumer,South,Furniture,Bookcases,1003.88,2,0.2,166.84
+ORD-2021-100164,2022-12-12,Standard Class,Consumer,East,Furniture,Bookcases,349.27,1,0.0,31.89
+ORD-2021-100165,2022-02-13,Second Class,Consumer,East,Furniture,Sofas,532.72,2,0.0,65.09
+ORD-2021-100166,2022-07-23,First Class,Home Office,East,Office Supplies,Binders,649.14,12,0.1,116.71
+ORD-2021-100167,2023-02-26,Same Day,Corporate,Central,Furniture,Bookcases,863.53,1,0.0,133.96
+ORD-2021-100168,2022-02-21,Standard Class,Corporate,South,Office Supplies,Staples,359.75,13,0.0,79.26
+ORD-2021-100169,2023-05-30,Second Class,Consumer,West,Office Supplies,Envelopes,857.65,16,0.2,144.02
+ORD-2021-100170,2021-05-15,Same Day,Corporate,South,Furniture,Tables,1883.33,3,0.2,213.8
+ORD-2021-100171,2022-06-14,First Class,Home Office,West,Office Supplies,Envelopes,87.92,1,0.1,19.76
+ORD-2021-100172,2021-08-21,Second Class,Consumer,South,Office Supplies,Envelopes,752.63,10,0.0,248.37
+ORD-2021-100173,2022-04-09,First Class,Home Office,West,Furniture,Tables,1254.78,2,0.0,184.87
+ORD-2021-100174,2021-08-26,First Class,Home Office,Central,Office Supplies,Binders,256.11,16,0.0,54.41
+ORD-2021-100175,2021-03-06,First Class,Corporate,West,Furniture,Desks,706.52,4,0.1,41.76
+ORD-2021-100176,2023-12-22,Same Day,Corporate,Central,Furniture,Sofas,555.85,3,0.0,69.18
+ORD-2021-100177,2021-07-30,Standard Class,Home Office,West,Furniture,Tables,931.94,3,0.1,82.1
+ORD-2021-100178,2022-12-02,Standard Class,Consumer,Central,Furniture,Desks,1088.43,4,0.1,142.72
+ORD-2021-100179,2022-09-03,Second Class,Corporate,South,Furniture,Desks,1222.44,2,0.1,105.99
+ORD-2021-100180,2021-07-06,Same Day,Corporate,Central,Office Supplies,Envelopes,833.44,16,0.0,125.22
+ORD-2021-100181,2021-01-22,Same Day,Home Office,West,Office Supplies,Envelopes,969.58,12,0.1,192.69
+ORD-2021-100182,2022-10-29,First Class,Home Office,Central,Office Supplies,Paper,126.57,2,0.0,20.58
+ORD-2021-100183,2021-09-19,Same Day,Consumer,East,Furniture,Desks,1493.92,3,0.0,142.79
+ORD-2021-100184,2022-09-13,Second Class,Corporate,Central,Office Supplies,Pens,599.64,12,0.0,201.55
+ORD-2021-100185,2023-05-16,First Class,Corporate,South,Office Supplies,Paper,360.34,9,0.0,77.29
+ORD-2021-100186,2023-10-19,Second Class,Corporate,South,Office Supplies,Paper,71.14,1,0.0,23.8
+ORD-2021-100187,2023-06-23,Standard Class,Home Office,East,Office Supplies,Envelopes,163.25,2,0.0,26.71
+ORD-2021-100188,2022-04-19,First Class,Home Office,East,Technology,Keyboards,1328.99,2,0.0,342.48
+ORD-2021-100189,2022-02-04,Second Class,Corporate,West,Office Supplies,Envelopes,247.21,5,0.0,75.68
+ORD-2021-100190,2023-12-14,Second Class,Corporate,West,Furniture,Desks,662.71,3,0.2,33.43
+ORD-2021-100191,2021-09-08,First Class,Corporate,Central,Technology,Tablets,480.48,1,0.1,102.01
+ORD-2021-100192,2021-08-02,Standard Class,Consumer,South,Office Supplies,Envelopes,662.09,14,0.0,122.74
+ORD-2021-100193,2023-05-16,Standard Class,Consumer,West,Technology,Smartphones,2998.47,3,0.1,373.85
+ORD-2021-100194,2023-05-28,First Class,Home Office,West,Furniture,Desks,3467.41,4,0.0,318.99
+ORD-2021-100195,2021-05-20,Standard Class,Consumer,West,Furniture,Tables,3156.09,4,0.0,452.05
+ORD-2021-100196,2023-09-04,Second Class,Corporate,East,Office Supplies,Envelopes,1366.88,17,0.3,385.1
+ORD-2021-100197,2021-10-05,First Class,Home Office,West,Furniture,Sofas,2594.02,4,0.1,335.17
+ORD-2021-100198,2022-07-22,Same Day,Consumer,Central,Furniture,Office Chairs,812.55,4,0.0,144.93
+ORD-2021-100199,2023-05-29,Second Class,Corporate,Central,Technology,Laptops,259.09,1,0.2,70.52
+ORD-2021-100200,2022-12-26,Second Class,Corporate,East,Furniture,Tables,626.02,3,0.1,61.16
+ORD-2021-100201,2023-11-26,Second Class,Consumer,West,Office Supplies,Paper,311.81,8,0.0,85.73
+ORD-2021-100202,2022-12-07,Same Day,Corporate,Central,Technology,Tablets,2050.0,2,0.0,535.56
+ORD-2021-100203,2023-03-31,Standard Class,Corporate,Central,Furniture,Desks,2982.6,4,0.0,184.71
+ORD-2021-100204,2022-04-27,Same Day,Consumer,East,Office Supplies,Binders,724.69,12,0.2,137.32
+ORD-2021-100205,2023-07-16,Second Class,Home Office,South,Office Supplies,Paper,1992.18,18,0.0,552.26
+ORD-2021-100206,2023-04-05,First Class,Consumer,West,Office Supplies,Staples,467.65,13,0.0,85.56
+ORD-2021-100207,2023-07-10,First Class,Consumer,West,Technology,Smartphones,3261.89,3,0.2,771.35
+ORD-2021-100208,2022-09-25,Same Day,Consumer,West,Furniture,Bookcases,799.25,1,0.0,49.88
+ORD-2021-100209,2021-04-19,Standard Class,Home Office,Central,Office Supplies,Staples,511.72,10,0.0,144.06
+ORD-2021-100210,2023-05-09,Standard Class,Consumer,West,Office Supplies,Pens,687.36,10,0.0,207.72
+ORD-2021-100211,2021-12-24,Second Class,Consumer,South,Technology,Laptops,1068.3,3,0.1,197.27
+ORD-2021-100212,2021-08-26,Standard Class,Corporate,Central,Furniture,Sofas,347.43,2,0.1,33.97
+ORD-2021-100213,2022-03-17,Same Day,Consumer,West,Technology,Tablets,1592.53,1,0.0,343.38
+ORD-2021-100214,2023-01-11,First Class,Corporate,East,Technology,Tablets,4434.7,3,0.0,461.78
+ORD-2021-100215,2021-08-18,First Class,Home Office,Central,Technology,Keyboards,4534.4,3,0.0,812.73
+ORD-2021-100216,2022-10-18,Standard Class,Consumer,West,Office Supplies,Binders,985.61,11,0.0,292.45
+ORD-2021-100217,2023-01-22,Same Day,Consumer,East,Furniture,Tables,3213.81,4,0.1,301.25
+ORD-2021-100218,2021-01-29,First Class,Consumer,East,Technology,Tablets,341.85,2,0.1,70.27
+ORD-2021-100219,2021-09-04,Second Class,Home Office,West,Furniture,Sofas,1245.02,4,0.2,82.24
+ORD-2021-100220,2023-03-09,Standard Class,Consumer,West,Office Supplies,Staples,62.09,1,0.0,19.0
+ORD-2021-100221,2023-10-08,Second Class,Consumer,West,Technology,Tablets,928.9,1,0.0,104.42
+ORD-2021-100222,2023-12-04,Same Day,Corporate,West,Technology,Monitors,1829.98,3,0.2,331.14
+ORD-2021-100223,2023-09-20,First Class,Consumer,West,Technology,Tablets,759.51,2,0.0,132.15
+ORD-2021-100224,2023-10-23,Second Class,Corporate,South,Technology,Monitors,330.72,2,0.3,76.58
+ORD-2021-100225,2021-12-05,Standard Class,Consumer,West,Technology,Smartphones,1712.61,1,0.0,227.68
+ORD-2021-100226,2022-08-20,Standard Class,Corporate,West,Technology,Smartphones,1414.28,1,0.2,360.39
+ORD-2021-100227,2022-05-17,Second Class,Consumer,East,Office Supplies,Binders,242.96,5,0.2,82.4
+ORD-2021-100228,2021-03-10,First Class,Corporate,Central,Technology,Monitors,2986.89,3,0.0,545.59
+ORD-2021-100229,2023-04-09,Same Day,Consumer,West,Furniture,Sofas,1821.23,4,0.1,105.04
+ORD-2021-100230,2023-04-03,Same Day,Corporate,South,Office Supplies,Pens,138.34,2,0.0,22.56
+ORD-2021-100231,2022-12-21,First Class,Consumer,East,Furniture,Desks,1508.25,2,0.0,80.05
+ORD-2021-100232,2023-04-10,Second Class,Consumer,West,Technology,Smartphones,1818.39,3,0.0,392.19
+ORD-2021-100233,2021-07-01,Same Day,Corporate,East,Furniture,Desks,583.05,1,0.0,97.29
+ORD-2021-100234,2023-09-06,Second Class,Consumer,West,Furniture,Tables,1479.65,3,0.2,124.06
+ORD-2021-100235,2023-11-26,Second Class,Consumer,Central,Technology,Laptops,2014.33,3,0.2,245.83
+ORD-2021-100236,2021-01-14,Second Class,Consumer,East,Technology,Smartphones,858.88,1,0.2,90.43
+ORD-2021-100237,2021-11-21,First Class,Consumer,South,Technology,Keyboards,3330.09,2,0.0,758.74
+ORD-2021-100238,2022-06-26,Second Class,Consumer,East,Office Supplies,Staples,1283.18,16,0.2,375.21
+ORD-2021-100239,2022-05-09,Same Day,Consumer,West,Office Supplies,Pens,1166.27,16,0.2,309.59
+ORD-2021-100240,2023-01-11,Second Class,Consumer,Central,Furniture,Bookcases,1247.71,4,0.1,50.58
+ORD-2021-100241,2021-03-26,First Class,Consumer,South,Office Supplies,Staples,662.16,15,0.0,139.76
+ORD-2021-100242,2023-08-12,First Class,Home Office,Central,Office Supplies,Envelopes,223.43,3,0.2,36.16
+ORD-2021-100243,2022-03-03,First Class,Consumer,West,Office Supplies,Pens,612.9,14,0.1,197.91
+ORD-2021-100244,2023-03-22,Second Class,Consumer,East,Furniture,Bookcases,1998.77,3,0.2,115.62
+ORD-2021-100245,2023-12-12,Same Day,Home Office,Central,Office Supplies,Paper,550.47,9,0.2,116.12
+ORD-2021-100246,2022-08-16,Standard Class,Corporate,West,Office Supplies,Staples,144.91,9,0.0,22.1
+ORD-2021-100247,2023-03-25,Standard Class,Consumer,West,Office Supplies,Envelopes,33.72,4,0.2,10.97
+ORD-2021-100248,2022-08-05,Same Day,Corporate,South,Office Supplies,Binders,1459.98,16,0.1,229.12
+ORD-2021-100249,2023-06-30,Standard Class,Consumer,East,Office Supplies,Envelopes,66.49,1,0.1,19.78
+ORD-2021-100250,2021-01-28,First Class,Home Office,West,Office Supplies,Binders,678.89,8,0.0,144.87
+ORD-2021-100251,2022-10-27,First Class,Consumer,South,Technology,Monitors,1191.66,1,0.0,269.88
+ORD-2021-100252,2022-12-16,Same Day,Consumer,East,Technology,Tablets,2405.73,2,0.3,445.35
+ORD-2021-100253,2022-10-24,Standard Class,Consumer,West,Office Supplies,Binders,1454.34,19,0.3,298.67
+ORD-2021-100254,2021-11-04,Standard Class,Corporate,West,Furniture,Bookcases,199.79,1,0.2,23.01
+ORD-2021-100255,2022-05-22,Standard Class,Consumer,South,Technology,Monitors,1747.18,2,0.0,299.51
+ORD-2021-100256,2022-08-06,First Class,Corporate,West,Furniture,Sofas,2404.46,3,0.0,390.46
+ORD-2021-100257,2022-03-09,Same Day,Consumer,West,Technology,Monitors,761.41,1,0.1,174.0
+ORD-2021-100258,2021-01-02,Standard Class,Home Office,South,Furniture,Desks,1444.44,3,0.2,202.89
+ORD-2021-100259,2023-05-27,Same Day,Corporate,West,Office Supplies,Paper,406.03,5,0.0,70.73
+ORD-2021-100260,2023-10-29,Standard Class,Consumer,West,Office Supplies,Staples,589.58,9,0.2,164.66
+ORD-2021-100261,2021-06-18,Second Class,Consumer,West,Technology,Smartphones,606.97,2,0.3,73.87
+ORD-2021-100262,2021-11-20,Second Class,Consumer,West,Office Supplies,Paper,554.1,13,0.3,127.37
+ORD-2021-100263,2023-07-15,Standard Class,Corporate,Central,Office Supplies,Binders,1523.46,18,0.0,351.58
+ORD-2021-100264,2022-02-25,Same Day,Consumer,Central,Furniture,Desks,1796.4,4,0.0,302.39
+ORD-2021-100265,2022-03-07,Same Day,Consumer,East,Office Supplies,Paper,130.94,2,0.0,24.01
+ORD-2021-100266,2021-01-28,Second Class,Consumer,East,Technology,Laptops,3646.82,3,0.0,588.26
+ORD-2021-100267,2022-02-04,Standard Class,Corporate,Central,Office Supplies,Binders,360.69,12,0.0,94.48
+ORD-2021-100268,2022-08-06,Same Day,Home Office,West,Technology,Keyboards,748.1,2,0.0,80.06
+ORD-2021-100269,2022-05-18,Same Day,Corporate,West,Furniture,Bookcases,317.18,1,0.0,49.79
+ORD-2021-100270,2021-04-07,Same Day,Corporate,South,Furniture,Tables,1155.28,2,0.0,109.21
+ORD-2021-100271,2022-08-17,Standard Class,Corporate,West,Office Supplies,Envelopes,1407.8,19,0.2,311.46
+ORD-2021-100272,2021-09-15,Standard Class,Corporate,East,Technology,Laptops,4105.72,3,0.1,532.69
+ORD-2021-100273,2023-12-25,First Class,Consumer,East,Furniture,Desks,2565.95,4,0.2,219.68
+ORD-2021-100274,2023-02-18,First Class,Home Office,West,Technology,Keyboards,3457.56,3,0.3,945.73
+ORD-2021-100275,2022-08-25,Same Day,Corporate,West,Furniture,Tables,407.51,4,0.2,32.03
+ORD-2021-100276,2022-06-14,Same Day,Home Office,East,Office Supplies,Pens,417.23,4,0.0,86.43
+ORD-2021-100277,2022-09-25,First Class,Consumer,East,Furniture,Bookcases,1579.55,2,0.0,164.02
+ORD-2021-100278,2023-12-27,Same Day,Consumer,Central,Office Supplies,Staples,123.13,13,0.2,29.28
+ORD-2021-100279,2022-11-18,First Class,Consumer,East,Technology,Monitors,3021.36,2,0.1,561.46
+ORD-2021-100280,2022-01-28,First Class,Consumer,West,Office Supplies,Paper,204.77,3,0.3,39.34
+ORD-2021-100281,2021-11-19,First Class,Home Office,Central,Office Supplies,Paper,5.98,1,0.1,1.31
+ORD-2021-100282,2023-08-27,Second Class,Corporate,South,Technology,Keyboards,3915.17,3,0.0,453.96
+ORD-2021-100283,2022-01-17,Standard Class,Consumer,East,Furniture,Tables,615.67,4,0.1,74.36
+ORD-2021-100284,2021-05-04,Second Class,Corporate,South,Office Supplies,Pens,1629.42,16,0.0,400.27
+ORD-2021-100285,2021-11-17,Standard Class,Consumer,South,Furniture,Tables,614.73,3,0.0,102.57
+ORD-2021-100286,2022-10-23,Second Class,Home Office,Central,Office Supplies,Binders,627.62,17,0.2,184.49
+ORD-2021-100287,2022-05-23,Standard Class,Corporate,Central,Office Supplies,Staples,431.8,15,0.1,112.48
+ORD-2021-100288,2023-08-24,Standard Class,Consumer,East,Office Supplies,Paper,1097.08,11,0.0,224.14
+ORD-2021-100289,2022-10-12,Same Day,Corporate,Central,Technology,Smartphones,3255.9,2,0.0,599.26
+ORD-2021-100290,2021-05-23,First Class,Home Office,South,Office Supplies,Envelopes,111.96,2,0.2,23.81
+ORD-2021-100291,2023-11-22,First Class,Consumer,South,Office Supplies,Pens,12.21,1,0.2,4.1
+ORD-2021-100292,2023-11-24,Standard Class,Corporate,Central,Technology,Keyboards,984.0,1,0.3,218.15
+ORD-2021-100293,2021-04-25,First Class,Home Office,Central,Technology,Monitors,2917.93,3,0.0,554.62
+ORD-2021-100294,2023-04-21,Standard Class,Consumer,East,Technology,Monitors,669.79,1,0.2,117.11
+ORD-2021-100295,2023-05-22,First Class,Corporate,Central,Office Supplies,Pens,1192.26,13,0.0,249.25
+ORD-2021-100296,2022-03-09,First Class,Corporate,East,Technology,Monitors,2653.58,2,0.0,542.0
+ORD-2021-100297,2022-08-19,Same Day,Corporate,South,Furniture,Office Chairs,323.78,2,0.0,13.62
+ORD-2021-100298,2022-06-24,Standard Class,Consumer,West,Office Supplies,Binders,875.39,17,0.0,289.94
+ORD-2021-100299,2023-04-15,Second Class,Consumer,West,Furniture,Tables,1630.92,4,0.1,241.72
+ORD-2021-100300,2022-02-07,Standard Class,Consumer,West,Office Supplies,Envelopes,181.3,7,0.0,27.83
+ORD-2021-100301,2022-09-15,Standard Class,Corporate,Central,Office Supplies,Staples,844.96,13,0.2,291.38
+ORD-2021-100302,2021-08-15,Second Class,Consumer,Central,Furniture,Office Chairs,819.64,4,0.0,40.32
+ORD-2021-100303,2021-03-05,Same Day,Consumer,Central,Office Supplies,Envelopes,932.68,9,0.1,184.51
+ORD-2021-100304,2023-03-06,Standard Class,Consumer,Central,Furniture,Tables,470.55,1,0.2,59.82
+ORD-2021-100305,2022-03-02,Second Class,Corporate,South,Furniture,Sofas,1328.85,3,0.3,203.82
+ORD-2021-100306,2023-01-26,First Class,Consumer,East,Furniture,Tables,1162.58,2,0.1,47.78
+ORD-2021-100307,2021-09-22,Second Class,Corporate,South,Technology,Laptops,878.4,1,0.1,239.99
+ORD-2021-100308,2022-05-18,First Class,Consumer,East,Office Supplies,Paper,417.0,6,0.0,99.71
+ORD-2021-100309,2023-07-24,Same Day,Corporate,South,Office Supplies,Binders,177.27,6,0.1,30.45
+ORD-2021-100310,2021-10-12,Second Class,Corporate,South,Office Supplies,Pens,1049.84,19,0.0,194.45
+ORD-2021-100311,2022-01-24,First Class,Corporate,South,Office Supplies,Staples,656.85,11,0.3,167.03
+ORD-2021-100312,2021-09-28,Second Class,Corporate,East,Furniture,Desks,1271.14,3,0.3,189.89
+ORD-2021-100313,2022-01-26,Second Class,Consumer,West,Office Supplies,Staples,1115.12,10,0.0,346.75
+ORD-2021-100314,2021-10-05,Second Class,Corporate,East,Furniture,Desks,253.41,1,0.1,27.2
+ORD-2021-100315,2022-07-16,First Class,Consumer,South,Office Supplies,Pens,144.91,3,0.2,33.11
+ORD-2021-100316,2023-12-23,Second Class,Corporate,West,Technology,Monitors,708.69,1,0.1,116.61
+ORD-2021-100317,2022-07-09,Second Class,Consumer,South,Office Supplies,Paper,191.51,9,0.3,37.49
+ORD-2021-100318,2023-02-27,Standard Class,Consumer,West,Office Supplies,Envelopes,167.48,3,0.2,36.05
+ORD-2021-100319,2023-05-05,Same Day,Consumer,South,Furniture,Desks,1411.79,3,0.0,164.09
+ORD-2021-100320,2022-11-28,First Class,Consumer,Central,Technology,Monitors,1352.13,2,0.1,364.18
+ORD-2021-100321,2023-01-30,Standard Class,Consumer,South,Technology,Monitors,2560.23,2,0.1,636.12
+ORD-2021-100322,2021-05-21,Second Class,Consumer,East,Furniture,Tables,707.75,1,0.0,86.81
+ORD-2021-100323,2021-01-12,Same Day,Consumer,West,Technology,Smartphones,2615.54,3,0.0,285.99
+ORD-2021-100324,2022-04-08,First Class,Home Office,Central,Technology,Tablets,1299.67,2,0.0,321.34
+ORD-2021-100325,2021-08-30,First Class,Consumer,South,Technology,Monitors,2534.57,2,0.1,522.92
+ORD-2021-100326,2023-05-05,Standard Class,Consumer,Central,Furniture,Desks,1676.08,3,0.0,214.51
+ORD-2021-100327,2022-09-06,Same Day,Consumer,Central,Office Supplies,Staples,1260.63,19,0.3,282.2
+ORD-2021-100328,2021-05-18,Standard Class,Consumer,Central,Technology,Monitors,1242.62,1,0.2,185.56
+ORD-2021-100329,2023-02-07,Standard Class,Home Office,South,Technology,Tablets,3644.04,3,0.1,649.94
+ORD-2021-100330,2022-02-25,Standard Class,Corporate,Central,Furniture,Tables,322.11,4,0.2,18.49
+ORD-2021-100331,2022-07-03,Standard Class,Corporate,West,Office Supplies,Envelopes,86.21,1,0.0,29.61
+ORD-2021-100332,2023-11-09,Same Day,Corporate,South,Furniture,Sofas,797.75,3,0.0,128.55
+ORD-2021-100333,2023-05-23,First Class,Corporate,South,Office Supplies,Paper,70.99,3,0.3,22.73
+ORD-2021-100334,2022-03-04,Same Day,Consumer,West,Technology,Tablets,465.86,1,0.0,124.99
+ORD-2021-100335,2022-01-01,Same Day,Consumer,East,Furniture,Bookcases,1906.75,3,0.0,91.38
+ORD-2021-100336,2021-08-06,Same Day,Corporate,Central,Office Supplies,Staples,669.17,18,0.3,226.35
+ORD-2021-100337,2022-08-23,Standard Class,Consumer,South,Technology,Keyboards,1412.22,1,0.2,328.79
+ORD-2021-100338,2021-08-13,Second Class,Consumer,East,Technology,Laptops,1704.63,2,0.1,258.67
+ORD-2021-100339,2021-11-22,Second Class,Home Office,West,Technology,Monitors,815.16,3,0.1,173.02
+ORD-2021-100340,2022-05-09,Same Day,Corporate,East,Office Supplies,Pens,493.72,6,0.0,104.96
+ORD-2021-100341,2021-06-19,Same Day,Consumer,South,Technology,Tablets,3417.63,2,0.0,919.45
+ORD-2021-100342,2022-11-19,Standard Class,Consumer,East,Office Supplies,Paper,345.42,7,0.0,69.3
+ORD-2021-100343,2023-01-07,Second Class,Consumer,South,Technology,Laptops,1409.65,1,0.2,267.34
+ORD-2021-100344,2023-08-02,Same Day,Corporate,West,Technology,Monitors,4495.4,3,0.0,1034.93
+ORD-2021-100345,2023-02-21,Same Day,Consumer,Central,Technology,Monitors,300.8,1,0.0,74.39
+ORD-2021-100346,2021-09-29,Standard Class,Consumer,West,Technology,Laptops,253.17,1,0.0,44.67
+ORD-2021-100347,2023-08-28,Second Class,Consumer,East,Office Supplies,Paper,176.68,4,0.1,59.46
+ORD-2021-100348,2021-11-16,Standard Class,Home Office,West,Furniture,Office Chairs,640.81,1,0.1,108.24
+ORD-2021-100349,2022-12-31,First Class,Home Office,East,Furniture,Tables,580.53,1,0.2,56.65
+ORD-2021-100350,2021-06-08,First Class,Corporate,East,Office Supplies,Paper,1712.85,18,0.0,539.46
+ORD-2021-100351,2021-03-03,First Class,Consumer,West,Office Supplies,Envelopes,245.9,4,0.0,47.21
+ORD-2021-100352,2021-05-03,First Class,Home Office,East,Furniture,Desks,453.12,1,0.1,29.9
+ORD-2021-100353,2021-01-09,First Class,Corporate,East,Office Supplies,Staples,1113.25,10,0.0,286.23
+ORD-2021-100354,2023-06-06,First Class,Consumer,South,Technology,Laptops,2605.48,2,0.1,426.77
+ORD-2021-100355,2022-08-29,First Class,Consumer,West,Technology,Laptops,1568.27,2,0.2,304.07
+ORD-2021-100356,2021-11-21,Same Day,Consumer,East,Office Supplies,Pens,751.49,13,0.0,221.23
+ORD-2021-100357,2022-08-06,Standard Class,Home Office,Central,Technology,Laptops,2905.13,2,0.0,374.89
+ORD-2021-100358,2022-11-26,Second Class,Consumer,South,Furniture,Desks,1003.24,2,0.1,113.06
+ORD-2021-100359,2022-09-19,First Class,Corporate,East,Technology,Monitors,1777.31,1,0.0,310.74
+ORD-2021-100360,2022-03-28,Same Day,Consumer,West,Office Supplies,Paper,147.15,2,0.3,22.72
+ORD-2021-100361,2023-01-28,Second Class,Consumer,East,Office Supplies,Envelopes,129.24,5,0.1,39.15
+ORD-2021-100362,2023-07-28,Same Day,Corporate,Central,Furniture,Sofas,1706.57,3,0.1,202.22
+ORD-2021-100363,2023-04-05,Second Class,Corporate,Central,Office Supplies,Binders,935.7,16,0.0,178.43
+ORD-2021-100364,2023-08-25,First Class,Home Office,West,Office Supplies,Envelopes,656.61,14,0.2,149.42
+ORD-2021-100365,2022-03-03,Standard Class,Home Office,West,Furniture,Desks,1887.28,4,0.1,299.53
+ORD-2021-100366,2021-09-11,Second Class,Home Office,East,Technology,Smartphones,3410.4,2,0.0,538.19
+ORD-2021-100367,2022-02-09,Second Class,Consumer,Central,Office Supplies,Pens,112.33,11,0.0,37.73
+ORD-2021-100368,2021-04-15,Second Class,Corporate,East,Office Supplies,Binders,216.61,16,0.2,35.37
+ORD-2021-100369,2023-04-11,First Class,Corporate,East,Furniture,Sofas,220.79,3,0.2,28.01
+ORD-2021-100370,2021-10-10,Second Class,Consumer,East,Office Supplies,Staples,268.64,4,0.1,86.1
+ORD-2021-100371,2022-02-27,Second Class,Corporate,East,Technology,Smartphones,1121.03,1,0.0,160.83
+ORD-2021-100372,2021-03-26,Second Class,Consumer,East,Office Supplies,Paper,1020.7,12,0.0,243.71
+ORD-2021-100373,2022-11-28,Second Class,Home Office,West,Office Supplies,Binders,550.15,13,0.0,173.4
+ORD-2021-100374,2023-05-01,Second Class,Consumer,South,Technology,Tablets,3613.73,3,0.2,1000.99
+ORD-2021-100375,2022-05-24,Second Class,Consumer,West,Office Supplies,Staples,95.47,3,0.1,30.06
+ORD-2021-100376,2021-12-23,Same Day,Home Office,South,Office Supplies,Binders,868.88,8,0.0,246.2
+ORD-2021-100377,2023-12-30,First Class,Consumer,West,Technology,Keyboards,1860.18,3,0.1,454.34
+ORD-2021-100378,2021-12-15,First Class,Consumer,East,Office Supplies,Pens,1016.69,11,0.2,225.79
+ORD-2021-100379,2021-01-16,First Class,Consumer,Central,Technology,Tablets,2822.37,2,0.0,640.98
+ORD-2021-100380,2022-03-31,First Class,Home Office,West,Office Supplies,Pens,681.87,19,0.3,181.51
+ORD-2021-100381,2021-09-08,Standard Class,Consumer,Central,Office Supplies,Paper,810.02,11,0.0,272.03
+ORD-2021-100382,2022-12-13,First Class,Home Office,South,Office Supplies,Envelopes,585.05,6,0.0,157.16
+ORD-2021-100383,2023-10-29,Standard Class,Consumer,Central,Office Supplies,Pens,109.11,5,0.1,17.55
+ORD-2021-100384,2023-06-07,First Class,Corporate,East,Office Supplies,Paper,420.72,8,0.0,122.44
+ORD-2021-100385,2022-10-30,Second Class,Corporate,West,Furniture,Desks,2353.34,4,0.1,244.0
+ORD-2021-100386,2022-09-20,Same Day,Consumer,East,Furniture,Desks,982.88,4,0.2,50.13
+ORD-2021-100387,2021-04-03,First Class,Consumer,West,Furniture,Tables,2079.41,4,0.1,154.87
+ORD-2021-100388,2022-02-16,Standard Class,Corporate,South,Technology,Keyboards,4410.36,3,0.0,540.44
+ORD-2021-100389,2021-03-10,Standard Class,Home Office,East,Office Supplies,Binders,304.9,7,0.0,72.29
+ORD-2021-100390,2021-03-19,Same Day,Consumer,West,Office Supplies,Envelopes,58.48,2,0.0,14.33
+ORD-2021-100391,2023-12-15,Same Day,Corporate,East,Technology,Tablets,1271.81,3,0.0,309.93
+ORD-2021-100392,2022-01-23,Second Class,Consumer,South,Technology,Tablets,519.27,1,0.2,67.83
+ORD-2021-100393,2022-11-07,Second Class,Corporate,South,Furniture,Desks,748.46,4,0.1,90.79
+ORD-2021-100394,2021-04-01,Standard Class,Consumer,West,Furniture,Tables,1096.46,3,0.2,104.6
+ORD-2021-100395,2022-08-23,First Class,Consumer,West,Furniture,Office Chairs,893.25,1,0.0,143.55
+ORD-2021-100396,2022-02-11,Same Day,Home Office,South,Technology,Keyboards,849.64,2,0.1,156.98
+ORD-2021-100397,2023-05-26,Second Class,Consumer,Central,Furniture,Bookcases,434.52,3,0.2,45.0
+ORD-2021-100398,2022-09-14,First Class,Consumer,South,Office Supplies,Envelopes,1002.7,14,0.0,279.7
+ORD-2021-100399,2022-09-18,Second Class,Consumer,Central,Office Supplies,Envelopes,78.92,3,0.0,15.29
+ORD-2021-100400,2022-02-11,Same Day,Corporate,East,Office Supplies,Envelopes,228.84,3,0.2,77.3
+ORD-2021-100401,2023-01-07,Standard Class,Consumer,Central,Office Supplies,Envelopes,170.0,7,0.2,45.52
+ORD-2021-100402,2021-09-12,Second Class,Consumer,West,Office Supplies,Paper,35.52,1,0.0,7.82
+ORD-2021-100403,2021-08-16,Same Day,Consumer,West,Technology,Monitors,1628.83,3,0.0,335.85
+ORD-2021-100404,2023-02-10,Standard Class,Consumer,Central,Office Supplies,Paper,1620.64,18,0.2,372.06
+ORD-2021-100405,2021-09-06,Same Day,Corporate,West,Office Supplies,Envelopes,820.54,10,0.0,250.03
+ORD-2021-100406,2023-12-28,First Class,Home Office,South,Technology,Laptops,4390.24,3,0.0,793.87
+ORD-2021-100407,2021-11-04,First Class,Corporate,West,Furniture,Sofas,222.27,1,0.0,27.9
+ORD-2021-100408,2022-09-02,Second Class,Consumer,Central,Office Supplies,Pens,827.97,8,0.0,278.06
+ORD-2021-100409,2023-04-29,Second Class,Corporate,South,Furniture,Sofas,816.69,3,0.0,66.11
+ORD-2021-100410,2022-12-17,Same Day,Corporate,Central,Office Supplies,Pens,48.81,2,0.1,13.37
+ORD-2021-100411,2022-05-14,Second Class,Consumer,South,Office Supplies,Paper,1269.64,17,0.1,369.78
+ORD-2021-100412,2022-04-30,Same Day,Consumer,East,Office Supplies,Staples,567.33,18,0.1,197.62
+ORD-2021-100413,2021-04-12,Standard Class,Consumer,South,Technology,Smartphones,879.07,3,0.3,111.72
+ORD-2021-100414,2022-12-26,Standard Class,Consumer,West,Office Supplies,Pens,511.76,8,0.3,135.91
+ORD-2021-100415,2021-08-21,Second Class,Consumer,West,Technology,Monitors,1991.7,2,0.2,456.26
+ORD-2021-100416,2021-10-25,Standard Class,Corporate,East,Office Supplies,Staples,80.76,3,0.0,17.64
+ORD-2021-100417,2021-11-12,Standard Class,Corporate,Central,Office Supplies,Envelopes,863.44,14,0.0,232.45
+ORD-2021-100418,2022-01-12,First Class,Home Office,East,Office Supplies,Paper,357.18,4,0.0,95.11
+ORD-2021-100419,2023-10-30,Standard Class,Corporate,East,Office Supplies,Pens,159.66,11,0.0,49.53
+ORD-2021-100420,2021-08-24,Second Class,Home Office,West,Technology,Keyboards,521.87,2,0.0,121.59
+ORD-2021-100421,2022-09-14,Same Day,Consumer,West,Office Supplies,Staples,281.38,9,0.2,44.0
+ORD-2021-100422,2021-08-27,Second Class,Corporate,West,Furniture,Tables,802.2,1,0.1,60.49
+ORD-2021-100423,2023-05-20,Standard Class,Home Office,West,Office Supplies,Binders,394.48,17,0.0,85.06
+ORD-2021-100424,2022-02-22,First Class,Consumer,South,Office Supplies,Envelopes,1273.57,13,0.0,307.98
+ORD-2021-100425,2022-08-06,First Class,Corporate,South,Technology,Keyboards,203.89,1,0.0,31.83
+ORD-2021-100426,2023-07-15,First Class,Home Office,East,Office Supplies,Paper,332.19,12,0.1,57.56
+ORD-2021-100427,2022-08-26,Second Class,Consumer,West,Technology,Monitors,652.23,1,0.2,116.67
+ORD-2021-100428,2022-12-22,Same Day,Corporate,East,Technology,Tablets,717.33,3,0.1,108.92
+ORD-2021-100429,2023-08-21,Standard Class,Consumer,East,Office Supplies,Staples,441.98,8,0.2,110.71
+ORD-2021-100430,2023-10-01,Second Class,Home Office,South,Furniture,Desks,601.04,1,0.0,48.08
+ORD-2021-100431,2022-05-02,Second Class,Consumer,Central,Furniture,Sofas,2194.42,3,0.1,343.67
+ORD-2021-100432,2021-10-03,Same Day,Home Office,East,Technology,Tablets,3085.9,2,0.0,594.15
+ORD-2021-100433,2023-02-20,Standard Class,Home Office,East,Technology,Monitors,3118.91,3,0.2,533.73
+ORD-2021-100434,2023-05-08,First Class,Consumer,South,Office Supplies,Pens,320.24,10,0.1,49.69
+ORD-2021-100435,2021-07-18,First Class,Home Office,West,Furniture,Desks,1771.97,3,0.0,175.03
+ORD-2021-100436,2022-04-30,First Class,Corporate,West,Furniture,Tables,1467.43,2,0.0,75.98
+ORD-2021-100437,2021-06-28,First Class,Corporate,Central,Office Supplies,Binders,245.54,11,0.3,77.6
+ORD-2021-100438,2021-02-25,First Class,Consumer,South,Technology,Smartphones,172.0,1,0.2,17.5
+ORD-2021-100439,2021-02-14,Second Class,Consumer,Central,Office Supplies,Binders,944.59,13,0.0,248.66
+ORD-2021-100440,2021-05-25,Second Class,Corporate,East,Furniture,Bookcases,1502.43,3,0.0,70.73
+ORD-2021-100441,2021-04-06,Second Class,Consumer,East,Technology,Keyboards,477.38,2,0.2,76.73
+ORD-2021-100442,2023-04-12,First Class,Home Office,Central,Furniture,Desks,1826.75,3,0.1,173.98
+ORD-2021-100443,2021-06-18,Same Day,Corporate,Central,Technology,Keyboards,792.52,2,0.0,128.69
+ORD-2021-100444,2022-01-05,Second Class,Corporate,South,Office Supplies,Envelopes,1070.61,11,0.0,297.95
+ORD-2021-100445,2022-12-11,Same Day,Consumer,West,Furniture,Tables,2153.51,3,0.1,335.19
+ORD-2021-100446,2022-01-30,Standard Class,Corporate,West,Technology,Keyboards,1257.6,1,0.0,349.81
+ORD-2021-100447,2022-12-24,Same Day,Corporate,South,Technology,Tablets,772.37,1,0.3,165.92
+ORD-2021-100448,2022-12-30,First Class,Corporate,East,Office Supplies,Staples,700.92,16,0.3,133.39
+ORD-2021-100449,2021-01-18,Same Day,Corporate,East,Furniture,Bookcases,2253.22,3,0.0,238.69
+ORD-2021-100450,2022-10-22,First Class,Corporate,Central,Furniture,Tables,1049.04,3,0.3,60.46
+ORD-2021-100451,2022-10-13,Same Day,Corporate,East,Office Supplies,Pens,1189.8,16,0.0,179.76
+ORD-2021-100452,2023-10-30,Standard Class,Consumer,West,Furniture,Office Chairs,1382.13,4,0.0,199.84
+ORD-2021-100453,2021-02-19,Same Day,Home Office,Central,Office Supplies,Envelopes,160.97,2,0.1,30.05
+ORD-2021-100454,2023-06-03,Same Day,Corporate,West,Furniture,Tables,2311.36,3,0.0,296.76
+ORD-2021-100455,2022-03-12,Same Day,Corporate,Central,Office Supplies,Pens,439.59,5,0.1,116.66
+ORD-2021-100456,2023-10-02,Second Class,Consumer,Central,Furniture,Sofas,1157.53,4,0.3,184.31
+ORD-2021-100457,2023-01-11,Standard Class,Corporate,South,Furniture,Sofas,1274.6,2,0.0,154.69
+ORD-2021-100458,2021-05-20,Standard Class,Consumer,South,Furniture,Bookcases,885.48,2,0.0,125.76
+ORD-2021-100459,2021-04-14,First Class,Consumer,East,Office Supplies,Envelopes,1509.37,15,0.0,377.03
+ORD-2021-100460,2021-01-15,First Class,Home Office,West,Furniture,Bookcases,1378.54,4,0.0,104.26
+ORD-2021-100461,2022-07-18,Standard Class,Corporate,South,Office Supplies,Envelopes,29.56,2,0.0,8.02
+ORD-2021-100462,2021-07-13,Same Day,Consumer,East,Furniture,Office Chairs,3558.46,4,0.0,343.97
+ORD-2021-100463,2021-12-01,Standard Class,Consumer,South,Office Supplies,Pens,277.08,6,0.1,74.38
+ORD-2021-100464,2022-09-20,Second Class,Consumer,Central,Office Supplies,Pens,241.68,7,0.0,78.44
+ORD-2021-100465,2021-11-08,Same Day,Consumer,West,Technology,Monitors,881.01,1,0.0,214.41
+ORD-2021-100466,2021-11-23,First Class,Consumer,East,Technology,Smartphones,608.44,1,0.0,70.27
+ORD-2021-100467,2021-02-15,Second Class,Home Office,Central,Office Supplies,Pens,373.71,6,0.0,74.91
+ORD-2021-100468,2023-03-11,Same Day,Corporate,Central,Technology,Monitors,1579.11,3,0.3,415.93
+ORD-2021-100469,2021-01-23,Standard Class,Home Office,East,Office Supplies,Staples,429.66,13,0.2,130.32
+ORD-2021-100470,2022-05-13,Same Day,Corporate,East,Office Supplies,Staples,471.71,9,0.0,94.42
+ORD-2021-100471,2022-01-07,First Class,Consumer,East,Office Supplies,Binders,884.55,14,0.0,143.49
+ORD-2021-100472,2023-08-26,Second Class,Consumer,East,Furniture,Tables,756.28,2,0.1,95.26
+ORD-2021-100473,2023-11-12,Second Class,Corporate,South,Office Supplies,Binders,201.73,10,0.1,40.85
+ORD-2021-100474,2023-01-10,Standard Class,Consumer,West,Furniture,Tables,444.92,4,0.0,30.8
+ORD-2021-100475,2022-01-14,Same Day,Corporate,South,Technology,Smartphones,2654.95,2,0.1,518.76
+ORD-2021-100476,2022-09-04,Second Class,Home Office,West,Office Supplies,Paper,378.15,4,0.1,103.19
+ORD-2021-100477,2022-06-07,First Class,Consumer,South,Office Supplies,Binders,309.84,4,0.0,95.03
+ORD-2021-100478,2022-03-08,Standard Class,Consumer,South,Office Supplies,Paper,1271.96,19,0.1,322.13
+ORD-2021-100479,2023-11-07,Standard Class,Corporate,East,Technology,Smartphones,186.41,1,0.0,47.96
+ORD-2021-100480,2022-02-22,Second Class,Corporate,East,Furniture,Sofas,374.23,3,0.0,24.89
+ORD-2021-100481,2022-04-29,Second Class,Consumer,South,Technology,Laptops,479.03,1,0.0,91.32
+ORD-2021-100482,2022-03-30,First Class,Corporate,Central,Office Supplies,Paper,1612.29,14,0.0,294.93
+ORD-2021-100483,2023-06-23,First Class,Corporate,West,Office Supplies,Binders,955.9,10,0.0,247.2
+ORD-2021-100484,2022-02-28,First Class,Consumer,West,Furniture,Bookcases,256.08,3,0.3,40.89
+ORD-2021-100485,2021-03-09,Standard Class,Consumer,West,Furniture,Desks,290.53,3,0.3,32.79
+ORD-2021-100486,2023-05-02,First Class,Home Office,West,Office Supplies,Envelopes,1692.67,17,0.0,472.45
+ORD-2021-100487,2021-05-20,First Class,Consumer,West,Office Supplies,Binders,306.84,16,0.0,87.79
+ORD-2021-100488,2022-02-23,Same Day,Consumer,South,Office Supplies,Envelopes,1238.29,18,0.0,352.27
+ORD-2021-100489,2022-12-17,First Class,Consumer,Central,Office Supplies,Pens,286.62,4,0.0,53.14
+ORD-2021-100490,2021-07-16,First Class,Consumer,West,Office Supplies,Envelopes,193.43,2,0.0,51.75
+ORD-2021-100491,2023-05-07,Same Day,Consumer,West,Office Supplies,Envelopes,1334.36,14,0.2,456.78
+ORD-2021-100492,2021-01-19,First Class,Corporate,Central,Furniture,Bookcases,958.86,4,0.0,136.47
+ORD-2021-100493,2021-03-07,Second Class,Home Office,Central,Furniture,Tables,1294.96,2,0.0,170.05
+ORD-2021-100494,2023-01-10,Second Class,Consumer,South,Furniture,Tables,647.55,2,0.2,26.91
+ORD-2021-100495,2022-01-25,Standard Class,Consumer,South,Office Supplies,Envelopes,811.41,11,0.1,235.43
+ORD-2021-100496,2021-12-11,First Class,Consumer,Central,Office Supplies,Binders,585.76,19,0.0,184.81
+ORD-2021-100497,2023-03-27,First Class,Consumer,Central,Office Supplies,Staples,419.41,8,0.0,114.09
+ORD-2021-100498,2021-07-20,Second Class,Corporate,West,Furniture,Sofas,341.62,1,0.0,37.4
+ORD-2021-100499,2021-07-10,Standard Class,Home Office,East,Technology,Monitors,2506.2,3,0.1,532.88
+ORD-2021-100500,2021-01-25,Standard Class,Consumer,South,Technology,Monitors,4715.24,3,0.0,970.66
+ORD-2021-100501,2021-10-08,First Class,Consumer,Central,Office Supplies,Pens,42.65,1,0.0,8.69
+ORD-2021-100502,2022-04-13,Second Class,Corporate,East,Furniture,Office Chairs,1870.86,4,0.2,121.28
+ORD-2021-100503,2022-01-30,Standard Class,Consumer,East,Furniture,Tables,2073.49,4,0.1,271.45
+ORD-2021-100504,2023-08-29,Standard Class,Consumer,West,Furniture,Office Chairs,1459.15,4,0.2,223.37
+ORD-2021-100505,2021-05-26,First Class,Consumer,Central,Office Supplies,Paper,1097.97,14,0.0,177.24
+ORD-2021-100506,2022-04-01,Same Day,Consumer,West,Technology,Keyboards,738.34,1,0.0,174.84
+ORD-2021-100507,2023-05-07,Standard Class,Consumer,South,Office Supplies,Envelopes,1675.33,18,0.0,361.39
+ORD-2021-100508,2023-03-07,Same Day,Corporate,East,Office Supplies,Envelopes,127.44,3,0.1,30.01
+ORD-2021-100509,2023-10-07,First Class,Corporate,West,Office Supplies,Pens,708.4,9,0.2,158.71
+ORD-2021-100510,2021-01-28,Same Day,Corporate,Central,Office Supplies,Binders,1529.87,16,0.0,378.24
+ORD-2021-100511,2023-10-12,Same Day,Corporate,East,Technology,Tablets,3175.34,2,0.0,754.58
+ORD-2021-100512,2023-01-03,First Class,Consumer,East,Technology,Keyboards,1594.84,3,0.0,193.92
+ORD-2021-100513,2021-12-27,Same Day,Home Office,West,Technology,Keyboards,1988.51,2,0.2,536.59
+ORD-2021-100514,2022-10-17,Second Class,Home Office,Central,Furniture,Bookcases,235.54,2,0.2,17.74
+ORD-2021-100515,2021-04-07,Second Class,Consumer,South,Furniture,Bookcases,646.7,3,0.1,101.6
+ORD-2021-100516,2022-05-20,First Class,Corporate,East,Furniture,Sofas,2126.72,4,0.3,362.71
+ORD-2021-100517,2021-11-30,First Class,Consumer,South,Office Supplies,Envelopes,302.59,18,0.2,70.07
+ORD-2021-100518,2021-10-24,Same Day,Corporate,Central,Technology,Monitors,1681.52,3,0.0,429.51
+ORD-2021-100519,2022-02-09,First Class,Home Office,East,Furniture,Tables,372.9,1,0.0,23.87
+ORD-2021-100520,2022-03-11,Standard Class,Consumer,East,Office Supplies,Envelopes,267.8,5,0.1,75.69
+ORD-2021-100521,2023-06-18,First Class,Consumer,Central,Furniture,Sofas,611.97,1,0.0,36.25
+ORD-2021-100522,2021-12-08,Standard Class,Corporate,Central,Office Supplies,Envelopes,511.25,5,0.0,170.83
+ORD-2021-100523,2021-01-01,Second Class,Consumer,East,Office Supplies,Binders,220.45,2,0.0,40.47
+ORD-2021-100524,2021-12-03,Second Class,Corporate,West,Office Supplies,Binders,289.08,11,0.2,86.38
+ORD-2021-100525,2021-09-12,Standard Class,Consumer,South,Technology,Tablets,1110.34,1,0.2,189.34
+ORD-2021-100526,2023-08-02,Same Day,Consumer,Central,Office Supplies,Pens,1788.56,19,0.1,279.63
+ORD-2021-100527,2021-09-30,Standard Class,Corporate,South,Office Supplies,Paper,749.45,14,0.2,172.17
+ORD-2021-100528,2021-09-15,Standard Class,Consumer,West,Office Supplies,Binders,416.51,6,0.3,145.1
+ORD-2021-100529,2021-09-03,Standard Class,Consumer,East,Technology,Monitors,524.58,1,0.3,135.16
+ORD-2021-100530,2021-03-07,First Class,Home Office,West,Office Supplies,Paper,600.22,17,0.1,127.8
+ORD-2021-100531,2021-03-19,Standard Class,Consumer,Central,Office Supplies,Pens,98.63,1,0.1,30.99
+ORD-2021-100532,2021-07-04,Second Class,Home Office,West,Technology,Laptops,2494.41,2,0.2,479.23
+ORD-2021-100533,2021-08-07,Second Class,Home Office,South,Furniture,Office Chairs,657.37,3,0.3,107.14
+ORD-2021-100534,2022-05-05,Second Class,Consumer,Central,Furniture,Bookcases,1368.82,2,0.1,196.46
+ORD-2021-100535,2022-03-29,First Class,Consumer,West,Technology,Smartphones,431.38,2,0.0,59.44
+ORD-2021-100536,2023-11-04,Second Class,Consumer,West,Furniture,Tables,528.61,3,0.1,82.51
+ORD-2021-100537,2021-07-30,Second Class,Corporate,East,Furniture,Sofas,159.79,1,0.2,18.27
+ORD-2021-100538,2022-09-08,Second Class,Home Office,South,Office Supplies,Paper,493.27,6,0.0,109.11
+ORD-2021-100539,2021-08-04,Same Day,Consumer,East,Office Supplies,Envelopes,226.17,10,0.3,59.46
+ORD-2021-100540,2022-06-01,Standard Class,Consumer,Central,Office Supplies,Pens,237.36,4,0.0,60.16
+ORD-2021-100541,2022-10-30,Second Class,Consumer,East,Office Supplies,Paper,176.54,6,0.1,33.62
+ORD-2021-100542,2022-03-12,Standard Class,Home Office,West,Furniture,Office Chairs,787.78,4,0.3,65.44
+ORD-2021-100543,2023-08-27,Same Day,Corporate,Central,Office Supplies,Paper,714.58,13,0.2,232.47
+ORD-2021-100544,2021-05-06,First Class,Home Office,West,Office Supplies,Paper,81.62,15,0.0,26.62
+ORD-2021-100545,2023-10-04,Same Day,Corporate,West,Furniture,Tables,769.48,2,0.1,58.98
+ORD-2021-100546,2021-11-24,First Class,Corporate,South,Furniture,Desks,1733.22,4,0.0,152.28
+ORD-2021-100547,2022-01-07,Same Day,Corporate,Central,Office Supplies,Staples,67.63,1,0.0,10.84
+ORD-2021-100548,2022-06-10,First Class,Corporate,East,Furniture,Sofas,1245.19,2,0.0,144.94
+ORD-2021-100549,2023-11-26,Standard Class,Consumer,East,Furniture,Office Chairs,1599.37,3,0.2,201.27
+ORD-2021-100550,2023-01-16,Standard Class,Corporate,East,Office Supplies,Staples,1306.79,16,0.0,196.27
+ORD-2021-100551,2022-08-26,Same Day,Home Office,Central,Furniture,Sofas,616.74,3,0.0,105.72
+ORD-2021-100552,2023-10-23,Same Day,Consumer,East,Office Supplies,Staples,835.94,13,0.0,275.43
+ORD-2021-100553,2023-07-25,Standard Class,Consumer,East,Office Supplies,Envelopes,485.11,11,0.0,80.94
+ORD-2021-100554,2022-08-10,Same Day,Corporate,West,Technology,Monitors,1078.46,1,0.1,163.46
+ORD-2021-100555,2023-03-20,Same Day,Home Office,Central,Furniture,Bookcases,695.39,3,0.3,97.84
+ORD-2021-100556,2021-05-13,Second Class,Corporate,West,Technology,Smartphones,1948.74,3,0.0,364.04
+ORD-2021-100557,2022-10-01,Standard Class,Home Office,Central,Technology,Smartphones,354.78,1,0.0,81.53
+ORD-2021-100558,2022-08-02,Same Day,Consumer,Central,Office Supplies,Binders,139.07,4,0.2,26.36
+ORD-2021-100559,2022-04-25,Same Day,Corporate,East,Office Supplies,Paper,309.34,12,0.3,67.87
+ORD-2021-100560,2021-02-10,Second Class,Corporate,East,Furniture,Office Chairs,1877.24,4,0.0,299.06
+ORD-2021-100561,2023-01-07,Same Day,Consumer,West,Office Supplies,Paper,262.71,6,0.0,71.68
+ORD-2021-100562,2023-07-07,Second Class,Consumer,West,Furniture,Desks,663.97,3,0.2,50.3
+ORD-2021-100563,2022-03-17,Same Day,Corporate,East,Technology,Smartphones,2553.52,3,0.0,309.58
+ORD-2021-100564,2021-02-13,Second Class,Consumer,West,Office Supplies,Paper,917.63,18,0.1,201.18
+ORD-2021-100565,2022-03-19,First Class,Consumer,South,Furniture,Sofas,1431.16,2,0.2,251.61
+ORD-2021-100566,2022-05-14,Same Day,Corporate,West,Furniture,Office Chairs,1425.76,3,0.0,109.97
+ORD-2021-100567,2022-08-23,Same Day,Consumer,West,Office Supplies,Envelopes,311.08,13,0.0,66.41
+ORD-2021-100568,2023-03-26,Standard Class,Home Office,Central,Office Supplies,Paper,331.38,5,0.0,89.69
+ORD-2021-100569,2022-09-29,First Class,Consumer,East,Furniture,Desks,2550.26,4,0.1,159.35
+ORD-2021-100570,2023-07-15,First Class,Consumer,West,Office Supplies,Envelopes,376.6,7,0.1,113.76
+ORD-2021-100571,2021-09-05,Standard Class,Consumer,Central,Office Supplies,Staples,379.56,5,0.0,132.51
+ORD-2021-100572,2023-11-09,Standard Class,Consumer,South,Technology,Monitors,1928.01,3,0.1,340.47
+ORD-2021-100573,2023-08-28,Same Day,Corporate,East,Furniture,Tables,543.96,4,0.1,52.45
+ORD-2021-100574,2022-05-03,Standard Class,Consumer,South,Office Supplies,Envelopes,855.87,14,0.0,145.37
+ORD-2021-100575,2021-08-13,Second Class,Home Office,Central,Furniture,Office Chairs,1468.72,2,0.0,122.55
+ORD-2021-100576,2021-02-21,First Class,Home Office,South,Furniture,Tables,858.78,3,0.2,79.7
+ORD-2021-100577,2021-08-28,First Class,Home Office,West,Office Supplies,Envelopes,382.64,9,0.0,102.78
+ORD-2021-100578,2021-11-25,First Class,Consumer,West,Furniture,Tables,1406.8,3,0.0,187.0
+ORD-2021-100579,2021-01-19,Standard Class,Corporate,East,Technology,Monitors,1702.22,3,0.2,298.71
+ORD-2021-100580,2023-05-24,Second Class,Consumer,South,Office Supplies,Paper,951.21,15,0.0,328.93
+ORD-2021-100581,2023-05-24,Second Class,Corporate,Central,Office Supplies,Binders,417.61,4,0.0,141.06
+ORD-2021-100582,2022-06-11,First Class,Home Office,West,Office Supplies,Binders,51.63,4,0.0,16.81
+ORD-2021-100583,2022-07-16,Standard Class,Home Office,West,Technology,Tablets,1133.9,2,0.1,284.72
+ORD-2021-100584,2022-06-01,Standard Class,Corporate,West,Technology,Tablets,367.74,1,0.3,58.8
+ORD-2021-100585,2022-05-09,Same Day,Consumer,East,Technology,Smartphones,1711.01,3,0.0,474.07
+ORD-2021-100586,2021-02-13,Same Day,Consumer,West,Technology,Laptops,186.05,1,0.0,19.26
+ORD-2021-100587,2021-01-12,Same Day,Corporate,West,Office Supplies,Pens,74.09,1,0.2,19.54
+ORD-2021-100588,2023-05-10,First Class,Home Office,East,Furniture,Desks,1343.08,4,0.3,228.01
+ORD-2021-100589,2022-09-27,Standard Class,Consumer,South,Technology,Laptops,492.97,1,0.2,122.38
+ORD-2021-100590,2023-03-11,Standard Class,Consumer,East,Technology,Keyboards,740.3,1,0.0,108.52
+ORD-2021-100591,2023-05-20,First Class,Consumer,West,Office Supplies,Pens,1461.1,19,0.0,496.3
+ORD-2021-100592,2021-10-10,Second Class,Consumer,East,Office Supplies,Pens,226.97,4,0.0,68.03
+ORD-2021-100593,2021-04-17,Same Day,Home Office,West,Furniture,Bookcases,125.68,1,0.0,20.04
+ORD-2021-100594,2022-07-19,First Class,Corporate,East,Technology,Tablets,2854.35,2,0.2,476.03
+ORD-2021-100595,2023-05-07,Standard Class,Consumer,East,Technology,Laptops,759.11,1,0.2,146.13
+ORD-2021-100596,2021-09-16,Second Class,Corporate,West,Office Supplies,Binders,150.55,7,0.0,37.97
+ORD-2021-100597,2022-09-16,Same Day,Consumer,South,Technology,Tablets,2847.9,2,0.1,759.39
+ORD-2021-100598,2021-09-25,Second Class,Home Office,East,Technology,Monitors,4711.8,3,0.1,937.95
+ORD-2021-100599,2021-06-25,Same Day,Home Office,East,Office Supplies,Staples,398.36,16,0.0,118.43
+ORD-2021-100600,2022-06-22,First Class,Consumer,East,Office Supplies,Binders,603.13,18,0.2,91.29
+ORD-2021-100601,2023-05-12,First Class,Corporate,East,Furniture,Desks,370.97,1,0.1,52.02
+ORD-2021-100602,2023-03-21,Standard Class,Corporate,West,Furniture,Desks,809.58,4,0.2,110.27
+ORD-2021-100603,2021-05-11,Same Day,Corporate,South,Furniture,Bookcases,122.87,1,0.1,10.9
+ORD-2021-100604,2021-08-22,Standard Class,Consumer,West,Office Supplies,Paper,470.53,10,0.1,71.28
+ORD-2021-100605,2022-05-02,Same Day,Consumer,South,Furniture,Tables,1314.77,4,0.0,110.92
+ORD-2021-100606,2022-01-29,Second Class,Home Office,South,Furniture,Sofas,2316.72,4,0.1,168.05
+ORD-2021-100607,2023-08-07,Second Class,Consumer,West,Technology,Tablets,2648.71,3,0.0,651.83
+ORD-2021-100608,2021-09-04,Standard Class,Home Office,Central,Office Supplies,Envelopes,974.0,12,0.0,249.63
+ORD-2021-100609,2022-07-22,Same Day,Consumer,West,Office Supplies,Envelopes,792.49,10,0.1,219.0
+ORD-2021-100610,2021-07-19,Same Day,Consumer,East,Technology,Keyboards,981.82,1,0.0,107.5
+ORD-2021-100611,2021-11-30,Standard Class,Consumer,East,Technology,Laptops,1879.72,2,0.2,461.34
+ORD-2021-100612,2022-12-09,Second Class,Corporate,South,Furniture,Office Chairs,1094.06,3,0.2,82.33
+ORD-2021-100613,2021-05-27,Second Class,Corporate,West,Technology,Monitors,2582.42,2,0.0,360.66
+ORD-2021-100614,2021-10-20,Standard Class,Corporate,East,Technology,Tablets,1322.08,1,0.2,162.93
+ORD-2021-100615,2022-05-03,Second Class,Consumer,Central,Technology,Smartphones,3431.46,3,0.3,580.98
+ORD-2021-100616,2023-10-18,Same Day,Corporate,East,Office Supplies,Paper,1970.18,19,0.0,467.63
+ORD-2021-100617,2021-03-24,First Class,Home Office,Central,Furniture,Tables,552.02,3,0.3,97.39
+ORD-2021-100618,2022-08-14,First Class,Consumer,South,Technology,Smartphones,570.9,1,0.0,150.79
+ORD-2021-100619,2022-05-18,First Class,Corporate,South,Technology,Smartphones,385.47,2,0.2,70.72
+ORD-2021-100620,2022-01-06,Standard Class,Home Office,East,Office Supplies,Staples,330.29,3,0.0,81.11
+ORD-2021-100621,2021-12-12,Same Day,Consumer,Central,Office Supplies,Paper,279.42,16,0.1,44.14
+ORD-2021-100622,2021-03-26,Second Class,Consumer,East,Office Supplies,Envelopes,443.55,6,0.1,110.98
+ORD-2021-100623,2023-01-06,Same Day,Consumer,East,Office Supplies,Pens,277.75,8,0.2,92.28
+ORD-2021-100624,2022-08-01,Same Day,Corporate,Central,Office Supplies,Paper,719.91,10,0.0,191.85
+ORD-2021-100625,2023-07-10,Standard Class,Corporate,West,Technology,Keyboards,250.42,2,0.3,34.19
+ORD-2021-100626,2023-03-17,Second Class,Consumer,West,Furniture,Bookcases,2134.92,4,0.1,299.29
+ORD-2021-100627,2021-12-01,Same Day,Corporate,West,Technology,Tablets,3787.41,3,0.1,1035.07
+ORD-2021-100628,2022-11-09,Second Class,Corporate,South,Furniture,Sofas,1153.28,2,0.2,152.76
+ORD-2021-100629,2023-11-15,First Class,Consumer,Central,Office Supplies,Staples,63.67,9,0.2,11.67
+ORD-2021-100630,2021-01-17,Same Day,Consumer,West,Technology,Tablets,5009.66,3,0.0,1083.42
+ORD-2021-100631,2021-12-05,Second Class,Corporate,Central,Office Supplies,Paper,169.55,3,0.0,31.04
+ORD-2021-100632,2022-05-17,First Class,Home Office,West,Furniture,Desks,292.35,1,0.0,48.36
+ORD-2021-100633,2021-07-28,Standard Class,Corporate,East,Technology,Tablets,3028.38,3,0.0,468.41
+ORD-2021-100634,2022-04-09,Same Day,Consumer,East,Office Supplies,Paper,741.29,13,0.0,140.43
+ORD-2021-100635,2022-12-20,First Class,Consumer,South,Technology,Tablets,1036.5,1,0.0,144.38
+ORD-2021-100636,2022-09-16,Same Day,Home Office,East,Furniture,Desks,1525.12,2,0.0,133.97
+ORD-2021-100637,2021-05-25,Standard Class,Consumer,Central,Office Supplies,Pens,171.22,2,0.2,29.35
+ORD-2021-100638,2022-04-25,First Class,Consumer,Central,Office Supplies,Staples,691.78,17,0.0,117.37
+ORD-2021-100639,2022-06-04,Second Class,Corporate,West,Technology,Keyboards,2870.78,2,0.1,758.45
+ORD-2021-100640,2022-11-18,First Class,Consumer,West,Furniture,Desks,559.44,4,0.3,92.72
+ORD-2021-100641,2023-09-23,Standard Class,Consumer,West,Furniture,Desks,481.75,2,0.2,19.75
+ORD-2021-100642,2022-07-05,Second Class,Home Office,South,Furniture,Office Chairs,1463.98,2,0.0,261.16
+ORD-2021-100643,2023-06-13,First Class,Consumer,West,Technology,Monitors,1548.44,2,0.0,180.63
+ORD-2021-100644,2021-05-31,Same Day,Home Office,Central,Office Supplies,Binders,22.5,2,0.0,3.69
+ORD-2021-100645,2022-06-14,Standard Class,Consumer,West,Office Supplies,Paper,122.66,10,0.0,36.35
+ORD-2021-100646,2023-06-13,Same Day,Consumer,South,Office Supplies,Pens,481.25,11,0.2,109.75
+ORD-2021-100647,2021-06-19,First Class,Home Office,West,Furniture,Desks,1900.65,4,0.2,80.46
+ORD-2021-100648,2022-07-09,First Class,Consumer,Central,Furniture,Bookcases,170.61,1,0.2,11.42
+ORD-2021-100649,2022-10-05,Same Day,Consumer,West,Furniture,Bookcases,1450.96,4,0.2,98.59
+ORD-2021-100650,2023-12-12,Standard Class,Consumer,South,Office Supplies,Pens,588.41,12,0.0,129.65
+ORD-2021-100651,2021-02-01,Second Class,Corporate,Central,Office Supplies,Paper,67.24,1,0.0,16.65
+ORD-2021-100652,2022-06-17,Second Class,Consumer,South,Office Supplies,Envelopes,833.87,17,0.3,270.0
+ORD-2021-100653,2021-03-31,Second Class,Corporate,Central,Office Supplies,Pens,180.23,6,0.0,57.01
+ORD-2021-100654,2022-05-15,Standard Class,Home Office,Central,Furniture,Bookcases,202.54,1,0.0,25.77
+ORD-2021-100655,2023-10-12,Second Class,Consumer,West,Furniture,Office Chairs,1325.09,2,0.0,76.24
+ORD-2021-100656,2021-12-02,Standard Class,Consumer,Central,Office Supplies,Binders,277.57,3,0.2,55.26
+ORD-2021-100657,2021-03-28,Second Class,Home Office,Central,Office Supplies,Staples,559.72,13,0.0,129.51
+ORD-2021-100658,2021-11-05,Standard Class,Consumer,West,Office Supplies,Paper,522.8,10,0.0,175.14
+ORD-2021-100659,2023-01-15,Same Day,Consumer,East,Office Supplies,Pens,239.82,3,0.2,67.16
+ORD-2021-100660,2022-11-14,Second Class,Home Office,Central,Technology,Monitors,259.8,1,0.3,44.7
+ORD-2021-100661,2023-09-21,Second Class,Home Office,East,Furniture,Tables,485.38,4,0.2,34.07
+ORD-2021-100662,2021-02-24,Standard Class,Home Office,West,Technology,Keyboards,1072.85,3,0.1,218.48
+ORD-2021-100663,2021-01-16,Second Class,Consumer,West,Office Supplies,Staples,189.51,3,0.1,30.3
+ORD-2021-100664,2023-06-15,Second Class,Corporate,South,Technology,Keyboards,1000.88,1,0.2,190.75
+ORD-2021-100665,2023-08-14,Second Class,Consumer,Central,Furniture,Bookcases,524.48,1,0.1,27.13
+ORD-2021-100666,2022-11-13,Same Day,Consumer,West,Technology,Keyboards,1353.43,1,0.2,246.18
+ORD-2021-100667,2022-04-03,Second Class,Consumer,East,Furniture,Tables,1637.36,3,0.3,286.26
+ORD-2021-100668,2021-04-21,Standard Class,Corporate,West,Furniture,Tables,1595.63,3,0.1,265.52
+ORD-2021-100669,2022-02-26,Same Day,Corporate,Central,Office Supplies,Binders,265.28,5,0.0,46.54
+ORD-2021-100670,2022-07-09,Second Class,Consumer,Central,Technology,Keyboards,1494.13,1,0.0,277.04
+ORD-2021-100671,2022-01-09,Second Class,Corporate,East,Furniture,Tables,1184.77,2,0.2,187.85
+ORD-2021-100672,2023-09-22,Second Class,Home Office,Central,Office Supplies,Envelopes,149.05,2,0.0,32.32
+ORD-2021-100673,2022-05-20,Same Day,Consumer,West,Office Supplies,Pens,516.03,16,0.2,148.57
+ORD-2021-100674,2021-12-26,Standard Class,Corporate,West,Office Supplies,Staples,332.85,9,0.0,83.05
+ORD-2021-100675,2022-06-20,Second Class,Consumer,Central,Technology,Tablets,1866.15,3,0.0,375.98
+ORD-2021-100676,2023-08-16,Same Day,Consumer,South,Office Supplies,Envelopes,409.87,10,0.1,83.41
+ORD-2021-100677,2021-12-19,Same Day,Corporate,East,Technology,Keyboards,331.48,2,0.2,49.24
+ORD-2021-100678,2021-08-10,Same Day,Corporate,Central,Furniture,Tables,408.63,3,0.2,73.52
+ORD-2021-100679,2022-02-16,Same Day,Consumer,West,Office Supplies,Pens,1655.56,18,0.0,312.9
+ORD-2021-100680,2023-07-20,Standard Class,Consumer,Central,Technology,Tablets,1646.72,2,0.2,196.8
+ORD-2021-100681,2023-12-24,Second Class,Consumer,West,Office Supplies,Paper,301.34,12,0.0,77.76
+ORD-2021-100682,2023-03-04,Same Day,Corporate,West,Furniture,Bookcases,268.19,2,0.3,29.26
+ORD-2021-100683,2022-05-08,Standard Class,Consumer,South,Technology,Keyboards,1463.36,3,0.0,161.07
+ORD-2021-100684,2022-07-15,Second Class,Home Office,West,Furniture,Office Chairs,1382.79,3,0.1,226.14
+ORD-2021-100685,2023-11-29,Same Day,Consumer,West,Furniture,Sofas,98.03,1,0.0,4.14
+ORD-2021-100686,2021-08-06,Standard Class,Consumer,West,Technology,Smartphones,5399.25,3,0.0,1212.38
+ORD-2021-100687,2023-02-10,Same Day,Consumer,West,Office Supplies,Staples,102.58,2,0.0,26.09
+ORD-2021-100688,2023-05-14,Same Day,Consumer,East,Office Supplies,Staples,1084.27,13,0.0,312.81
+ORD-2021-100689,2022-09-12,Same Day,Corporate,West,Office Supplies,Binders,27.04,5,0.2,8.37
+ORD-2021-100690,2023-11-13,Same Day,Consumer,West,Office Supplies,Staples,141.44,12,0.1,32.26
+ORD-2021-100691,2023-07-13,First Class,Consumer,West,Technology,Tablets,3638.85,3,0.0,638.64
+ORD-2021-100692,2023-04-09,Second Class,Corporate,East,Office Supplies,Paper,1196.36,16,0.0,224.32
+ORD-2021-100693,2021-12-25,First Class,Consumer,South,Technology,Monitors,715.57,3,0.3,76.35
+ORD-2021-100694,2022-07-24,Second Class,Consumer,South,Office Supplies,Binders,436.04,18,0.1,138.88
+ORD-2021-100695,2022-01-19,Same Day,Corporate,West,Office Supplies,Pens,178.82,2,0.2,43.02
+ORD-2021-100696,2023-07-20,First Class,Corporate,Central,Office Supplies,Envelopes,699.28,13,0.2,183.58
+ORD-2021-100697,2021-04-04,Standard Class,Corporate,West,Furniture,Sofas,689.67,3,0.3,65.19
+ORD-2021-100698,2021-04-02,First Class,Consumer,South,Office Supplies,Paper,989.23,14,0.2,151.89
+ORD-2021-100699,2022-07-06,Standard Class,Corporate,West,Furniture,Office Chairs,145.73,2,0.2,16.56
+ORD-2022-100700,2022-01-10,Second Class,Consumer,Central,Office Supplies,Staples,320.15,13,0.1,84.98
+ORD-2022-100701,2022-01-29,First Class,Corporate,East,Office Supplies,Pens,143.69,10,0.0,40.77
+ORD-2022-100702,2022-02-28,Same Day,Home Office,West,Furniture,Office Chairs,239.32,1,0.2,17.72
+ORD-2022-100703,2021-04-26,Same Day,Corporate,South,Furniture,Tables,1262.11,2,0.0,196.17
+ORD-2022-100704,2023-02-17,First Class,Corporate,South,Office Supplies,Envelopes,70.15,12,0.0,10.66
+ORD-2022-100705,2023-11-01,Second Class,Consumer,East,Office Supplies,Paper,230.9,4,0.3,73.82
+ORD-2022-100706,2022-11-24,Standard Class,Corporate,West,Furniture,Sofas,443.59,1,0.1,69.3
+ORD-2022-100707,2022-09-29,Same Day,Corporate,East,Technology,Monitors,3084.88,2,0.1,802.59
+ORD-2022-100708,2022-11-20,Second Class,Consumer,West,Office Supplies,Pens,718.47,13,0.2,146.01
+ORD-2022-100709,2021-06-03,First Class,Corporate,Central,Technology,Laptops,1761.74,2,0.0,334.16
+ORD-2022-100710,2021-08-11,Same Day,Home Office,Central,Office Supplies,Envelopes,1613.18,17,0.1,455.03
+ORD-2022-100711,2021-08-17,Second Class,Corporate,West,Furniture,Sofas,744.84,3,0.0,71.09
+ORD-2022-100712,2021-10-23,Standard Class,Corporate,Central,Office Supplies,Binders,289.05,3,0.1,62.8
+ORD-2022-100713,2022-06-24,Same Day,Corporate,East,Technology,Smartphones,1076.26,3,0.2,289.98
+ORD-2022-100714,2023-11-12,First Class,Consumer,Central,Technology,Monitors,3184.76,2,0.0,472.6
+ORD-2022-100715,2022-06-15,Standard Class,Home Office,East,Office Supplies,Envelopes,103.44,12,0.3,32.92
+ORD-2022-100716,2023-01-21,Same Day,Consumer,Central,Technology,Laptops,3540.26,2,0.0,958.64
+ORD-2022-100717,2023-10-20,Standard Class,Consumer,East,Office Supplies,Envelopes,745.04,10,0.2,178.67
+ORD-2022-100718,2022-08-15,First Class,Corporate,Central,Office Supplies,Paper,729.65,8,0.0,195.91
+ORD-2022-100719,2021-06-29,Standard Class,Home Office,East,Furniture,Desks,307.1,1,0.0,25.14
+ORD-2022-100720,2021-01-29,First Class,Consumer,West,Furniture,Sofas,235.67,1,0.1,41.2
+ORD-2022-100721,2021-11-11,First Class,Corporate,West,Furniture,Bookcases,485.0,1,0.1,77.42
+ORD-2022-100722,2022-07-11,Standard Class,Corporate,South,Technology,Laptops,534.29,1,0.0,125.29
+ORD-2022-100723,2021-07-24,First Class,Corporate,West,Technology,Tablets,207.99,1,0.2,48.12
+ORD-2022-100724,2021-05-07,Second Class,Consumer,South,Furniture,Sofas,694.81,2,0.0,35.13
+ORD-2022-100725,2021-07-26,Standard Class,Corporate,East,Furniture,Bookcases,666.07,1,0.1,58.01
+ORD-2022-100726,2022-04-30,First Class,Consumer,East,Technology,Laptops,701.27,1,0.0,131.19
+ORD-2022-100727,2021-11-07,First Class,Consumer,East,Office Supplies,Pens,1808.16,17,0.0,388.22
+ORD-2022-100728,2022-09-06,Same Day,Corporate,East,Office Supplies,Staples,346.1,7,0.0,52.32
+ORD-2022-100729,2022-07-05,Second Class,Home Office,East,Office Supplies,Staples,162.29,2,0.0,48.35
+ORD-2022-100730,2021-07-29,First Class,Consumer,East,Furniture,Office Chairs,2621.6,4,0.1,169.91
+ORD-2022-100731,2021-10-03,First Class,Consumer,West,Office Supplies,Pens,1696.57,17,0.1,405.94
+ORD-2022-100732,2021-10-10,First Class,Consumer,East,Furniture,Bookcases,3004.99,4,0.0,514.21
+ORD-2022-100733,2021-04-22,First Class,Consumer,West,Technology,Laptops,1216.81,1,0.1,203.0
+ORD-2022-100734,2023-04-21,Second Class,Corporate,Central,Furniture,Sofas,1579.69,2,0.1,241.84
+ORD-2022-100735,2023-10-16,Standard Class,Corporate,South,Office Supplies,Pens,923.43,9,0.1,306.0
+ORD-2022-100736,2022-06-26,Same Day,Corporate,Central,Furniture,Desks,2441.08,3,0.0,267.67
+ORD-2022-100737,2023-08-06,Second Class,Consumer,South,Office Supplies,Binders,83.74,2,0.0,16.57
+ORD-2022-100738,2022-01-29,Same Day,Corporate,Central,Technology,Smartphones,1187.03,1,0.2,278.19
+ORD-2022-100739,2021-05-23,Same Day,Consumer,Central,Technology,Tablets,1440.57,2,0.0,370.51
+ORD-2022-100740,2023-08-16,First Class,Corporate,Central,Technology,Keyboards,443.33,2,0.0,96.64
+ORD-2022-100741,2022-02-13,Second Class,Consumer,Central,Technology,Keyboards,1752.77,3,0.2,240.83
+ORD-2022-100742,2023-03-23,Second Class,Corporate,Central,Technology,Smartphones,1242.07,1,0.0,305.05
+ORD-2022-100743,2023-07-22,Standard Class,Consumer,West,Technology,Tablets,1467.5,1,0.0,211.35
+ORD-2022-100744,2021-05-23,First Class,Consumer,East,Technology,Laptops,341.51,2,0.0,39.64
+ORD-2022-100745,2023-03-28,Standard Class,Home Office,South,Furniture,Office Chairs,435.31,4,0.0,22.88
+ORD-2022-100746,2021-09-02,Standard Class,Consumer,Central,Furniture,Desks,3043.56,4,0.1,187.79
+ORD-2022-100747,2021-06-06,Standard Class,Consumer,South,Office Supplies,Paper,668.8,9,0.2,176.59
+ORD-2022-100748,2023-12-24,First Class,Consumer,Central,Office Supplies,Paper,420.45,9,0.1,72.67
+ORD-2022-100749,2022-09-19,Second Class,Home Office,East,Technology,Tablets,1798.69,1,0.0,270.67
+ORD-2022-100750,2023-12-04,Standard Class,Home Office,Central,Technology,Smartphones,1599.83,3,0.0,236.09
+ORD-2022-100751,2023-03-18,Standard Class,Consumer,East,Office Supplies,Staples,1028.57,18,0.0,275.27
+ORD-2022-100752,2022-03-15,Second Class,Consumer,Central,Furniture,Office Chairs,1149.18,2,0.2,175.49
+ORD-2022-100753,2021-12-14,Standard Class,Consumer,West,Furniture,Desks,324.28,1,0.3,24.53
+ORD-2022-100754,2022-11-19,First Class,Corporate,West,Technology,Laptops,602.1,1,0.2,107.16
+ORD-2022-100755,2021-04-20,Standard Class,Consumer,East,Office Supplies,Envelopes,123.96,11,0.0,38.32
+ORD-2022-100756,2023-02-17,Second Class,Home Office,South,Technology,Tablets,1513.07,2,0.2,405.17
+ORD-2022-100757,2021-05-17,Same Day,Consumer,West,Technology,Smartphones,3127.72,2,0.1,362.88
+ORD-2022-100758,2022-11-09,Second Class,Consumer,West,Office Supplies,Envelopes,419.95,18,0.0,77.01
+ORD-2022-100759,2022-07-10,Standard Class,Consumer,South,Furniture,Bookcases,1145.28,4,0.3,82.17
+ORD-2022-100760,2022-11-19,Same Day,Consumer,West,Office Supplies,Pens,293.17,8,0.0,80.86
+ORD-2022-100761,2021-08-08,Standard Class,Consumer,South,Office Supplies,Pens,174.48,2,0.0,36.86
+ORD-2022-100762,2021-12-26,Same Day,Consumer,Central,Furniture,Sofas,1254.52,4,0.0,84.05
+ORD-2022-100763,2021-12-19,Same Day,Consumer,Central,Office Supplies,Envelopes,409.72,10,0.3,61.86
+ORD-2022-100764,2023-09-14,First Class,Consumer,East,Furniture,Bookcases,2527.81,3,0.0,368.62
+ORD-2022-100765,2022-06-12,First Class,Corporate,Central,Office Supplies,Paper,599.51,8,0.1,94.46
+ORD-2022-100766,2022-02-18,First Class,Corporate,West,Office Supplies,Binders,1306.6,12,0.0,451.52
+ORD-2022-100767,2022-08-05,Same Day,Corporate,Central,Office Supplies,Pens,196.45,12,0.0,63.49
+ORD-2022-100768,2022-02-23,Standard Class,Corporate,East,Office Supplies,Staples,598.5,16,0.0,166.16
+ORD-2022-100769,2022-06-05,Standard Class,Home Office,West,Furniture,Desks,272.12,1,0.2,25.47
+ORD-2022-100770,2021-03-21,Same Day,Consumer,East,Office Supplies,Binders,349.37,13,0.3,102.08
+ORD-2022-100771,2023-06-17,Second Class,Consumer,East,Office Supplies,Pens,742.08,16,0.0,172.7
+ORD-2022-100772,2023-10-19,First Class,Home Office,East,Office Supplies,Pens,1177.42,14,0.2,389.21
+ORD-2022-100773,2022-12-05,Standard Class,Corporate,West,Furniture,Tables,2485.99,4,0.2,251.2
+ORD-2022-100774,2023-03-01,First Class,Consumer,Central,Furniture,Office Chairs,369.21,1,0.0,58.32
+ORD-2022-100775,2021-09-20,Second Class,Consumer,South,Technology,Keyboards,575.15,2,0.0,150.3
+ORD-2022-100776,2022-12-26,Standard Class,Consumer,South,Office Supplies,Binders,250.4,5,0.0,75.96
+ORD-2022-100777,2021-09-30,First Class,Corporate,West,Furniture,Sofas,92.71,1,0.0,7.34
+ORD-2022-100778,2023-09-07,Standard Class,Consumer,South,Technology,Laptops,421.18,1,0.2,65.6
+ORD-2022-100779,2022-11-07,Same Day,Corporate,West,Office Supplies,Envelopes,101.36,19,0.0,28.72
+ORD-2022-100780,2021-10-18,Standard Class,Home Office,East,Office Supplies,Envelopes,282.96,5,0.0,91.28
+ORD-2022-100781,2022-02-24,First Class,Home Office,West,Furniture,Office Chairs,678.21,1,0.0,102.64
+ORD-2022-100782,2021-10-26,Standard Class,Consumer,West,Office Supplies,Envelopes,932.93,16,0.0,289.7
+ORD-2022-100783,2023-01-12,Same Day,Corporate,South,Furniture,Office Chairs,2873.53,4,0.0,295.99
+ORD-2022-100784,2021-01-15,Standard Class,Corporate,South,Furniture,Bookcases,172.7,2,0.1,8.71
+ORD-2022-100785,2022-01-03,First Class,Corporate,East,Technology,Laptops,4237.28,3,0.0,774.62
+ORD-2022-100786,2021-04-04,First Class,Consumer,Central,Technology,Monitors,300.04,1,0.0,36.87
+ORD-2022-100787,2023-09-02,Second Class,Consumer,West,Furniture,Sofas,61.26,1,0.3,11.01
+ORD-2022-100788,2023-11-28,First Class,Corporate,Central,Furniture,Desks,673.67,1,0.0,113.55
+ORD-2022-100789,2021-03-14,Same Day,Corporate,South,Technology,Keyboards,3878.24,3,0.0,1021.31
+ORD-2022-100790,2021-03-19,Second Class,Consumer,East,Office Supplies,Pens,665.76,18,0.0,225.71
+ORD-2022-100791,2023-12-14,First Class,Consumer,South,Office Supplies,Paper,269.01,3,0.0,75.66
+ORD-2022-100792,2021-08-28,Same Day,Corporate,Central,Furniture,Office Chairs,398.96,1,0.1,33.06
+ORD-2022-100793,2022-07-22,Second Class,Home Office,West,Office Supplies,Paper,418.38,9,0.2,111.37
+ORD-2022-100794,2021-02-26,Standard Class,Corporate,Central,Office Supplies,Envelopes,623.23,6,0.0,187.75
+ORD-2022-100795,2022-01-26,Same Day,Corporate,East,Furniture,Tables,130.22,1,0.2,23.29
+ORD-2022-100796,2023-05-05,Second Class,Consumer,West,Furniture,Sofas,1424.81,2,0.0,152.34
+ORD-2022-100797,2021-05-04,First Class,Home Office,West,Furniture,Office Chairs,560.87,1,0.2,36.29
+ORD-2022-100798,2023-11-04,Standard Class,Home Office,Central,Furniture,Sofas,765.19,2,0.0,124.34
+ORD-2022-100799,2022-02-24,Same Day,Consumer,West,Office Supplies,Envelopes,192.77,2,0.0,35.5
+ORD-2022-100800,2023-02-22,First Class,Corporate,Central,Office Supplies,Binders,1692.54,15,0.0,574.14
+ORD-2022-100801,2023-07-30,Standard Class,Home Office,South,Furniture,Desks,306.39,2,0.1,26.98
+ORD-2022-100802,2022-02-07,First Class,Home Office,West,Furniture,Tables,354.81,2,0.1,57.35
+ORD-2022-100803,2021-02-21,Standard Class,Consumer,East,Office Supplies,Staples,982.59,15,0.2,179.4
+ORD-2022-100804,2021-12-18,Standard Class,Home Office,West,Furniture,Bookcases,1492.17,4,0.3,264.86
+ORD-2022-100805,2022-03-24,Second Class,Corporate,East,Furniture,Bookcases,1043.86,3,0.0,53.34
+ORD-2022-100806,2022-12-04,Standard Class,Home Office,East,Furniture,Desks,357.17,4,0.1,17.87
+ORD-2022-100807,2021-02-25,Standard Class,Corporate,South,Technology,Laptops,258.02,1,0.2,50.3
+ORD-2022-100808,2023-03-02,Second Class,Home Office,South,Furniture,Office Chairs,129.56,1,0.1,6.35
+ORD-2022-100809,2023-11-25,Standard Class,Consumer,Central,Office Supplies,Binders,1652.17,17,0.0,390.02
+ORD-2022-100810,2021-11-22,Standard Class,Home Office,South,Office Supplies,Staples,1723.83,18,0.0,310.79
+ORD-2022-100811,2021-02-13,Same Day,Home Office,West,Furniture,Tables,493.62,1,0.2,41.91
+ORD-2022-100812,2023-06-10,Second Class,Consumer,East,Furniture,Office Chairs,689.12,1,0.0,98.78
+ORD-2022-100813,2021-03-30,First Class,Consumer,West,Office Supplies,Binders,1906.7,16,0.0,304.99
+ORD-2022-100814,2023-01-30,Second Class,Consumer,South,Office Supplies,Pens,796.54,13,0.0,139.9
+ORD-2022-100815,2022-12-09,Same Day,Corporate,Central,Furniture,Bookcases,364.34,4,0.0,42.35
+ORD-2022-100816,2023-08-17,Second Class,Consumer,South,Office Supplies,Binders,86.02,1,0.0,24.17
+ORD-2022-100817,2021-07-27,Second Class,Corporate,East,Furniture,Sofas,1637.49,2,0.0,184.52
+ORD-2022-100818,2022-02-02,Same Day,Consumer,West,Office Supplies,Binders,237.04,7,0.0,39.79
+ORD-2022-100819,2021-12-23,First Class,Corporate,East,Office Supplies,Envelopes,254.32,16,0.0,39.38
+ORD-2022-100820,2022-09-06,Second Class,Corporate,West,Office Supplies,Envelopes,1151.7,16,0.2,210.18
+ORD-2022-100821,2022-09-19,First Class,Corporate,West,Office Supplies,Binders,231.84,5,0.1,61.9
+ORD-2022-100822,2022-05-05,Same Day,Consumer,Central,Office Supplies,Binders,585.28,19,0.1,144.59
+ORD-2022-100823,2021-08-03,Standard Class,Corporate,West,Furniture,Office Chairs,1291.72,2,0.0,169.78
+ORD-2022-100824,2023-08-31,First Class,Consumer,Central,Furniture,Office Chairs,656.45,1,0.0,68.54
+ORD-2022-100825,2021-09-07,Standard Class,Consumer,South,Office Supplies,Binders,118.89,4,0.2,28.55
+ORD-2022-100826,2021-07-04,First Class,Corporate,South,Furniture,Bookcases,2290.59,3,0.0,263.64
+ORD-2022-100827,2022-10-28,Standard Class,Home Office,South,Office Supplies,Pens,783.43,19,0.2,273.62
+ORD-2022-100828,2023-07-06,Standard Class,Consumer,East,Office Supplies,Staples,479.04,6,0.0,138.75
+ORD-2022-100829,2023-07-24,Second Class,Corporate,East,Technology,Laptops,381.27,1,0.0,97.94
+ORD-2022-100830,2022-03-18,Standard Class,Consumer,East,Technology,Laptops,888.85,1,0.3,218.98
+ORD-2022-100831,2023-08-01,Standard Class,Corporate,East,Office Supplies,Envelopes,78.45,7,0.2,19.67
+ORD-2022-100832,2021-10-30,Second Class,Home Office,East,Office Supplies,Staples,96.12,1,0.0,22.4
+ORD-2022-100833,2023-11-19,Same Day,Consumer,West,Office Supplies,Staples,1683.16,18,0.0,528.71
+ORD-2022-100834,2022-07-08,Standard Class,Consumer,West,Office Supplies,Binders,1124.93,18,0.1,248.57
+ORD-2022-100835,2021-04-03,Same Day,Consumer,Central,Furniture,Office Chairs,533.41,3,0.0,32.44
+ORD-2022-100836,2021-11-17,Second Class,Home Office,South,Office Supplies,Staples,1404.66,19,0.3,376.71
+ORD-2022-100837,2023-06-28,Same Day,Consumer,Central,Office Supplies,Binders,1469.79,19,0.1,388.81
+ORD-2022-100838,2022-07-11,Standard Class,Consumer,East,Furniture,Sofas,1026.88,2,0.0,159.18
+ORD-2022-100839,2022-01-10,First Class,Consumer,West,Technology,Laptops,1523.19,1,0.0,377.32
+ORD-2022-100840,2021-07-04,Same Day,Consumer,Central,Office Supplies,Binders,631.77,11,0.2,210.59
+ORD-2022-100841,2022-06-20,Standard Class,Corporate,Central,Furniture,Office Chairs,1418.43,4,0.1,201.84
+ORD-2022-100842,2023-09-07,Second Class,Corporate,South,Furniture,Office Chairs,529.19,3,0.0,81.21
+ORD-2022-100843,2023-05-12,Same Day,Consumer,West,Office Supplies,Envelopes,552.72,15,0.1,118.3
+ORD-2022-100844,2021-07-15,Standard Class,Consumer,West,Office Supplies,Binders,652.32,6,0.0,159.54
+ORD-2022-100845,2021-07-27,Standard Class,Home Office,South,Furniture,Office Chairs,2284.7,4,0.1,141.68
+ORD-2022-100846,2021-05-04,First Class,Consumer,West,Office Supplies,Staples,927.44,13,0.0,251.01
+ORD-2022-100847,2022-11-14,Second Class,Consumer,West,Office Supplies,Pens,114.78,10,0.0,27.55
+ORD-2022-100848,2022-07-18,Second Class,Corporate,West,Furniture,Sofas,195.3,1,0.2,26.55
+ORD-2022-100849,2023-04-05,Second Class,Corporate,South,Technology,Monitors,1331.94,1,0.0,306.12
+ORD-2022-100850,2023-01-05,First Class,Consumer,West,Technology,Keyboards,161.51,1,0.2,36.29
+ORD-2022-100851,2023-12-17,Standard Class,Home Office,East,Office Supplies,Envelopes,447.65,10,0.3,134.23
+ORD-2022-100852,2022-09-01,Standard Class,Corporate,West,Furniture,Bookcases,1098.38,2,0.2,162.05
+ORD-2022-100853,2021-06-04,First Class,Corporate,East,Office Supplies,Binders,1054.19,11,0.1,355.47
+ORD-2022-100854,2021-04-20,First Class,Corporate,West,Office Supplies,Staples,99.21,14,0.2,28.67
+ORD-2022-100855,2021-04-11,Standard Class,Consumer,East,Office Supplies,Staples,595.97,14,0.0,142.71
+ORD-2022-100856,2021-03-01,Standard Class,Corporate,West,Technology,Smartphones,657.74,1,0.2,66.41
+ORD-2022-100857,2023-06-03,Same Day,Consumer,Central,Office Supplies,Pens,225.8,11,0.2,33.91
+ORD-2022-100858,2022-12-30,First Class,Consumer,South,Office Supplies,Envelopes,224.81,16,0.0,64.03
+ORD-2022-100859,2023-03-24,Same Day,Consumer,Central,Furniture,Desks,328.17,1,0.0,19.04
+ORD-2022-100860,2023-01-04,First Class,Corporate,East,Technology,Tablets,3472.56,2,0.0,904.7
+ORD-2022-100861,2022-12-24,First Class,Corporate,East,Technology,Keyboards,2361.51,2,0.0,396.84
+ORD-2022-100862,2023-10-09,First Class,Consumer,South,Furniture,Sofas,429.51,2,0.2,37.69
+ORD-2022-100863,2023-08-21,Second Class,Consumer,East,Furniture,Desks,362.67,4,0.0,29.42
+ORD-2022-100864,2021-10-16,First Class,Consumer,Central,Office Supplies,Envelopes,918.27,10,0.2,257.53
+ORD-2022-100865,2021-02-11,Standard Class,Consumer,West,Technology,Laptops,353.04,1,0.0,77.91
+ORD-2022-100866,2023-07-14,Standard Class,Consumer,West,Technology,Tablets,1634.15,3,0.0,180.04
+ORD-2022-100867,2022-12-17,First Class,Corporate,East,Furniture,Sofas,413.11,3,0.0,37.02
+ORD-2022-100868,2021-07-21,Second Class,Home Office,South,Office Supplies,Envelopes,220.96,4,0.0,37.34
+ORD-2022-100869,2022-10-26,First Class,Consumer,West,Office Supplies,Envelopes,1437.59,17,0.0,351.08
+ORD-2022-100870,2023-07-12,Same Day,Corporate,West,Furniture,Bookcases,534.69,2,0.0,58.37
+ORD-2022-100871,2021-11-20,Same Day,Corporate,Central,Technology,Smartphones,1935.66,2,0.0,392.51
+ORD-2022-100872,2021-01-16,Second Class,Consumer,East,Technology,Monitors,768.94,1,0.3,120.68
+ORD-2022-100873,2023-07-08,First Class,Consumer,East,Furniture,Tables,95.61,1,0.1,8.23
+ORD-2022-100874,2022-03-02,Same Day,Consumer,East,Furniture,Desks,758.0,2,0.1,78.84
+ORD-2022-100875,2022-03-08,First Class,Consumer,South,Office Supplies,Envelopes,530.04,16,0.2,140.06
+ORD-2022-100876,2023-09-09,Second Class,Consumer,Central,Office Supplies,Staples,1132.88,12,0.2,228.32
+ORD-2022-100877,2021-02-18,Same Day,Corporate,West,Furniture,Bookcases,2859.25,4,0.2,231.38
+ORD-2022-100878,2022-04-19,First Class,Corporate,Central,Furniture,Bookcases,573.64,1,0.1,42.61
+ORD-2022-100879,2023-02-19,First Class,Corporate,East,Furniture,Sofas,905.32,4,0.0,76.26
+ORD-2022-100880,2021-04-14,Standard Class,Consumer,Central,Office Supplies,Pens,1153.63,13,0.0,398.56
+ORD-2022-100881,2022-06-05,Standard Class,Consumer,East,Technology,Keyboards,1499.6,2,0.0,324.83
+ORD-2022-100882,2023-05-15,First Class,Home Office,South,Furniture,Tables,1248.14,2,0.0,215.97
+ORD-2022-100883,2023-08-22,Standard Class,Home Office,South,Office Supplies,Pens,1055.74,11,0.2,166.51
+ORD-2022-100884,2021-01-29,First Class,Consumer,South,Furniture,Tables,515.54,1,0.2,50.96
+ORD-2022-100885,2022-07-20,Standard Class,Home Office,West,Technology,Keyboards,403.69,1,0.0,70.22
+ORD-2022-100886,2021-08-29,Standard Class,Corporate,West,Office Supplies,Envelopes,443.58,10,0.2,95.2
+ORD-2022-100887,2023-09-28,Same Day,Corporate,West,Office Supplies,Envelopes,1349.77,18,0.0,234.0
+ORD-2022-100888,2021-11-29,Same Day,Corporate,Central,Furniture,Office Chairs,326.86,1,0.1,55.29
+ORD-2022-100889,2021-02-13,Second Class,Corporate,West,Technology,Tablets,1535.02,1,0.0,329.42
+ORD-2022-100890,2023-03-03,Standard Class,Consumer,Central,Furniture,Desks,597.8,3,0.2,94.36
+ORD-2022-100891,2021-09-07,First Class,Home Office,East,Furniture,Bookcases,918.07,2,0.1,44.37
+ORD-2022-100892,2023-05-02,Standard Class,Home Office,South,Technology,Keyboards,831.51,2,0.3,135.01
+ORD-2022-100893,2022-05-09,Same Day,Corporate,West,Furniture,Desks,487.85,3,0.0,38.05
+ORD-2022-100894,2023-09-26,Standard Class,Corporate,West,Technology,Laptops,1226.6,1,0.0,201.78
+ORD-2022-100895,2022-04-20,First Class,Consumer,South,Furniture,Tables,405.32,1,0.0,71.01
+ORD-2022-100896,2021-05-23,Second Class,Consumer,West,Technology,Laptops,2128.75,2,0.2,475.69
+ORD-2022-100897,2022-06-17,Standard Class,Consumer,East,Office Supplies,Staples,558.76,17,0.2,170.72
+ORD-2022-100898,2021-02-26,Second Class,Corporate,South,Office Supplies,Pens,1248.25,13,0.1,297.91
+ORD-2022-100899,2023-03-31,Standard Class,Consumer,South,Technology,Keyboards,809.31,3,0.2,198.54
+ORD-2022-100900,2022-04-14,Same Day,Home Office,South,Technology,Tablets,951.66,2,0.0,227.14
+ORD-2022-100901,2021-11-04,Second Class,Consumer,Central,Office Supplies,Paper,1523.21,19,0.1,280.79
+ORD-2022-100902,2021-11-07,Same Day,Corporate,West,Office Supplies,Envelopes,52.29,13,0.2,10.59
+ORD-2022-100903,2022-06-05,Standard Class,Corporate,East,Technology,Laptops,2908.99,2,0.0,324.17
+ORD-2022-100904,2023-02-10,Second Class,Consumer,West,Office Supplies,Pens,379.96,6,0.2,98.88
+ORD-2022-100905,2022-08-08,First Class,Consumer,East,Furniture,Bookcases,3022.07,4,0.0,499.82
+ORD-2022-100906,2023-01-13,Standard Class,Consumer,South,Technology,Smartphones,3281.67,3,0.0,402.98
+ORD-2022-100907,2022-11-10,Standard Class,Home Office,West,Office Supplies,Pens,574.92,8,0.1,113.87
+ORD-2022-100908,2021-04-14,Second Class,Consumer,Central,Furniture,Office Chairs,85.57,1,0.0,3.44
+ORD-2022-100909,2022-01-02,Standard Class,Consumer,East,Furniture,Office Chairs,1052.56,3,0.0,170.8
+ORD-2022-100910,2023-01-12,Standard Class,Consumer,East,Technology,Smartphones,1883.43,3,0.0,420.09
+ORD-2022-100911,2022-04-22,First Class,Corporate,East,Office Supplies,Envelopes,182.22,2,0.2,59.22
+ORD-2022-100912,2022-02-06,Second Class,Corporate,South,Office Supplies,Envelopes,326.88,19,0.0,69.52
+ORD-2022-100913,2023-09-11,First Class,Consumer,West,Office Supplies,Envelopes,95.0,3,0.3,25.3
+ORD-2022-100914,2023-05-23,First Class,Consumer,West,Office Supplies,Staples,364.5,5,0.0,62.09
+ORD-2022-100915,2022-05-12,First Class,Corporate,Central,Office Supplies,Paper,225.98,3,0.1,43.67
+ORD-2022-100916,2021-08-12,Same Day,Corporate,Central,Furniture,Tables,1130.83,4,0.0,181.36
+ORD-2022-100917,2023-04-11,Same Day,Consumer,West,Technology,Keyboards,502.95,3,0.1,51.56
+ORD-2022-100918,2021-04-29,Second Class,Consumer,Central,Furniture,Office Chairs,246.8,2,0.1,40.47
+ORD-2022-100919,2022-01-03,First Class,Consumer,East,Furniture,Office Chairs,2817.08,4,0.2,397.8
+ORD-2022-100920,2023-09-10,Standard Class,Corporate,South,Office Supplies,Staples,1015.62,18,0.0,311.7
+ORD-2022-100921,2023-02-04,Same Day,Home Office,South,Office Supplies,Staples,375.62,13,0.0,115.56
+ORD-2022-100922,2021-07-15,First Class,Consumer,West,Technology,Keyboards,1909.67,3,0.1,463.77
+ORD-2022-100923,2023-10-16,First Class,Home Office,South,Furniture,Sofas,314.21,1,0.2,45.42
+ORD-2022-100924,2022-04-29,Standard Class,Consumer,Central,Technology,Laptops,617.4,3,0.2,136.48
+ORD-2022-100925,2023-05-11,Standard Class,Consumer,Central,Office Supplies,Envelopes,465.46,8,0.0,85.64
+ORD-2022-100926,2021-01-30,Same Day,Consumer,West,Office Supplies,Pens,5.14,1,0.2,1.55
+ORD-2022-100927,2021-02-23,First Class,Home Office,Central,Office Supplies,Paper,1751.52,17,0.0,331.85
+ORD-2022-100928,2023-06-09,Second Class,Consumer,West,Office Supplies,Envelopes,291.59,16,0.1,70.18
+ORD-2022-100929,2021-05-04,Second Class,Corporate,Central,Office Supplies,Binders,344.67,15,0.0,88.8
+ORD-2022-100930,2022-01-09,First Class,Consumer,East,Technology,Monitors,1642.96,3,0.2,184.02
+ORD-2022-100931,2022-05-31,Same Day,Consumer,Central,Furniture,Tables,604.89,1,0.3,31.79
+ORD-2022-100932,2021-10-29,Standard Class,Consumer,East,Technology,Monitors,1037.33,1,0.3,196.91
+ORD-2022-100933,2021-09-22,Same Day,Consumer,West,Office Supplies,Envelopes,381.71,6,0.0,97.21
+ORD-2022-100934,2023-04-30,Same Day,Consumer,West,Furniture,Bookcases,2191.84,4,0.0,316.56
+ORD-2022-100935,2021-12-05,Standard Class,Consumer,West,Furniture,Desks,140.67,1,0.2,5.66
+ORD-2022-100936,2022-06-29,First Class,Consumer,West,Technology,Monitors,842.9,1,0.0,152.58
+ORD-2022-100937,2022-04-01,Same Day,Corporate,West,Office Supplies,Pens,251.48,14,0.3,50.87
+ORD-2022-100938,2023-01-31,Second Class,Consumer,Central,Technology,Smartphones,702.84,1,0.2,185.65
+ORD-2022-100939,2023-01-21,Second Class,Corporate,West,Furniture,Office Chairs,983.2,2,0.3,149.93
+ORD-2022-100940,2021-04-15,Second Class,Home Office,Central,Technology,Monitors,149.76,1,0.2,39.45
+ORD-2022-100941,2022-03-06,First Class,Consumer,Central,Technology,Laptops,958.51,1,0.0,168.23
+ORD-2022-100942,2021-04-05,First Class,Home Office,West,Office Supplies,Envelopes,1153.26,17,0.3,281.08
+ORD-2022-100943,2021-07-06,Same Day,Corporate,South,Furniture,Desks,1221.14,4,0.1,143.58
+ORD-2022-100944,2021-05-08,Same Day,Corporate,Central,Office Supplies,Envelopes,710.21,17,0.1,132.88
+ORD-2022-100945,2022-06-14,Second Class,Consumer,West,Office Supplies,Envelopes,529.55,15,0.0,169.05
+ORD-2022-100946,2021-01-25,Standard Class,Corporate,East,Office Supplies,Envelopes,201.86,4,0.1,46.09
+ORD-2022-100947,2022-09-24,Same Day,Consumer,East,Office Supplies,Envelopes,315.0,14,0.0,103.17
+ORD-2022-100948,2022-12-23,First Class,Corporate,Central,Office Supplies,Staples,243.73,6,0.2,76.33
+ORD-2022-100949,2022-01-27,First Class,Home Office,South,Furniture,Tables,361.89,3,0.1,35.03
+ORD-2022-100950,2021-07-06,First Class,Home Office,Central,Furniture,Tables,652.71,1,0.2,88.6
+ORD-2022-100951,2021-08-10,Second Class,Consumer,East,Furniture,Desks,861.17,1,0.0,81.2
+ORD-2022-100952,2021-07-09,First Class,Corporate,West,Furniture,Desks,1449.98,4,0.0,101.81
+ORD-2022-100953,2023-04-30,First Class,Consumer,Central,Office Supplies,Binders,1160.61,15,0.2,329.79
+ORD-2022-100954,2022-08-03,First Class,Corporate,Central,Office Supplies,Envelopes,44.99,1,0.0,12.65
+ORD-2022-100955,2022-11-22,Standard Class,Consumer,South,Office Supplies,Paper,141.45,10,0.0,46.04
+ORD-2022-100956,2023-11-07,Standard Class,Consumer,West,Furniture,Desks,2337.74,3,0.1,260.91
+ORD-2022-100957,2022-11-28,Second Class,Home Office,East,Office Supplies,Pens,706.46,7,0.0,166.79
+ORD-2022-100958,2023-06-06,First Class,Home Office,East,Technology,Laptops,2880.67,3,0.1,525.04
+ORD-2022-100959,2022-08-30,Same Day,Corporate,East,Furniture,Sofas,1948.19,4,0.0,197.97
+ORD-2022-100960,2021-09-07,Same Day,Consumer,West,Furniture,Sofas,1117.53,2,0.0,113.66
+ORD-2022-100961,2022-03-28,Second Class,Consumer,South,Technology,Smartphones,563.65,3,0.1,112.59
+ORD-2022-100962,2021-05-29,First Class,Home Office,South,Technology,Smartphones,1942.24,2,0.0,206.2
+ORD-2022-100963,2023-09-18,Second Class,Consumer,West,Technology,Tablets,4855.1,3,0.1,639.49
+ORD-2022-100964,2021-09-02,Second Class,Consumer,East,Office Supplies,Pens,255.62,12,0.2,39.59
+ORD-2022-100965,2021-03-11,Second Class,Consumer,West,Technology,Smartphones,4971.88,3,0.0,908.41
+ORD-2022-100966,2023-09-20,Second Class,Corporate,Central,Furniture,Office Chairs,1260.97,2,0.2,62.41
+ORD-2022-100967,2023-09-01,Same Day,Consumer,Central,Furniture,Desks,773.08,1,0.0,34.35
+ORD-2022-100968,2023-03-07,Same Day,Corporate,Central,Furniture,Office Chairs,3411.74,4,0.0,482.49
+ORD-2022-100969,2023-03-25,Standard Class,Consumer,West,Technology,Smartphones,565.92,1,0.0,156.63
+ORD-2022-100970,2022-04-04,Standard Class,Corporate,Central,Technology,Keyboards,1725.08,2,0.0,400.45
+ORD-2022-100971,2023-02-15,Second Class,Home Office,East,Technology,Monitors,2214.52,2,0.2,531.29
+ORD-2022-100972,2022-04-03,Standard Class,Corporate,East,Office Supplies,Staples,789.49,11,0.2,245.39
+ORD-2022-100973,2021-10-16,Same Day,Consumer,West,Furniture,Office Chairs,1715.56,4,0.2,197.18
+ORD-2022-100974,2022-01-20,First Class,Corporate,West,Office Supplies,Binders,1278.91,13,0.0,303.32
+ORD-2022-100975,2022-01-09,Same Day,Consumer,West,Furniture,Bookcases,2787.17,4,0.2,166.37
+ORD-2022-100976,2021-06-22,Second Class,Consumer,East,Furniture,Desks,2826.98,4,0.0,215.29
+ORD-2022-100977,2021-02-14,Second Class,Corporate,East,Office Supplies,Staples,248.75,13,0.0,67.43
+ORD-2022-100978,2023-04-12,Second Class,Consumer,West,Furniture,Office Chairs,1350.06,4,0.0,118.69
+ORD-2022-100979,2022-08-09,First Class,Consumer,East,Furniture,Desks,770.38,1,0.0,67.81
+ORD-2022-100980,2022-07-05,Standard Class,Consumer,South,Technology,Smartphones,2227.94,2,0.0,536.93
+ORD-2022-100981,2023-03-14,Second Class,Consumer,South,Office Supplies,Envelopes,1819.39,18,0.1,633.96
+ORD-2022-100982,2022-06-12,Standard Class,Corporate,West,Office Supplies,Envelopes,86.85,5,0.1,14.15
+ORD-2022-100983,2022-11-06,Same Day,Home Office,South,Furniture,Bookcases,180.92,2,0.0,28.33
+ORD-2022-100984,2023-01-06,First Class,Consumer,South,Office Supplies,Paper,60.51,11,0.0,15.86
+ORD-2022-100985,2023-10-25,Second Class,Home Office,South,Furniture,Sofas,2239.94,3,0.1,343.74
+ORD-2022-100986,2021-10-26,Same Day,Consumer,East,Technology,Laptops,4567.34,3,0.0,1154.54
+ORD-2022-100987,2022-08-01,Same Day,Home Office,West,Technology,Laptops,1098.15,2,0.2,290.2
+ORD-2022-100988,2021-05-03,Second Class,Corporate,South,Furniture,Bookcases,321.84,2,0.2,45.87
+ORD-2022-100989,2022-05-01,Standard Class,Home Office,East,Office Supplies,Binders,904.3,16,0.2,291.57
+ORD-2022-100990,2021-06-29,Second Class,Corporate,Central,Office Supplies,Pens,211.18,11,0.0,48.31
+ORD-2022-100991,2023-09-06,Standard Class,Consumer,Central,Technology,Smartphones,1109.21,2,0.3,261.82
+ORD-2022-100992,2023-10-17,Same Day,Corporate,South,Office Supplies,Envelopes,26.61,1,0.2,5.45
+ORD-2022-100993,2022-09-08,First Class,Consumer,South,Office Supplies,Envelopes,296.39,10,0.0,95.03
+ORD-2022-100994,2022-12-26,Standard Class,Corporate,West,Office Supplies,Pens,1169.12,16,0.0,308.96
+ORD-2022-100995,2021-07-04,First Class,Consumer,East,Office Supplies,Binders,1102.3,13,0.0,307.27
+ORD-2022-100996,2023-02-02,First Class,Consumer,East,Office Supplies,Paper,521.04,12,0.1,149.88
+ORD-2022-100997,2022-11-16,Standard Class,Corporate,Central,Furniture,Bookcases,111.44,1,0.3,7.04
+ORD-2022-100998,2023-01-26,Same Day,Consumer,West,Office Supplies,Envelopes,617.98,6,0.0,134.79
+ORD-2022-100999,2022-02-06,Second Class,Consumer,East,Technology,Keyboards,288.43,1,0.0,76.32
+ORD-2022-101000,2023-01-19,First Class,Consumer,Central,Technology,Laptops,4384.25,3,0.0,859.46
+ORD-2022-101001,2021-05-17,Standard Class,Consumer,Central,Furniture,Tables,456.12,4,0.0,63.6
+ORD-2022-101002,2023-07-16,Standard Class,Consumer,Central,Technology,Smartphones,2727.87,2,0.0,756.26
+ORD-2022-101003,2022-06-21,Same Day,Corporate,East,Office Supplies,Paper,180.61,4,0.3,62.91
+ORD-2022-101004,2021-11-17,First Class,Home Office,South,Furniture,Desks,1493.53,4,0.0,107.49
+ORD-2022-101005,2023-03-19,First Class,Corporate,South,Office Supplies,Envelopes,137.55,6,0.1,27.6
+ORD-2022-101006,2021-04-28,First Class,Consumer,West,Furniture,Desks,1988.15,4,0.2,285.72
+ORD-2022-101007,2022-05-30,Standard Class,Consumer,West,Technology,Laptops,556.65,1,0.2,99.86
+ORD-2022-101008,2022-02-19,First Class,Consumer,Central,Furniture,Sofas,86.77,1,0.2,9.4
+ORD-2022-101009,2023-10-23,Second Class,Consumer,West,Technology,Tablets,1548.05,2,0.0,375.5
+ORD-2022-101010,2022-04-19,First Class,Corporate,South,Technology,Smartphones,2312.58,3,0.2,524.46
+ORD-2022-101011,2022-03-17,Second Class,Corporate,Central,Furniture,Office Chairs,1459.18,3,0.2,234.49
+ORD-2022-101012,2023-02-27,Standard Class,Home Office,South,Furniture,Sofas,783.57,2,0.3,109.21
+ORD-2022-101013,2023-05-01,First Class,Consumer,East,Furniture,Tables,852.52,2,0.2,90.8
+ORD-2022-101014,2021-02-04,Standard Class,Corporate,East,Office Supplies,Staples,147.49,6,0.0,34.25
+ORD-2022-101015,2022-06-29,Standard Class,Corporate,East,Technology,Smartphones,372.4,1,0.0,80.2
+ORD-2022-101016,2022-09-02,Same Day,Consumer,East,Office Supplies,Envelopes,244.24,14,0.0,74.21
+ORD-2022-101017,2021-10-24,Second Class,Consumer,South,Furniture,Desks,942.64,3,0.0,95.57
+ORD-2022-101018,2022-10-09,First Class,Corporate,Central,Technology,Keyboards,1692.18,1,0.0,170.98
+ORD-2022-101019,2023-03-01,Same Day,Corporate,Central,Technology,Smartphones,946.38,1,0.3,147.59
+ORD-2022-101020,2022-06-11,Second Class,Home Office,East,Office Supplies,Staples,344.31,12,0.0,88.68
+ORD-2022-101021,2023-10-19,First Class,Consumer,Central,Office Supplies,Staples,173.25,18,0.3,50.27
+ORD-2022-101022,2021-01-05,First Class,Corporate,East,Office Supplies,Envelopes,768.32,11,0.1,165.87
+ORD-2022-101023,2022-03-06,First Class,Corporate,Central,Technology,Keyboards,1135.41,2,0.1,205.8
+ORD-2022-101024,2021-04-18,Same Day,Consumer,West,Office Supplies,Staples,1178.98,16,0.2,189.97
+ORD-2022-101025,2022-03-30,Standard Class,Consumer,East,Technology,Monitors,279.1,2,0.2,63.01
+ORD-2022-101026,2022-08-09,First Class,Consumer,West,Technology,Tablets,4571.41,3,0.0,661.65
+ORD-2022-101027,2023-04-29,Same Day,Consumer,West,Office Supplies,Paper,298.74,15,0.0,70.78
+ORD-2022-101028,2021-06-09,First Class,Consumer,West,Office Supplies,Pens,275.44,8,0.1,70.07
+ORD-2022-101029,2021-11-01,Second Class,Corporate,South,Technology,Laptops,1435.61,1,0.2,276.22
+ORD-2022-101030,2022-10-30,Second Class,Corporate,South,Technology,Smartphones,2487.08,3,0.1,347.87
+ORD-2022-101031,2023-09-15,Standard Class,Home Office,East,Furniture,Office Chairs,1596.18,2,0.0,184.78
+ORD-2022-101032,2023-03-31,First Class,Consumer,South,Furniture,Sofas,310.32,2,0.2,33.85
+ORD-2022-101033,2022-02-07,Same Day,Corporate,East,Furniture,Sofas,428.25,1,0.2,46.69
+ORD-2022-101034,2022-07-01,Second Class,Corporate,West,Office Supplies,Pens,249.39,3,0.3,46.5
+ORD-2022-101035,2023-02-01,Standard Class,Corporate,East,Office Supplies,Paper,1023.72,11,0.0,262.1
+ORD-2022-101036,2022-05-20,First Class,Consumer,South,Technology,Tablets,1262.1,1,0.0,327.08
+ORD-2022-101037,2021-12-22,First Class,Home Office,Central,Technology,Monitors,2411.37,3,0.0,289.92
+ORD-2022-101038,2023-07-04,First Class,Corporate,West,Office Supplies,Paper,189.64,8,0.0,56.32
+ORD-2022-101039,2022-07-08,Same Day,Consumer,West,Office Supplies,Envelopes,832.9,14,0.1,165.8
+ORD-2022-101040,2021-03-24,Standard Class,Home Office,West,Office Supplies,Paper,256.94,11,0.3,72.15
+ORD-2022-101041,2023-02-23,First Class,Home Office,West,Furniture,Office Chairs,1226.41,3,0.3,199.57
+ORD-2022-101042,2023-12-30,Standard Class,Home Office,East,Office Supplies,Paper,224.5,7,0.0,34.04
+ORD-2022-101043,2022-09-06,Standard Class,Consumer,Central,Technology,Monitors,1293.03,2,0.0,132.23
+ORD-2022-101044,2023-02-08,Standard Class,Consumer,Central,Furniture,Sofas,123.17,1,0.0,6.83
+ORD-2022-101045,2022-07-21,Standard Class,Corporate,West,Office Supplies,Paper,779.11,7,0.0,212.87
+ORD-2022-101046,2022-09-04,Standard Class,Corporate,South,Office Supplies,Envelopes,59.22,5,0.0,18.63
+ORD-2022-101047,2023-02-02,First Class,Corporate,West,Office Supplies,Binders,382.91,16,0.0,92.38
+ORD-2022-101048,2022-09-09,Same Day,Corporate,West,Technology,Tablets,744.56,2,0.0,117.17
+ORD-2022-101049,2023-01-08,Second Class,Consumer,East,Furniture,Bookcases,2269.97,3,0.0,301.54
+ORD-2022-101050,2023-06-10,Standard Class,Consumer,Central,Office Supplies,Staples,2180.88,19,0.0,641.87
+ORD-2022-101051,2021-08-15,Standard Class,Home Office,Central,Furniture,Sofas,3331.67,4,0.0,434.36
+ORD-2022-101052,2021-06-25,Standard Class,Corporate,Central,Furniture,Sofas,310.98,4,0.1,51.59
+ORD-2022-101053,2022-07-03,Second Class,Consumer,West,Technology,Tablets,177.28,1,0.2,23.13
+ORD-2022-101054,2022-11-06,Standard Class,Consumer,West,Furniture,Desks,221.11,2,0.3,26.08
+ORD-2022-101055,2021-03-09,Standard Class,Corporate,West,Office Supplies,Paper,1659.35,16,0.1,274.08
+ORD-2022-101056,2022-08-03,Same Day,Corporate,East,Technology,Tablets,1123.58,2,0.3,211.59
+ORD-2022-101057,2023-12-08,Standard Class,Consumer,East,Office Supplies,Envelopes,34.75,2,0.3,5.76
+ORD-2022-101058,2022-11-26,Same Day,Consumer,East,Technology,Monitors,4283.66,3,0.0,483.36
+ORD-2022-101059,2021-04-28,First Class,Consumer,East,Furniture,Tables,319.06,2,0.2,32.9
+ORD-2022-101060,2023-10-19,Standard Class,Consumer,East,Technology,Monitors,503.98,1,0.1,60.1
+ORD-2022-101061,2023-01-27,Same Day,Consumer,South,Office Supplies,Paper,796.96,12,0.0,121.25
+ORD-2022-101062,2021-06-20,Second Class,Home Office,East,Furniture,Bookcases,997.14,4,0.0,92.95
+ORD-2022-101063,2022-03-20,Second Class,Home Office,West,Technology,Smartphones,1483.47,3,0.3,184.11
+ORD-2022-101064,2023-05-17,Standard Class,Consumer,East,Technology,Monitors,1983.7,2,0.0,462.24
+ORD-2022-101065,2021-07-25,First Class,Consumer,West,Technology,Smartphones,4951.83,3,0.0,1197.5
+ORD-2022-101066,2021-09-25,Same Day,Consumer,South,Office Supplies,Envelopes,180.37,8,0.0,52.3
+ORD-2022-101067,2023-01-24,Second Class,Home Office,South,Furniture,Bookcases,849.77,1,0.0,143.61
+ORD-2022-101068,2021-12-28,Same Day,Consumer,Central,Technology,Laptops,1585.27,2,0.3,225.17
+ORD-2022-101069,2023-09-28,First Class,Consumer,Central,Technology,Keyboards,604.67,1,0.0,162.38
+ORD-2022-101070,2021-12-19,First Class,Consumer,East,Office Supplies,Pens,121.19,6,0.0,22.11
+ORD-2022-101071,2021-06-27,First Class,Consumer,West,Furniture,Sofas,398.19,2,0.3,54.9
+ORD-2022-101072,2021-10-24,Second Class,Home Office,South,Office Supplies,Staples,204.16,4,0.0,41.34
+ORD-2022-101073,2023-02-13,First Class,Consumer,West,Technology,Smartphones,3891.71,3,0.1,749.99
+ORD-2022-101074,2022-07-16,Same Day,Consumer,East,Technology,Keyboards,1790.15,2,0.2,283.97
+ORD-2022-101075,2022-05-22,Standard Class,Home Office,West,Furniture,Tables,1004.13,3,0.2,94.02
+ORD-2022-101076,2022-04-13,Standard Class,Home Office,East,Technology,Monitors,2545.99,3,0.2,498.4
+ORD-2022-101077,2022-01-14,Same Day,Corporate,Central,Technology,Tablets,695.69,2,0.2,187.48
+ORD-2022-101078,2022-04-07,Same Day,Corporate,West,Office Supplies,Paper,393.88,18,0.0,98.38
+ORD-2022-101079,2022-05-22,Same Day,Corporate,Central,Technology,Laptops,1328.24,1,0.0,195.14
+ORD-2022-101080,2022-05-17,First Class,Consumer,East,Office Supplies,Binders,344.18,12,0.2,73.21
+ORD-2022-101081,2022-11-30,Standard Class,Consumer,West,Office Supplies,Pens,21.87,4,0.1,5.28
+ORD-2022-101082,2022-12-05,First Class,Corporate,East,Furniture,Desks,3373.74,4,0.0,297.99
+ORD-2022-101083,2021-09-23,First Class,Consumer,West,Office Supplies,Pens,1333.27,16,0.3,370.66
+ORD-2022-101084,2022-01-25,Same Day,Corporate,Central,Technology,Tablets,3007.64,2,0.0,709.74
+ORD-2022-101085,2023-01-17,Standard Class,Consumer,West,Office Supplies,Pens,835.89,18,0.3,215.25
+ORD-2022-101086,2023-02-01,Standard Class,Consumer,East,Furniture,Tables,3056.64,4,0.1,163.15
+ORD-2022-101087,2022-07-21,Same Day,Consumer,West,Technology,Laptops,139.75,1,0.2,26.25
+ORD-2022-101088,2021-09-17,Standard Class,Consumer,East,Office Supplies,Binders,377.04,4,0.0,91.73
+ORD-2022-101089,2021-10-12,Second Class,Consumer,Central,Office Supplies,Paper,1167.25,18,0.2,233.88
+ORD-2022-101090,2021-10-28,First Class,Consumer,West,Office Supplies,Staples,795.94,10,0.0,256.75
+ORD-2022-101091,2022-03-12,Standard Class,Corporate,South,Furniture,Tables,606.07,2,0.2,58.98
+ORD-2022-101092,2023-05-15,Same Day,Consumer,West,Office Supplies,Envelopes,517.76,16,0.3,166.61
+ORD-2022-101093,2021-04-03,Second Class,Corporate,Central,Office Supplies,Staples,965.69,18,0.3,153.25
+ORD-2022-101094,2021-12-30,Second Class,Corporate,West,Technology,Keyboards,365.09,1,0.1,60.59
+ORD-2022-101095,2021-02-07,First Class,Consumer,Central,Office Supplies,Binders,377.53,11,0.1,78.23
+ORD-2022-101096,2022-04-04,Second Class,Consumer,West,Office Supplies,Paper,151.26,2,0.2,40.07
+ORD-2022-101097,2022-02-10,Standard Class,Corporate,West,Furniture,Sofas,926.26,3,0.0,60.92
+ORD-2022-101098,2023-05-20,Standard Class,Corporate,Central,Technology,Smartphones,1398.98,1,0.2,311.09
+ORD-2022-101099,2022-09-04,Same Day,Consumer,East,Office Supplies,Binders,464.08,6,0.3,159.04
+ORD-2022-101100,2021-05-20,Second Class,Consumer,East,Technology,Tablets,1952.27,2,0.3,353.89
+ORD-2022-101101,2021-11-01,First Class,Consumer,West,Office Supplies,Staples,756.28,8,0.1,192.38
+ORD-2022-101102,2023-05-01,First Class,Corporate,Central,Technology,Tablets,663.71,1,0.0,78.68
+ORD-2022-101103,2023-08-16,Same Day,Corporate,East,Office Supplies,Paper,1549.72,17,0.0,294.11
+ORD-2022-101104,2021-10-23,First Class,Consumer,West,Office Supplies,Staples,89.34,2,0.3,23.57
+ORD-2022-101105,2021-12-15,Standard Class,Consumer,Central,Furniture,Tables,2019.14,3,0.0,269.29
+ORD-2022-101106,2022-06-23,Second Class,Corporate,East,Office Supplies,Pens,910.36,13,0.0,245.75
+ORD-2022-101107,2023-10-19,Standard Class,Home Office,East,Technology,Monitors,4162.96,3,0.0,555.86
+ORD-2022-101108,2021-12-08,First Class,Corporate,East,Furniture,Bookcases,2478.17,3,0.0,310.14
+ORD-2022-101109,2022-06-16,Second Class,Home Office,East,Furniture,Office Chairs,658.41,1,0.2,105.39
+ORD-2022-101110,2021-12-31,Second Class,Consumer,West,Furniture,Sofas,314.22,2,0.3,45.61
+ORD-2022-101111,2023-04-16,First Class,Consumer,East,Technology,Laptops,1310.79,1,0.0,349.99
+ORD-2022-101112,2021-07-13,First Class,Consumer,West,Office Supplies,Envelopes,66.24,8,0.0,17.77
+ORD-2022-101113,2021-08-10,Standard Class,Corporate,West,Technology,Laptops,476.73,1,0.2,132.19
+ORD-2022-101114,2021-11-16,Standard Class,Home Office,East,Office Supplies,Paper,390.39,8,0.3,99.1
+ORD-2022-101115,2021-05-08,Same Day,Consumer,Central,Technology,Smartphones,1589.38,3,0.3,375.55
+ORD-2022-101116,2022-07-29,First Class,Consumer,South,Office Supplies,Pens,622.65,13,0.2,116.78
+ORD-2022-101117,2022-10-29,Standard Class,Consumer,Central,Furniture,Office Chairs,590.66,1,0.1,77.69
+ORD-2022-101118,2023-06-04,First Class,Home Office,South,Office Supplies,Pens,1093.31,14,0.0,237.69
+ORD-2022-101119,2023-09-23,Second Class,Consumer,East,Technology,Monitors,443.84,3,0.2,101.83
+ORD-2022-101120,2021-09-06,Standard Class,Corporate,East,Office Supplies,Binders,292.29,12,0.2,93.36
+ORD-2022-101121,2022-08-06,Second Class,Consumer,West,Furniture,Office Chairs,2310.5,4,0.0,409.88
+ORD-2022-101122,2022-11-25,First Class,Corporate,East,Furniture,Tables,367.39,1,0.2,16.53
+ORD-2022-101123,2022-11-02,Same Day,Consumer,West,Office Supplies,Paper,88.67,8,0.3,13.49
+ORD-2022-101124,2022-06-24,Second Class,Home Office,West,Office Supplies,Pens,614.28,6,0.0,171.5
+ORD-2022-101125,2022-06-17,Second Class,Consumer,East,Technology,Laptops,2126.89,2,0.1,429.82
+ORD-2022-101126,2023-05-04,Standard Class,Corporate,East,Furniture,Sofas,1734.76,3,0.2,276.98
+ORD-2022-101127,2023-05-22,First Class,Consumer,West,Office Supplies,Envelopes,847.38,16,0.0,200.69
+ORD-2022-101128,2023-09-30,Second Class,Consumer,East,Office Supplies,Paper,291.68,15,0.0,63.85
+ORD-2022-101129,2022-04-10,Same Day,Consumer,West,Furniture,Bookcases,2356.51,3,0.0,345.87
+ORD-2022-101130,2022-03-01,First Class,Consumer,Central,Furniture,Desks,1553.15,4,0.0,134.55
+ORD-2022-101131,2021-11-26,Same Day,Corporate,West,Office Supplies,Binders,57.09,8,0.0,9.54
+ORD-2022-101132,2023-02-24,Standard Class,Consumer,Central,Office Supplies,Envelopes,590.1,8,0.0,124.56
+ORD-2022-101133,2022-06-08,Second Class,Corporate,Central,Office Supplies,Pens,1072.72,17,0.0,231.97
+ORD-2022-101134,2022-08-17,Standard Class,Consumer,Central,Office Supplies,Envelopes,108.45,10,0.3,31.99
+ORD-2022-101135,2023-05-16,Same Day,Corporate,East,Office Supplies,Envelopes,327.36,12,0.0,73.96
+ORD-2022-101136,2021-04-02,Second Class,Home Office,East,Office Supplies,Pens,44.91,1,0.0,6.89
+ORD-2022-101137,2022-07-13,Same Day,Corporate,East,Technology,Tablets,509.75,2,0.3,123.22
+ORD-2022-101138,2022-03-18,Second Class,Consumer,West,Office Supplies,Envelopes,180.08,2,0.2,35.5
+ORD-2022-101139,2022-07-18,First Class,Consumer,West,Office Supplies,Pens,957.52,11,0.0,301.25
+ORD-2022-101140,2022-02-25,Same Day,Consumer,East,Office Supplies,Paper,273.59,5,0.0,80.38
+ORD-2022-101141,2023-05-27,Same Day,Corporate,West,Furniture,Tables,783.57,2,0.3,72.45
+ORD-2022-101142,2021-04-19,First Class,Consumer,West,Office Supplies,Binders,670.52,11,0.2,188.76
+ORD-2022-101143,2022-08-19,Same Day,Corporate,South,Office Supplies,Paper,95.56,6,0.3,30.5
+ORD-2022-101144,2023-09-22,Second Class,Corporate,West,Furniture,Desks,819.79,3,0.0,106.86
+ORD-2022-101145,2023-10-27,First Class,Consumer,West,Furniture,Sofas,1376.73,4,0.2,98.15
+ORD-2022-101146,2021-02-01,Standard Class,Home Office,West,Furniture,Sofas,585.07,3,0.2,28.29
+ORD-2022-101147,2022-01-23,Second Class,Corporate,West,Furniture,Sofas,848.55,3,0.2,53.71
+ORD-2022-101148,2021-05-19,Same Day,Home Office,East,Office Supplies,Staples,280.2,4,0.0,92.75
+ORD-2022-101149,2021-11-08,Second Class,Consumer,East,Technology,Smartphones,1412.5,1,0.0,251.98
+ORD-2022-101150,2021-03-05,Standard Class,Corporate,Central,Office Supplies,Staples,94.41,1,0.0,14.2
+ORD-2022-101151,2022-02-04,First Class,Corporate,Central,Furniture,Tables,821.67,1,0.0,53.91
+ORD-2022-101152,2023-05-01,First Class,Corporate,East,Furniture,Desks,2906.55,4,0.0,384.08
+ORD-2022-101153,2021-12-05,Standard Class,Consumer,South,Office Supplies,Pens,281.79,5,0.2,70.29
+ORD-2022-101154,2022-03-14,Same Day,Consumer,South,Furniture,Tables,1708.51,4,0.0,185.98
+ORD-2022-101155,2021-06-17,First Class,Home Office,West,Office Supplies,Pens,395.63,11,0.0,107.63
+ORD-2022-101156,2023-10-25,Same Day,Consumer,West,Office Supplies,Envelopes,199.9,2,0.0,45.29
+ORD-2022-101157,2023-03-28,First Class,Consumer,West,Office Supplies,Pens,137.31,6,0.2,30.1
+ORD-2022-101158,2023-12-31,Same Day,Home Office,West,Technology,Keyboards,1256.08,1,0.0,330.88
+ORD-2022-101159,2023-01-30,Second Class,Consumer,East,Furniture,Desks,2811.36,4,0.0,247.71
+ORD-2022-101160,2021-02-22,Standard Class,Home Office,Central,Office Supplies,Pens,49.13,12,0.2,16.73
+ORD-2022-101161,2022-02-10,Standard Class,Consumer,East,Furniture,Desks,96.59,1,0.0,9.61
+ORD-2022-101162,2022-01-30,Second Class,Consumer,East,Office Supplies,Pens,174.29,2,0.1,41.34
+ORD-2022-101163,2023-09-24,First Class,Consumer,West,Office Supplies,Pens,808.93,19,0.0,200.17
+ORD-2022-101164,2022-10-27,Second Class,Consumer,East,Office Supplies,Envelopes,121.89,8,0.1,41.13
+ORD-2022-101165,2021-05-31,Second Class,Consumer,West,Technology,Monitors,2784.18,3,0.2,533.75
+ORD-2022-101166,2021-03-14,Standard Class,Consumer,Central,Furniture,Bookcases,1548.29,3,0.0,234.54
+ORD-2022-101167,2021-05-14,Standard Class,Consumer,Central,Office Supplies,Envelopes,806.68,13,0.1,192.39
+ORD-2022-101168,2023-02-13,Standard Class,Corporate,East,Furniture,Office Chairs,1036.07,2,0.0,185.35
+ORD-2022-101169,2023-02-21,First Class,Consumer,South,Furniture,Desks,1266.24,2,0.2,183.32
+ORD-2022-101170,2021-12-29,Same Day,Consumer,Central,Furniture,Sofas,123.25,1,0.2,15.15
+ORD-2022-101171,2021-12-18,First Class,Consumer,West,Office Supplies,Staples,726.84,9,0.0,152.13
+ORD-2022-101172,2023-04-02,First Class,Corporate,East,Furniture,Bookcases,1494.33,3,0.0,208.32
+ORD-2022-101173,2023-10-28,First Class,Consumer,West,Office Supplies,Staples,467.51,9,0.2,136.06
+ORD-2022-101174,2021-07-30,Second Class,Consumer,East,Furniture,Desks,740.31,4,0.3,122.99
+ORD-2022-101175,2023-09-07,Standard Class,Consumer,West,Office Supplies,Staples,79.74,13,0.0,19.57
+ORD-2022-101176,2022-09-09,Same Day,Consumer,South,Office Supplies,Staples,527.57,9,0.2,169.85
+ORD-2022-101177,2021-08-01,Same Day,Consumer,West,Technology,Tablets,987.67,2,0.0,158.42
+ORD-2022-101178,2021-12-02,Standard Class,Consumer,South,Technology,Keyboards,3747.66,3,0.0,881.97
+ORD-2022-101179,2023-08-16,Same Day,Home Office,East,Office Supplies,Staples,61.41,3,0.0,13.6
+ORD-2022-101180,2023-07-07,Same Day,Corporate,South,Office Supplies,Staples,706.3,12,0.1,180.06
+ORD-2022-101181,2023-01-30,Standard Class,Home Office,Central,Furniture,Sofas,2532.97,3,0.0,367.57
+ORD-2022-101182,2021-08-23,First Class,Home Office,East,Furniture,Office Chairs,140.81,1,0.0,14.9
+ORD-2022-101183,2023-09-07,Second Class,Consumer,East,Office Supplies,Paper,931.85,15,0.0,313.95
+ORD-2022-101184,2021-02-22,First Class,Consumer,East,Furniture,Sofas,1606.56,2,0.0,224.43
+ORD-2022-101185,2021-10-08,First Class,Consumer,East,Technology,Laptops,1350.72,1,0.0,179.2
+ORD-2022-101186,2022-10-17,Standard Class,Home Office,East,Furniture,Tables,73.75,1,0.2,5.5
+ORD-2022-101187,2023-05-25,First Class,Consumer,East,Technology,Smartphones,1102.9,2,0.0,117.96
+ORD-2022-101188,2022-06-08,First Class,Home Office,Central,Technology,Keyboards,1350.21,1,0.0,167.34
+ORD-2022-101189,2023-03-08,Second Class,Consumer,South,Technology,Keyboards,609.9,2,0.0,121.92
+ORD-2022-101190,2021-11-09,Second Class,Consumer,South,Technology,Laptops,992.14,3,0.3,164.54
+ORD-2022-101191,2023-07-22,Same Day,Consumer,South,Technology,Keyboards,1269.43,3,0.0,231.08
+ORD-2022-101192,2023-05-25,First Class,Consumer,Central,Office Supplies,Envelopes,1345.57,13,0.0,410.71
+ORD-2022-101193,2021-09-08,Same Day,Corporate,West,Furniture,Sofas,511.85,1,0.0,67.52
+ORD-2022-101194,2023-03-03,Standard Class,Consumer,East,Office Supplies,Binders,604.16,16,0.1,109.24
+ORD-2022-101195,2021-02-22,Same Day,Corporate,East,Furniture,Bookcases,1657.78,4,0.0,238.0
+ORD-2022-101196,2021-09-04,Same Day,Home Office,West,Office Supplies,Binders,1919.33,16,0.0,555.96
+ORD-2022-101197,2021-08-10,Second Class,Corporate,Central,Office Supplies,Envelopes,345.87,3,0.0,73.85
+ORD-2022-101198,2022-01-13,Standard Class,Corporate,West,Technology,Laptops,1158.38,1,0.2,194.42
+ORD-2022-101199,2021-01-21,Same Day,Consumer,Central,Technology,Laptops,2085.91,2,0.2,340.46
+ORD-2022-101200,2021-11-26,First Class,Consumer,West,Office Supplies,Paper,335.14,5,0.0,71.8
+ORD-2022-101201,2023-03-02,Same Day,Consumer,Central,Office Supplies,Pens,880.32,10,0.0,219.03
+ORD-2022-101202,2021-01-29,First Class,Consumer,Central,Technology,Laptops,1173.08,1,0.3,139.78
+ORD-2022-101203,2023-05-23,Same Day,Corporate,South,Technology,Monitors,599.98,3,0.1,156.11
+ORD-2022-101204,2022-08-26,First Class,Corporate,Central,Technology,Laptops,837.87,3,0.1,185.89
+ORD-2022-101205,2021-04-25,Same Day,Home Office,East,Technology,Smartphones,713.07,1,0.2,142.77
+ORD-2022-101206,2022-01-07,Second Class,Home Office,Central,Furniture,Bookcases,134.94,1,0.2,13.57
+ORD-2022-101207,2022-06-02,Second Class,Home Office,Central,Technology,Keyboards,4048.42,3,0.0,831.3
+ORD-2022-101208,2021-04-20,Second Class,Corporate,East,Office Supplies,Pens,1918.6,19,0.1,455.03
+ORD-2022-101209,2021-11-08,Second Class,Consumer,Central,Office Supplies,Pens,1031.8,13,0.2,173.73
+ORD-2022-101210,2021-08-25,Second Class,Consumer,West,Furniture,Tables,166.36,1,0.1,25.3
+ORD-2022-101211,2021-06-25,Standard Class,Consumer,East,Office Supplies,Staples,397.36,5,0.0,71.81
+ORD-2022-101212,2021-03-26,First Class,Home Office,South,Office Supplies,Binders,108.58,7,0.1,18.06
+ORD-2022-101213,2022-03-30,Same Day,Consumer,West,Office Supplies,Paper,172.72,10,0.0,53.72
+ORD-2022-101214,2022-04-20,Same Day,Corporate,West,Office Supplies,Pens,162.51,6,0.0,30.82
+ORD-2022-101215,2021-12-17,Second Class,Consumer,Central,Technology,Keyboards,2130.49,3,0.0,529.72
+ORD-2022-101216,2022-08-22,First Class,Consumer,East,Technology,Monitors,367.04,1,0.2,94.51
+ORD-2022-101217,2021-12-11,Same Day,Home Office,East,Technology,Smartphones,1622.5,2,0.2,265.61
+ORD-2022-101218,2021-08-02,Same Day,Corporate,East,Technology,Smartphones,1589.37,2,0.0,276.68
+ORD-2022-101219,2022-05-17,Same Day,Corporate,South,Office Supplies,Paper,380.56,6,0.1,114.84
+ORD-2022-101220,2021-10-05,Same Day,Corporate,West,Furniture,Tables,1769.1,3,0.2,223.0
+ORD-2022-101221,2022-09-10,First Class,Consumer,Central,Office Supplies,Pens,1127.07,17,0.0,302.33
+ORD-2022-101222,2023-01-11,Standard Class,Home Office,Central,Furniture,Desks,1192.73,4,0.2,87.9
+ORD-2022-101223,2021-07-31,First Class,Corporate,South,Furniture,Desks,649.17,1,0.2,112.58
+ORD-2022-101224,2022-09-13,First Class,Consumer,East,Office Supplies,Binders,22.18,1,0.0,7.01
+ORD-2022-101225,2023-05-25,Same Day,Corporate,East,Technology,Monitors,3077.21,2,0.1,656.93
+ORD-2022-101226,2021-05-14,Standard Class,Consumer,South,Office Supplies,Pens,793.63,7,0.0,232.22
+ORD-2022-101227,2022-12-18,Same Day,Consumer,West,Office Supplies,Binders,972.63,10,0.0,233.3
+ORD-2022-101228,2023-08-02,Standard Class,Consumer,Central,Technology,Laptops,1491.62,1,0.0,324.0
+ORD-2022-101229,2023-09-26,Second Class,Consumer,East,Furniture,Desks,611.16,2,0.2,62.41
+ORD-2022-101230,2021-03-08,First Class,Consumer,Central,Furniture,Office Chairs,561.2,3,0.1,52.43
+ORD-2022-101231,2022-05-09,Second Class,Corporate,South,Furniture,Sofas,488.22,1,0.2,70.22
+ORD-2022-101232,2022-10-07,Same Day,Home Office,East,Furniture,Bookcases,267.18,3,0.0,47.69
+ORD-2022-101233,2022-03-25,First Class,Consumer,South,Technology,Laptops,2153.21,2,0.1,563.27
+ORD-2022-101234,2021-07-08,Standard Class,Consumer,South,Technology,Tablets,1196.74,1,0.2,233.59
+ORD-2022-101235,2022-11-26,Same Day,Consumer,West,Technology,Keyboards,323.93,2,0.1,69.8
+ORD-2022-101236,2021-12-21,Second Class,Consumer,Central,Furniture,Office Chairs,1273.36,2,0.0,119.09
+ORD-2022-101237,2021-05-08,Second Class,Consumer,Central,Office Supplies,Paper,359.26,14,0.1,55.34
+ORD-2022-101238,2021-01-25,First Class,Home Office,South,Technology,Monitors,2773.64,3,0.2,484.88
+ORD-2022-101239,2021-03-20,Same Day,Home Office,West,Technology,Keyboards,1769.74,2,0.2,442.9
+ORD-2022-101240,2021-04-05,Second Class,Consumer,West,Furniture,Office Chairs,3086.13,4,0.0,214.41
+ORD-2022-101241,2021-10-27,Standard Class,Consumer,East,Office Supplies,Staples,245.89,14,0.3,72.48
+ORD-2022-101242,2021-04-10,First Class,Home Office,Central,Office Supplies,Paper,588.48,9,0.2,175.89
+ORD-2022-101243,2022-09-16,Same Day,Consumer,Central,Technology,Keyboards,959.13,1,0.3,180.17
+ORD-2022-101244,2023-09-15,Second Class,Corporate,Central,Office Supplies,Envelopes,1764.47,16,0.0,616.85
+ORD-2022-101245,2021-03-04,Standard Class,Consumer,South,Office Supplies,Envelopes,198.66,18,0.0,46.86
+ORD-2022-101246,2022-03-29,First Class,Home Office,Central,Furniture,Desks,427.34,1,0.0,67.47
+ORD-2022-101247,2023-07-03,First Class,Corporate,West,Furniture,Desks,1452.28,3,0.1,161.83
+ORD-2022-101248,2022-10-07,First Class,Consumer,West,Furniture,Bookcases,1156.96,4,0.2,76.6
+ORD-2022-101249,2022-08-30,Second Class,Home Office,East,Office Supplies,Pens,1488.43,17,0.0,491.7
+ORD-2022-101250,2021-10-28,Second Class,Home Office,East,Office Supplies,Binders,618.87,17,0.0,160.39
+ORD-2022-101251,2023-10-19,First Class,Consumer,Central,Office Supplies,Staples,425.0,15,0.2,128.27
+ORD-2022-101252,2022-10-24,Second Class,Consumer,West,Technology,Monitors,2995.26,2,0.0,336.8
+ORD-2022-101253,2023-11-04,Standard Class,Consumer,South,Office Supplies,Envelopes,665.48,15,0.0,181.37
+ORD-2022-101254,2021-01-13,Second Class,Consumer,Central,Furniture,Sofas,455.61,1,0.0,37.92
+ORD-2022-101255,2021-01-26,Second Class,Consumer,East,Furniture,Tables,170.7,2,0.3,29.41
+ORD-2022-101256,2023-11-01,First Class,Home Office,East,Technology,Keyboards,1436.35,1,0.0,315.39
+ORD-2022-101257,2023-01-20,First Class,Consumer,South,Office Supplies,Paper,14.39,2,0.0,3.06
+ORD-2022-101258,2023-10-09,Second Class,Corporate,West,Office Supplies,Pens,793.44,18,0.0,192.51
+ORD-2022-101259,2022-07-13,First Class,Home Office,South,Office Supplies,Pens,675.19,11,0.3,150.31
+ORD-2022-101260,2022-03-07,Same Day,Home Office,West,Furniture,Office Chairs,300.91,4,0.1,29.06
+ORD-2022-101261,2022-10-08,First Class,Corporate,South,Technology,Monitors,2838.32,2,0.0,292.76
+ORD-2022-101262,2021-06-02,Same Day,Consumer,East,Technology,Laptops,1022.63,2,0.0,114.25
+ORD-2022-101263,2023-02-15,Second Class,Home Office,West,Office Supplies,Binders,167.8,2,0.2,39.45
+ORD-2022-101264,2021-02-18,Standard Class,Consumer,West,Technology,Smartphones,4496.79,3,0.0,1243.6
+ORD-2022-101265,2021-10-06,Same Day,Corporate,Central,Technology,Keyboards,4229.98,3,0.0,627.97
+ORD-2022-101266,2023-07-18,Same Day,Consumer,South,Technology,Smartphones,3209.47,3,0.1,656.65
+ORD-2022-101267,2021-04-19,First Class,Consumer,East,Furniture,Desks,1515.79,4,0.1,205.59
+ORD-2022-101268,2021-10-09,Standard Class,Corporate,West,Office Supplies,Envelopes,337.92,6,0.0,106.87
+ORD-2022-101269,2021-07-31,Second Class,Consumer,West,Office Supplies,Pens,802.34,13,0.2,194.87
+ORD-2022-101270,2021-04-19,Second Class,Home Office,East,Office Supplies,Paper,92.34,5,0.0,17.99
+ORD-2022-101271,2021-01-20,Standard Class,Consumer,South,Office Supplies,Pens,1041.04,10,0.0,285.64
+ORD-2022-101272,2022-05-30,Standard Class,Consumer,East,Furniture,Tables,539.98,1,0.0,39.57
+ORD-2022-101273,2021-05-27,Same Day,Consumer,Central,Furniture,Tables,2571.3,4,0.0,408.32
+ORD-2022-101274,2021-09-02,Same Day,Corporate,South,Technology,Keyboards,821.78,1,0.0,189.58
+ORD-2022-101275,2022-09-24,Second Class,Corporate,East,Technology,Tablets,1269.4,3,0.0,281.31
+ORD-2022-101276,2023-11-27,Standard Class,Corporate,Central,Office Supplies,Envelopes,959.02,11,0.1,248.58
+ORD-2022-101277,2021-12-04,Second Class,Home Office,West,Furniture,Desks,2576.92,4,0.2,288.54
+ORD-2022-101278,2022-11-12,Same Day,Consumer,East,Office Supplies,Binders,10.81,2,0.0,3.47
+ORD-2022-101279,2023-02-16,Second Class,Consumer,East,Technology,Monitors,4680.1,3,0.0,483.07
+ORD-2022-101280,2023-07-07,Second Class,Consumer,Central,Office Supplies,Paper,1171.02,17,0.0,222.51
+ORD-2022-101281,2022-01-22,Second Class,Consumer,East,Office Supplies,Paper,443.59,7,0.2,119.25
+ORD-2022-101282,2021-11-27,Standard Class,Consumer,West,Furniture,Desks,524.25,1,0.1,90.33
+ORD-2022-101283,2022-10-27,Same Day,Corporate,South,Office Supplies,Binders,1259.16,18,0.0,273.91
+ORD-2022-101284,2021-04-03,Same Day,Consumer,East,Office Supplies,Binders,113.82,11,0.0,23.07
+ORD-2022-101285,2023-03-05,Standard Class,Corporate,Central,Technology,Keyboards,2263.33,3,0.0,594.76
+ORD-2022-101286,2022-07-04,First Class,Consumer,West,Office Supplies,Staples,48.37,7,0.1,14.17
+ORD-2022-101287,2022-06-02,Same Day,Corporate,Central,Technology,Keyboards,3923.05,3,0.2,600.14
+ORD-2022-101288,2022-12-20,First Class,Consumer,West,Furniture,Desks,1582.94,4,0.0,133.86
+ORD-2022-101289,2021-05-21,Standard Class,Home Office,Central,Furniture,Bookcases,455.83,3,0.0,75.89
+ORD-2022-101290,2021-12-03,Same Day,Home Office,West,Office Supplies,Pens,406.54,8,0.0,127.58
+ORD-2022-101291,2022-05-24,Same Day,Consumer,East,Technology,Keyboards,1785.09,2,0.0,268.98
+ORD-2022-101292,2023-01-31,Same Day,Home Office,West,Office Supplies,Binders,1269.29,17,0.2,221.54
+ORD-2022-101293,2022-02-24,Second Class,Consumer,South,Furniture,Bookcases,409.32,1,0.2,17.32
+ORD-2022-101294,2023-09-02,Standard Class,Consumer,West,Furniture,Sofas,1737.37,3,0.0,110.48
+ORD-2022-101295,2023-09-28,Same Day,Home Office,East,Furniture,Tables,924.97,4,0.1,83.01
+ORD-2022-101296,2021-06-08,Second Class,Consumer,West,Office Supplies,Pens,540.46,17,0.0,123.96
+ORD-2022-101297,2021-03-29,Standard Class,Consumer,East,Furniture,Office Chairs,2421.99,3,0.0,267.28
+ORD-2022-101298,2022-05-05,Second Class,Consumer,Central,Office Supplies,Paper,357.64,5,0.2,94.47
+ORD-2022-101299,2023-09-15,Second Class,Home Office,East,Office Supplies,Envelopes,128.82,12,0.3,31.38
+ORD-2022-101300,2021-03-18,Second Class,Corporate,East,Furniture,Desks,579.65,2,0.0,92.67
+ORD-2022-101301,2021-03-25,Standard Class,Consumer,West,Office Supplies,Pens,424.86,5,0.0,90.19
+ORD-2022-101302,2022-03-26,First Class,Corporate,East,Office Supplies,Staples,271.41,10,0.0,55.07
+ORD-2022-101303,2023-06-01,First Class,Home Office,Central,Technology,Keyboards,421.99,1,0.3,105.5
+ORD-2022-101304,2023-12-25,Same Day,Consumer,Central,Furniture,Bookcases,111.41,1,0.0,4.54
+ORD-2022-101305,2023-03-18,Second Class,Home Office,East,Office Supplies,Binders,166.85,7,0.2,56.26
+ORD-2022-101306,2021-05-03,First Class,Corporate,East,Office Supplies,Paper,1330.16,19,0.0,369.63
+ORD-2022-101307,2022-07-18,Same Day,Home Office,South,Furniture,Tables,1469.53,2,0.0,108.05
+ORD-2022-101308,2022-02-25,Same Day,Consumer,West,Office Supplies,Envelopes,314.24,13,0.2,82.43
+ORD-2022-101309,2022-09-26,Same Day,Home Office,South,Office Supplies,Envelopes,522.56,12,0.2,122.6
+ORD-2022-101310,2021-09-04,Same Day,Home Office,East,Office Supplies,Pens,239.33,4,0.0,73.24
+ORD-2022-101311,2023-03-06,First Class,Consumer,South,Furniture,Sofas,342.81,4,0.3,47.42
+ORD-2022-101312,2022-07-19,Second Class,Consumer,West,Office Supplies,Staples,789.78,16,0.3,167.36
+ORD-2022-101313,2021-09-23,Second Class,Consumer,Central,Office Supplies,Envelopes,184.71,7,0.2,35.06
+ORD-2022-101314,2022-10-07,Second Class,Consumer,East,Office Supplies,Paper,1701.28,18,0.0,344.04
+ORD-2022-101315,2023-09-16,Same Day,Consumer,South,Office Supplies,Binders,631.15,8,0.2,131.02
+ORD-2022-101316,2022-08-06,Standard Class,Consumer,East,Office Supplies,Staples,248.57,6,0.1,50.86
+ORD-2022-101317,2022-10-22,Same Day,Home Office,East,Technology,Keyboards,1301.64,1,0.1,277.48
+ORD-2022-101318,2023-06-24,Second Class,Corporate,East,Furniture,Office Chairs,848.15,1,0.0,139.18
+ORD-2022-101319,2022-06-01,Same Day,Consumer,Central,Office Supplies,Paper,168.03,9,0.0,28.94
+ORD-2022-101320,2021-03-02,Standard Class,Corporate,East,Furniture,Desks,544.89,3,0.0,82.5
+ORD-2022-101321,2023-01-28,First Class,Corporate,East,Technology,Tablets,1244.05,1,0.0,276.94
+ORD-2022-101322,2022-04-16,Standard Class,Consumer,Central,Office Supplies,Pens,60.18,12,0.2,19.34
+ORD-2022-101323,2021-02-22,Standard Class,Consumer,West,Office Supplies,Paper,126.39,2,0.1,37.52
+ORD-2022-101324,2022-05-09,First Class,Corporate,West,Technology,Tablets,2051.47,3,0.0,377.18
+ORD-2022-101325,2023-05-18,Same Day,Consumer,East,Office Supplies,Envelopes,528.48,10,0.0,130.47
+ORD-2022-101326,2023-06-24,Second Class,Home Office,South,Technology,Keyboards,701.23,1,0.0,111.44
+ORD-2022-101327,2023-07-14,First Class,Consumer,West,Office Supplies,Envelopes,408.66,5,0.2,68.49
+ORD-2022-101328,2022-10-08,Standard Class,Consumer,West,Office Supplies,Pens,1299.4,12,0.0,423.02
+ORD-2022-101329,2022-02-28,Standard Class,Consumer,West,Furniture,Office Chairs,1771.58,3,0.0,177.78
+ORD-2022-101330,2021-06-15,First Class,Corporate,Central,Office Supplies,Envelopes,135.03,8,0.0,31.1
+ORD-2022-101331,2021-02-07,Same Day,Consumer,East,Furniture,Sofas,1924.62,3,0.0,335.66
+ORD-2022-101332,2022-12-18,Same Day,Consumer,South,Technology,Smartphones,282.05,1,0.0,64.76
+ORD-2022-101333,2023-12-09,Standard Class,Consumer,South,Office Supplies,Paper,1384.57,15,0.2,269.93
+ORD-2022-101334,2021-12-27,First Class,Home Office,South,Office Supplies,Pens,964.6,16,0.3,309.62
+ORD-2022-101335,2023-02-01,First Class,Consumer,West,Furniture,Tables,229.7,1,0.2,20.08
+ORD-2022-101336,2022-09-03,First Class,Home Office,West,Technology,Monitors,982.58,2,0.0,211.91
+ORD-2022-101337,2023-12-24,Second Class,Corporate,Central,Furniture,Bookcases,1273.2,2,0.0,79.44
+ORD-2022-101338,2022-03-18,Second Class,Consumer,Central,Furniture,Desks,1481.71,4,0.1,84.97
+ORD-2022-101339,2023-10-16,Standard Class,Corporate,East,Technology,Monitors,2056.24,3,0.2,567.32
+ORD-2022-101340,2023-11-15,Same Day,Consumer,East,Office Supplies,Envelopes,556.16,12,0.1,163.95
+ORD-2022-101341,2022-01-15,Standard Class,Corporate,East,Technology,Smartphones,1302.75,3,0.1,198.02
+ORD-2022-101342,2021-09-25,Standard Class,Consumer,East,Furniture,Sofas,461.73,3,0.2,66.34
+ORD-2022-101343,2022-01-19,First Class,Consumer,South,Technology,Smartphones,553.3,2,0.2,152.88
+ORD-2022-101344,2022-04-13,Second Class,Consumer,Central,Office Supplies,Paper,316.62,15,0.2,106.54
+ORD-2022-101345,2022-04-10,First Class,Corporate,East,Office Supplies,Envelopes,1002.8,11,0.1,241.44
+ORD-2022-101346,2023-12-20,Standard Class,Consumer,South,Furniture,Desks,2266.62,4,0.1,343.14
+ORD-2022-101347,2023-04-16,Second Class,Consumer,West,Furniture,Office Chairs,578.54,1,0.0,73.0
+ORD-2022-101348,2022-05-12,Second Class,Consumer,Central,Office Supplies,Paper,312.37,17,0.2,95.51
+ORD-2022-101349,2023-05-30,Second Class,Consumer,South,Furniture,Sofas,1025.96,4,0.0,43.0
+ORD-2022-101350,2022-08-23,Standard Class,Corporate,East,Office Supplies,Paper,101.07,4,0.2,27.57
+ORD-2022-101351,2021-02-12,Second Class,Home Office,East,Furniture,Desks,1780.29,2,0.0,116.96
+ORD-2022-101352,2023-09-02,Standard Class,Consumer,West,Office Supplies,Binders,272.99,5,0.2,44.92
+ORD-2022-101353,2021-07-26,Same Day,Home Office,West,Office Supplies,Staples,469.2,17,0.2,160.97
+ORD-2022-101354,2021-12-12,First Class,Corporate,West,Office Supplies,Envelopes,480.69,5,0.0,145.43
+ORD-2022-101355,2021-09-12,Second Class,Consumer,East,Office Supplies,Binders,182.26,3,0.2,46.35
+ORD-2022-101356,2022-08-26,Second Class,Corporate,West,Furniture,Desks,1054.17,3,0.0,52.99
+ORD-2022-101357,2021-04-01,First Class,Consumer,East,Furniture,Office Chairs,1062.48,2,0.0,95.39
+ORD-2022-101358,2023-04-26,First Class,Home Office,East,Technology,Laptops,1632.08,1,0.0,387.15
+ORD-2022-101359,2022-07-14,Standard Class,Home Office,West,Technology,Laptops,600.15,3,0.3,82.64
+ORD-2022-101360,2023-05-24,Standard Class,Corporate,Central,Office Supplies,Binders,1029.25,14,0.0,351.33
+ORD-2022-101361,2023-03-22,Second Class,Consumer,West,Office Supplies,Envelopes,56.34,1,0.0,8.89
+ORD-2022-101362,2023-02-14,First Class,Home Office,West,Office Supplies,Paper,540.75,14,0.1,161.23
+ORD-2022-101363,2022-12-09,Standard Class,Corporate,West,Office Supplies,Pens,1136.26,12,0.2,344.31
+ORD-2022-101364,2022-11-16,Standard Class,Consumer,South,Furniture,Bookcases,1294.68,2,0.2,98.26
+ORD-2022-101365,2023-10-31,Same Day,Consumer,West,Furniture,Bookcases,1690.18,3,0.0,135.99
+ORD-2022-101366,2023-01-04,Second Class,Consumer,East,Furniture,Tables,188.13,2,0.0,25.43
+ORD-2022-101367,2021-01-10,Second Class,Consumer,East,Furniture,Sofas,700.36,1,0.2,122.74
+ORD-2022-101368,2023-02-07,Same Day,Corporate,West,Office Supplies,Staples,64.23,1,0.2,22.3
+ORD-2022-101369,2022-07-03,First Class,Consumer,West,Technology,Monitors,4376.49,3,0.0,1204.37
+ORD-2022-101370,2022-12-14,First Class,Consumer,South,Furniture,Office Chairs,178.47,1,0.0,8.74
+ORD-2022-101371,2022-08-12,Same Day,Consumer,West,Office Supplies,Pens,445.83,19,0.2,109.96
+ORD-2022-101372,2021-02-24,Standard Class,Corporate,East,Furniture,Bookcases,1389.9,3,0.2,84.42
+ORD-2022-101373,2022-02-10,Same Day,Consumer,West,Furniture,Bookcases,1003.32,4,0.2,171.52
+ORD-2022-101374,2023-03-31,Standard Class,Consumer,Central,Office Supplies,Binders,232.9,15,0.0,57.74
+ORD-2022-101375,2021-10-13,Standard Class,Home Office,East,Technology,Laptops,3063.67,3,0.2,372.52
+ORD-2022-101376,2021-01-05,Standard Class,Corporate,East,Office Supplies,Envelopes,503.55,16,0.1,150.43
+ORD-2022-101377,2021-02-17,First Class,Consumer,South,Furniture,Desks,774.45,3,0.0,44.03
+ORD-2022-101378,2021-07-15,Standard Class,Consumer,East,Office Supplies,Staples,8.24,2,0.2,2.18
+ORD-2022-101379,2022-05-26,First Class,Consumer,East,Furniture,Sofas,573.13,1,0.1,58.42
+ORD-2022-101380,2021-03-11,First Class,Consumer,Central,Furniture,Bookcases,299.58,1,0.3,22.56
+ORD-2022-101381,2021-05-22,Second Class,Consumer,West,Furniture,Desks,499.03,1,0.0,36.17
+ORD-2022-101382,2022-05-20,Same Day,Consumer,West,Office Supplies,Staples,460.67,6,0.2,70.52
+ORD-2022-101383,2022-04-11,First Class,Consumer,West,Office Supplies,Staples,458.66,15,0.2,153.8
+ORD-2022-101384,2022-08-27,Standard Class,Consumer,West,Office Supplies,Paper,1208.86,18,0.1,345.19
+ORD-2022-101385,2021-01-18,First Class,Consumer,East,Technology,Smartphones,2716.28,3,0.0,375.05
+ORD-2022-101386,2021-08-15,Second Class,Corporate,Central,Office Supplies,Envelopes,706.81,18,0.1,148.31
+ORD-2022-101387,2021-12-02,First Class,Consumer,Central,Office Supplies,Staples,114.48,2,0.3,25.78
+ORD-2022-101388,2022-02-14,Second Class,Consumer,West,Furniture,Sofas,724.21,3,0.2,81.32
+ORD-2022-101389,2023-09-03,First Class,Corporate,South,Office Supplies,Paper,620.15,14,0.0,173.41
+ORD-2022-101390,2022-11-06,First Class,Consumer,West,Office Supplies,Staples,106.95,4,0.0,36.46
+ORD-2022-101391,2022-08-12,Standard Class,Consumer,East,Furniture,Sofas,3106.05,4,0.0,163.05
+ORD-2022-101392,2021-04-21,Same Day,Consumer,West,Office Supplies,Staples,776.26,13,0.2,216.26
+ORD-2022-101393,2022-11-03,First Class,Corporate,West,Furniture,Sofas,1237.01,3,0.2,150.14
+ORD-2022-101394,2023-01-07,Standard Class,Consumer,East,Office Supplies,Paper,1066.16,14,0.2,326.05
+ORD-2022-101395,2021-12-07,Same Day,Consumer,East,Office Supplies,Binders,566.36,9,0.0,126.79
+ORD-2022-101396,2022-02-22,Same Day,Consumer,West,Furniture,Sofas,1540.81,2,0.0,108.33
+ORD-2022-101397,2023-08-24,Same Day,Corporate,South,Office Supplies,Pens,1412.11,18,0.0,233.09
+ORD-2022-101398,2022-09-23,Standard Class,Consumer,Central,Furniture,Tables,1582.85,4,0.0,245.17
+ORD-2022-101399,2021-10-23,Standard Class,Home Office,South,Office Supplies,Staples,57.75,8,0.2,17.19
+ORD-2023-101400,2022-11-22,Second Class,Consumer,West,Office Supplies,Binders,806.15,9,0.0,272.58
+ORD-2023-101401,2021-03-28,Same Day,Corporate,East,Technology,Laptops,1246.78,2,0.0,131.15
+ORD-2023-101402,2023-06-07,Same Day,Corporate,West,Technology,Keyboards,580.74,1,0.3,117.43
+ORD-2023-101403,2023-01-20,Same Day,Consumer,West,Office Supplies,Envelopes,134.72,13,0.3,38.89
+ORD-2023-101404,2021-09-13,Second Class,Consumer,East,Technology,Keyboards,1364.37,1,0.0,260.52
+ORD-2023-101405,2022-01-15,First Class,Consumer,Central,Furniture,Sofas,765.46,1,0.0,47.69
+ORD-2023-101406,2023-04-05,Second Class,Consumer,West,Technology,Laptops,1271.35,2,0.0,329.24
+ORD-2023-101407,2023-07-16,Second Class,Consumer,West,Office Supplies,Envelopes,851.75,14,0.2,164.22
+ORD-2023-101408,2022-11-05,Standard Class,Corporate,South,Office Supplies,Staples,178.73,8,0.0,60.26
+ORD-2023-101409,2021-06-04,Same Day,Corporate,Central,Technology,Smartphones,3194.19,2,0.0,593.28
+ORD-2023-101410,2023-09-30,Second Class,Consumer,East,Furniture,Desks,574.69,1,0.2,82.83
+ORD-2023-101411,2023-09-21,Standard Class,Home Office,West,Office Supplies,Envelopes,255.89,3,0.0,75.97
+ORD-2023-101412,2022-09-05,Second Class,Consumer,West,Office Supplies,Paper,753.91,9,0.0,152.08
+ORD-2023-101413,2022-12-31,Second Class,Corporate,South,Office Supplies,Envelopes,57.61,1,0.2,10.79
+ORD-2023-101414,2021-05-31,Standard Class,Consumer,East,Furniture,Tables,532.86,3,0.2,75.54
+ORD-2023-101415,2022-02-02,Same Day,Consumer,Central,Furniture,Desks,610.88,1,0.1,60.34
+ORD-2023-101416,2021-11-24,Second Class,Home Office,Central,Furniture,Bookcases,1011.19,3,0.1,123.49
+ORD-2023-101417,2023-03-14,First Class,Consumer,West,Furniture,Bookcases,1575.65,3,0.1,169.21
+ORD-2023-101418,2023-01-28,Standard Class,Consumer,West,Office Supplies,Staples,1452.29,19,0.1,418.57
+ORD-2023-101419,2021-08-01,First Class,Consumer,Central,Technology,Keyboards,1248.74,1,0.1,233.0
+ORD-2023-101420,2021-02-27,First Class,Corporate,West,Technology,Laptops,3595.66,3,0.2,743.22
+ORD-2023-101421,2021-11-23,Second Class,Corporate,West,Furniture,Sofas,125.5,1,0.0,22.52
+ORD-2023-101422,2022-11-04,Same Day,Consumer,West,Office Supplies,Binders,289.61,14,0.3,78.84
+ORD-2023-101423,2021-04-20,Same Day,Corporate,Central,Furniture,Desks,2569.06,3,0.0,237.03
+ORD-2023-101424,2021-07-30,Same Day,Consumer,South,Office Supplies,Staples,289.06,10,0.2,57.22
+ORD-2023-101425,2022-06-08,Same Day,Consumer,South,Technology,Laptops,2074.1,2,0.0,291.43
+ORD-2023-101426,2023-05-27,Standard Class,Consumer,East,Technology,Monitors,2833.09,3,0.2,616.66
+ORD-2023-101427,2023-07-24,First Class,Consumer,Central,Office Supplies,Envelopes,448.76,11,0.2,115.0
+ORD-2023-101428,2023-11-24,Second Class,Consumer,East,Office Supplies,Binders,59.04,1,0.1,19.57
+ORD-2023-101429,2023-05-21,First Class,Home Office,East,Technology,Tablets,1738.52,1,0.0,200.12
+ORD-2023-101430,2022-03-27,Second Class,Corporate,West,Office Supplies,Pens,1395.79,16,0.0,314.06
+ORD-2023-101431,2023-08-29,First Class,Consumer,South,Office Supplies,Pens,380.32,15,0.3,68.2
+ORD-2023-101432,2023-09-02,Standard Class,Corporate,South,Office Supplies,Paper,822.79,12,0.0,171.54
+ORD-2023-101433,2022-08-06,Standard Class,Consumer,South,Office Supplies,Pens,1359.91,15,0.2,379.58
+ORD-2023-101434,2022-07-23,First Class,Consumer,East,Office Supplies,Staples,1056.43,17,0.2,253.99
+ORD-2023-101435,2022-09-04,Standard Class,Corporate,Central,Office Supplies,Pens,80.58,10,0.3,20.63
+ORD-2023-101436,2021-05-01,First Class,Consumer,Central,Office Supplies,Binders,160.63,2,0.2,31.03
+ORD-2023-101437,2021-05-13,Standard Class,Consumer,East,Office Supplies,Envelopes,319.48,17,0.0,104.99
+ORD-2023-101438,2021-08-07,Second Class,Home Office,West,Furniture,Sofas,350.54,3,0.1,42.95
+ORD-2023-101439,2023-06-12,Standard Class,Home Office,East,Office Supplies,Binders,548.17,13,0.0,161.17
+ORD-2023-101440,2021-07-08,Second Class,Home Office,West,Technology,Monitors,773.09,3,0.0,205.46
+ORD-2023-101441,2021-01-27,Standard Class,Consumer,West,Furniture,Desks,2475.38,3,0.0,387.46
+ORD-2023-101442,2023-12-20,Same Day,Consumer,West,Furniture,Desks,475.45,1,0.0,83.87
+ORD-2023-101443,2023-06-17,Standard Class,Home Office,West,Office Supplies,Paper,1094.78,16,0.1,203.9
+ORD-2023-101444,2023-04-17,First Class,Consumer,West,Office Supplies,Envelopes,461.69,5,0.2,123.01
+ORD-2023-101445,2021-02-13,Standard Class,Consumer,East,Office Supplies,Staples,50.58,2,0.1,8.73
+ORD-2023-101446,2023-04-05,First Class,Consumer,East,Furniture,Office Chairs,607.82,2,0.2,78.3
+ORD-2023-101447,2022-04-12,Same Day,Home Office,South,Furniture,Office Chairs,1826.0,3,0.0,286.35
+ORD-2023-101448,2021-12-27,First Class,Corporate,South,Furniture,Desks,585.19,3,0.0,71.48
+ORD-2023-101449,2021-11-12,First Class,Corporate,West,Technology,Keyboards,423.57,1,0.1,69.93
+ORD-2023-101450,2022-08-03,First Class,Consumer,East,Technology,Tablets,2248.84,2,0.3,445.19
+ORD-2023-101451,2023-11-01,Second Class,Home Office,Central,Office Supplies,Paper,553.07,19,0.2,177.68
+ORD-2023-101452,2023-04-11,Standard Class,Consumer,East,Technology,Monitors,3402.41,3,0.0,458.18
+ORD-2023-101453,2021-06-29,Same Day,Home Office,South,Office Supplies,Pens,33.81,3,0.0,7.45
+ORD-2023-101454,2022-03-01,Second Class,Corporate,Central,Technology,Laptops,4949.75,3,0.0,1338.62
+ORD-2023-101455,2023-03-09,First Class,Consumer,West,Furniture,Bookcases,762.8,2,0.3,88.44
+ORD-2023-101456,2022-07-04,Same Day,Home Office,Central,Office Supplies,Paper,838.93,18,0.0,271.27
+ORD-2023-101457,2021-10-16,First Class,Consumer,East,Technology,Smartphones,2115.12,2,0.2,346.05
+ORD-2023-101458,2021-04-11,Same Day,Consumer,West,Technology,Keyboards,670.5,2,0.0,128.66
+ORD-2023-101459,2021-11-25,Second Class,Corporate,South,Office Supplies,Binders,329.43,6,0.0,65.32
+ORD-2023-101460,2021-11-24,Standard Class,Corporate,Central,Furniture,Tables,2105.72,3,0.0,113.43
+ORD-2023-101461,2023-01-29,Standard Class,Corporate,West,Furniture,Desks,1239.21,3,0.2,194.16
+ORD-2023-101462,2023-11-19,Second Class,Corporate,Central,Technology,Keyboards,916.55,2,0.0,99.23
+ORD-2023-101463,2023-10-22,Second Class,Consumer,South,Office Supplies,Envelopes,1722.22,15,0.0,406.81
+ORD-2023-101464,2021-12-13,First Class,Consumer,South,Technology,Tablets,1744.43,1,0.0,282.84
+ORD-2023-101465,2022-07-07,Second Class,Home Office,East,Office Supplies,Staples,971.47,11,0.2,174.53
+ORD-2023-101466,2021-02-05,Standard Class,Home Office,West,Technology,Laptops,730.55,1,0.2,160.51
+ORD-2023-101467,2023-09-10,Second Class,Corporate,South,Office Supplies,Envelopes,948.33,19,0.1,194.9
+ORD-2023-101468,2023-06-26,Standard Class,Consumer,West,Technology,Tablets,343.25,2,0.1,61.08
+ORD-2023-101469,2022-08-03,First Class,Home Office,Central,Office Supplies,Paper,104.49,17,0.0,24.0
+ORD-2023-101470,2021-12-12,Same Day,Consumer,West,Furniture,Office Chairs,2678.07,3,0.0,217.16
+ORD-2023-101471,2023-03-29,Second Class,Consumer,West,Office Supplies,Paper,339.43,8,0.0,63.42
+ORD-2023-101472,2023-12-17,Same Day,Corporate,West,Office Supplies,Pens,985.03,18,0.0,212.14
+ORD-2023-101473,2023-01-27,Standard Class,Corporate,East,Furniture,Bookcases,425.5,1,0.0,27.41
+ORD-2023-101474,2023-02-28,Second Class,Corporate,Central,Office Supplies,Envelopes,113.17,15,0.0,23.57
+ORD-2023-101475,2021-12-21,Second Class,Consumer,East,Office Supplies,Pens,411.98,17,0.2,93.06
+ORD-2023-101476,2023-08-25,Second Class,Corporate,Central,Technology,Laptops,966.83,2,0.1,206.98
+ORD-2023-101477,2023-03-30,Second Class,Corporate,West,Furniture,Tables,174.56,1,0.0,19.2
+ORD-2023-101478,2023-01-17,Second Class,Corporate,South,Technology,Laptops,709.4,1,0.0,189.4
+ORD-2023-101479,2023-07-01,Standard Class,Corporate,West,Technology,Monitors,817.09,1,0.1,127.49
+ORD-2023-101480,2021-12-06,Same Day,Home Office,Central,Technology,Keyboards,798.04,1,0.0,115.39
+ORD-2023-101481,2022-08-15,Second Class,Consumer,East,Furniture,Tables,871.27,4,0.1,79.26
+ORD-2023-101482,2021-05-25,Same Day,Consumer,South,Furniture,Bookcases,507.61,1,0.2,91.18
+ORD-2023-101483,2022-02-12,Second Class,Consumer,East,Technology,Smartphones,540.13,1,0.2,117.41
+ORD-2023-101484,2023-05-11,Standard Class,Corporate,East,Office Supplies,Envelopes,1054.56,17,0.1,254.76
+ORD-2023-101485,2022-08-04,First Class,Consumer,South,Technology,Keyboards,2472.49,2,0.0,439.23
+ORD-2023-101486,2021-07-10,Standard Class,Corporate,West,Office Supplies,Staples,69.1,7,0.2,13.56
+ORD-2023-101487,2021-02-20,Same Day,Consumer,East,Office Supplies,Binders,78.76,15,0.1,16.22
+ORD-2023-101488,2023-04-21,Second Class,Corporate,East,Furniture,Desks,2443.11,3,0.0,385.16
+ORD-2023-101489,2022-05-19,First Class,Home Office,West,Office Supplies,Binders,55.73,5,0.2,18.16
+ORD-2023-101490,2023-08-11,Second Class,Corporate,South,Furniture,Sofas,733.47,1,0.0,44.0
+ORD-2023-101491,2022-04-07,Second Class,Consumer,South,Furniture,Office Chairs,196.7,1,0.2,17.09
+ORD-2023-101492,2023-09-27,Second Class,Corporate,East,Office Supplies,Envelopes,734.54,8,0.0,240.68
+ORD-2023-101493,2022-10-15,Second Class,Corporate,West,Furniture,Desks,3250.16,4,0.0,411.52
+ORD-2023-101494,2021-01-31,Standard Class,Corporate,West,Technology,Tablets,693.24,3,0.1,163.27
+ORD-2023-101495,2022-04-30,Second Class,Consumer,South,Technology,Tablets,406.5,1,0.0,113.8
+ORD-2023-101496,2022-09-19,Second Class,Home Office,West,Furniture,Sofas,475.06,2,0.0,65.2
+ORD-2023-101497,2022-08-05,Second Class,Home Office,Central,Office Supplies,Pens,1586.87,19,0.0,537.81
+ORD-2023-101498,2022-03-19,Second Class,Consumer,South,Furniture,Sofas,2315.14,4,0.2,212.79
+ORD-2023-101499,2021-05-13,First Class,Consumer,West,Technology,Laptops,3032.05,2,0.1,810.85
+ORD-2023-101500,2021-06-26,Same Day,Consumer,South,Office Supplies,Paper,40.26,2,0.3,13.59
+ORD-2023-101501,2023-01-05,Same Day,Home Office,South,Furniture,Bookcases,1965.03,3,0.0,307.25
+ORD-2023-101502,2023-11-28,First Class,Consumer,East,Furniture,Sofas,1773.99,2,0.0,133.49
+ORD-2023-101503,2021-02-28,Standard Class,Consumer,West,Furniture,Desks,754.19,1,0.1,53.31
+ORD-2023-101504,2022-01-15,First Class,Consumer,South,Technology,Laptops,1660.99,2,0.2,383.86
+ORD-2023-101505,2022-07-18,Same Day,Consumer,Central,Furniture,Tables,132.38,1,0.0,18.97
+ORD-2023-101506,2023-11-10,First Class,Consumer,West,Furniture,Office Chairs,1399.27,2,0.1,196.69
+ORD-2023-101507,2022-06-12,Second Class,Consumer,Central,Furniture,Tables,2797.77,4,0.2,361.91
+ORD-2023-101508,2022-03-20,First Class,Consumer,South,Technology,Smartphones,3452.82,3,0.3,363.05
+ORD-2023-101509,2022-08-31,Standard Class,Consumer,East,Furniture,Office Chairs,755.01,3,0.1,36.27
+ORD-2023-101510,2023-03-26,Standard Class,Consumer,South,Technology,Laptops,1610.38,1,0.0,359.23
+ORD-2023-101511,2023-12-31,Same Day,Home Office,Central,Office Supplies,Envelopes,66.35,1,0.0,11.41
+ORD-2023-101512,2022-10-07,Same Day,Home Office,West,Furniture,Office Chairs,2389.32,3,0.0,232.03
+ORD-2023-101513,2021-05-12,First Class,Consumer,South,Technology,Tablets,928.57,3,0.2,203.41
+ORD-2023-101514,2022-07-16,Same Day,Corporate,Central,Office Supplies,Pens,955.2,16,0.0,237.42
+ORD-2023-101515,2023-01-09,Standard Class,Consumer,East,Office Supplies,Paper,1861.55,16,0.0,369.21
+ORD-2023-101516,2022-02-22,Same Day,Corporate,East,Office Supplies,Staples,458.66,11,0.0,88.99
+ORD-2023-101517,2021-10-06,First Class,Corporate,East,Office Supplies,Paper,66.56,5,0.0,21.45
+ORD-2023-101518,2021-05-21,First Class,Corporate,Central,Office Supplies,Binders,1071.92,14,0.0,257.93
+ORD-2023-101519,2023-05-15,Standard Class,Consumer,South,Office Supplies,Paper,328.01,16,0.2,68.29
+ORD-2023-101520,2022-11-23,Standard Class,Consumer,Central,Furniture,Office Chairs,300.49,2,0.0,46.06
+ORD-2023-101521,2022-04-17,Second Class,Home Office,West,Technology,Tablets,2661.92,3,0.2,393.67
+ORD-2023-101522,2021-05-14,Same Day,Corporate,West,Office Supplies,Pens,160.64,6,0.0,34.28
+ORD-2023-101523,2023-08-02,First Class,Consumer,West,Furniture,Desks,1139.96,4,0.3,196.77
+ORD-2023-101524,2023-11-14,First Class,Consumer,East,Technology,Laptops,2903.94,2,0.0,361.46
+ORD-2023-101525,2022-08-25,Same Day,Corporate,Central,Office Supplies,Paper,582.45,7,0.0,98.43
+ORD-2023-101526,2021-03-28,Second Class,Consumer,Central,Furniture,Sofas,921.18,3,0.0,135.31
+ORD-2023-101527,2022-05-24,Second Class,Consumer,South,Office Supplies,Staples,59.14,9,0.0,10.55
+ORD-2023-101528,2023-02-15,Same Day,Consumer,East,Furniture,Sofas,318.99,1,0.2,49.12
+ORD-2023-101529,2022-09-15,Same Day,Consumer,South,Technology,Monitors,2909.18,2,0.0,775.9
+ORD-2023-101530,2023-06-17,Second Class,Consumer,Central,Furniture,Desks,1953.67,3,0.1,280.99
+ORD-2023-101531,2023-08-18,Second Class,Corporate,Central,Office Supplies,Binders,1483.14,18,0.2,300.34
+ORD-2023-101532,2021-02-10,Standard Class,Consumer,South,Office Supplies,Pens,662.61,9,0.0,116.25
+ORD-2023-101533,2022-05-24,Same Day,Home Office,West,Furniture,Desks,427.81,1,0.0,52.39
+ORD-2023-101534,2021-07-12,First Class,Consumer,Central,Technology,Monitors,557.84,1,0.0,150.47
+ORD-2023-101535,2023-09-04,Standard Class,Consumer,West,Technology,Tablets,437.98,3,0.1,54.59
+ORD-2023-101536,2023-06-30,Standard Class,Home Office,Central,Office Supplies,Binders,157.43,3,0.1,27.65
+ORD-2023-101537,2021-05-17,First Class,Home Office,Central,Furniture,Bookcases,573.23,3,0.0,34.68
+ORD-2023-101538,2023-08-11,First Class,Consumer,West,Technology,Laptops,726.97,3,0.1,139.37
+ORD-2023-101539,2023-03-04,Same Day,Home Office,West,Furniture,Sofas,440.42,1,0.3,18.5
+ORD-2023-101540,2022-03-17,Same Day,Home Office,Central,Furniture,Sofas,134.63,1,0.0,22.49
+ORD-2023-101541,2022-12-30,Second Class,Consumer,West,Office Supplies,Staples,858.51,10,0.1,286.57
+ORD-2023-101542,2023-07-09,First Class,Corporate,Central,Technology,Tablets,1264.18,2,0.0,299.51
+ORD-2023-101543,2023-06-10,First Class,Consumer,West,Technology,Smartphones,1170.68,1,0.0,264.98
+ORD-2023-101544,2023-07-19,Same Day,Consumer,South,Office Supplies,Pens,285.7,17,0.2,69.91
+ORD-2023-101545,2021-07-09,Second Class,Consumer,South,Furniture,Sofas,107.28,1,0.1,15.49
+ORD-2023-101546,2021-01-27,First Class,Corporate,West,Technology,Keyboards,856.12,1,0.3,96.43
+ORD-2023-101547,2023-10-02,Standard Class,Consumer,Central,Office Supplies,Pens,474.07,5,0.0,97.55
+ORD-2023-101548,2022-04-14,First Class,Consumer,South,Office Supplies,Paper,900.67,17,0.2,288.34
+ORD-2023-101549,2023-10-02,First Class,Consumer,Central,Office Supplies,Envelopes,812.49,9,0.0,226.94
+ORD-2023-101550,2023-04-23,Standard Class,Consumer,South,Furniture,Tables,2421.49,4,0.1,318.38
+ORD-2023-101551,2023-03-26,Standard Class,Consumer,South,Furniture,Tables,1898.21,3,0.1,127.82
+ORD-2023-101552,2023-07-06,First Class,Consumer,East,Technology,Smartphones,3174.0,3,0.0,533.98
+ORD-2023-101553,2022-10-12,Standard Class,Consumer,West,Technology,Laptops,462.42,1,0.0,117.99
+ORD-2023-101554,2021-03-22,Second Class,Corporate,East,Office Supplies,Binders,220.18,18,0.2,54.47
+ORD-2023-101555,2023-06-30,First Class,Home Office,East,Technology,Keyboards,1654.37,1,0.0,372.1
+ORD-2023-101556,2021-06-13,Second Class,Home Office,West,Technology,Monitors,1351.87,1,0.1,178.2
+ORD-2023-101557,2022-05-23,Second Class,Consumer,East,Office Supplies,Envelopes,597.2,10,0.2,139.62
+ORD-2023-101558,2021-11-13,Second Class,Corporate,East,Technology,Laptops,1649.73,2,0.0,169.45
+ORD-2023-101559,2021-04-20,Second Class,Corporate,South,Technology,Laptops,2367.53,2,0.3,318.45
+ORD-2023-101560,2022-10-07,Standard Class,Corporate,East,Office Supplies,Binders,153.51,5,0.0,40.29
+ORD-2023-101561,2023-09-04,Same Day,Consumer,South,Furniture,Desks,1076.66,3,0.2,156.94
+ORD-2023-101562,2021-07-16,Same Day,Corporate,West,Technology,Laptops,578.56,1,0.2,57.88
+ORD-2023-101563,2022-04-30,Same Day,Corporate,East,Office Supplies,Pens,927.52,15,0.2,319.1
+ORD-2023-101564,2021-07-15,Same Day,Consumer,East,Furniture,Sofas,455.49,4,0.0,43.17
+ORD-2023-101565,2023-11-29,Same Day,Corporate,East,Technology,Monitors,1388.26,2,0.2,313.59
+ORD-2023-101566,2022-09-09,First Class,Consumer,Central,Technology,Smartphones,1684.29,3,0.0,224.8
+ORD-2023-101567,2021-02-18,Second Class,Home Office,West,Office Supplies,Staples,638.54,10,0.3,103.87
+ORD-2023-101568,2023-01-08,Standard Class,Consumer,Central,Technology,Monitors,2706.48,2,0.0,494.18
+ORD-2023-101569,2021-09-29,Same Day,Consumer,East,Furniture,Office Chairs,702.33,1,0.0,58.46
+ORD-2023-101570,2022-09-07,First Class,Corporate,South,Furniture,Tables,237.63,1,0.1,26.52
+ORD-2023-101571,2021-01-11,First Class,Home Office,East,Technology,Smartphones,893.55,2,0.2,116.62
+ORD-2023-101572,2023-02-06,Second Class,Corporate,Central,Office Supplies,Pens,131.97,2,0.2,37.82
+ORD-2023-101573,2021-05-25,First Class,Consumer,West,Furniture,Bookcases,661.78,4,0.1,29.29
+ORD-2023-101574,2022-10-05,Second Class,Consumer,South,Office Supplies,Paper,44.44,4,0.2,9.47
+ORD-2023-101575,2021-11-21,Same Day,Home Office,East,Furniture,Tables,1783.22,3,0.0,103.43
+ORD-2023-101576,2022-11-06,Standard Class,Corporate,West,Office Supplies,Pens,414.26,13,0.0,108.95
+ORD-2023-101577,2021-10-19,First Class,Consumer,East,Office Supplies,Paper,669.27,13,0.0,103.58
+ORD-2023-101578,2021-05-11,Same Day,Consumer,South,Technology,Laptops,678.56,3,0.2,144.64
+ORD-2023-101579,2022-12-08,Standard Class,Home Office,South,Office Supplies,Staples,2005.54,19,0.0,508.5
+ORD-2023-101580,2021-12-12,Second Class,Corporate,East,Office Supplies,Pens,284.97,9,0.3,98.37
+ORD-2023-101581,2023-11-04,Second Class,Consumer,East,Office Supplies,Envelopes,958.15,9,0.0,289.11
+ORD-2023-101582,2023-07-26,Same Day,Consumer,South,Office Supplies,Paper,505.66,12,0.3,158.49
+ORD-2023-101583,2022-04-18,First Class,Consumer,West,Office Supplies,Paper,882.26,11,0.2,227.77
+ORD-2023-101584,2022-05-14,Standard Class,Consumer,South,Technology,Monitors,313.85,2,0.2,74.91
+ORD-2023-101585,2021-09-28,Same Day,Corporate,East,Technology,Monitors,1596.01,3,0.0,167.56
+ORD-2023-101586,2023-05-02,First Class,Home Office,West,Furniture,Bookcases,843.27,3,0.0,38.48
+ORD-2023-101587,2023-02-01,Second Class,Corporate,West,Technology,Monitors,1284.42,1,0.1,164.37
+ORD-2023-101588,2021-06-09,Standard Class,Corporate,East,Furniture,Desks,417.39,2,0.1,68.43
+ORD-2023-101589,2023-02-27,Standard Class,Corporate,East,Furniture,Desks,735.01,4,0.0,102.87
+ORD-2023-101590,2023-12-17,First Class,Corporate,Central,Technology,Keyboards,1613.44,1,0.0,269.26
+ORD-2023-101591,2021-09-21,Same Day,Consumer,West,Furniture,Desks,662.94,2,0.0,99.41
+ORD-2023-101592,2023-12-12,Same Day,Consumer,South,Furniture,Desks,2969.23,4,0.0,528.98
+ORD-2023-101593,2021-05-22,First Class,Consumer,West,Office Supplies,Staples,505.99,11,0.2,81.53
+ORD-2023-101594,2021-02-14,Second Class,Consumer,East,Office Supplies,Staples,1361.62,17,0.2,383.87
+ORD-2023-101595,2023-11-20,Standard Class,Corporate,South,Technology,Monitors,2872.79,2,0.0,772.45
+ORD-2023-101596,2023-01-07,Same Day,Home Office,South,Furniture,Desks,296.78,1,0.1,19.61
+ORD-2023-101597,2023-06-11,Same Day,Home Office,South,Furniture,Desks,487.17,1,0.2,69.66
+ORD-2023-101598,2022-07-31,Standard Class,Consumer,Central,Office Supplies,Staples,1450.44,13,0.0,502.87
+ORD-2023-101599,2021-08-16,Same Day,Corporate,South,Technology,Laptops,1572.79,3,0.1,168.74
+ORD-2023-101600,2022-05-01,Second Class,Corporate,West,Office Supplies,Staples,168.05,16,0.1,49.88
+ORD-2023-101601,2022-06-24,Same Day,Consumer,West,Office Supplies,Binders,933.93,12,0.0,272.13
+ORD-2023-101602,2023-07-30,First Class,Consumer,South,Technology,Smartphones,3334.12,2,0.0,435.98
+ORD-2023-101603,2021-09-30,Same Day,Home Office,Central,Office Supplies,Binders,1011.85,10,0.0,222.34
+ORD-2023-101604,2021-07-05,Second Class,Home Office,South,Office Supplies,Pens,891.3,15,0.0,200.07
+ORD-2023-101605,2023-11-28,Same Day,Corporate,Central,Office Supplies,Staples,460.32,7,0.3,147.52
+ORD-2023-101606,2021-08-24,Same Day,Corporate,South,Furniture,Sofas,2184.46,3,0.1,102.54
+ORD-2023-101607,2021-06-02,Second Class,Corporate,West,Furniture,Desks,380.97,1,0.1,19.53
+ORD-2023-101608,2023-02-25,Same Day,Home Office,South,Technology,Monitors,258.99,1,0.2,41.2
+ORD-2023-101609,2022-03-04,Same Day,Corporate,West,Technology,Smartphones,2262.45,2,0.2,486.26
+ORD-2023-101610,2021-02-05,First Class,Corporate,West,Office Supplies,Envelopes,288.45,7,0.3,64.13
+ORD-2023-101611,2021-09-11,Same Day,Consumer,Central,Furniture,Office Chairs,806.44,2,0.0,57.19
+ORD-2023-101612,2021-12-05,Standard Class,Corporate,West,Office Supplies,Staples,432.82,9,0.0,107.86
+ORD-2023-101613,2022-07-28,First Class,Consumer,South,Office Supplies,Staples,1510.16,16,0.2,420.02
+ORD-2023-101614,2022-01-02,Same Day,Corporate,West,Technology,Smartphones,5001.82,3,0.0,1038.75
+ORD-2023-101615,2022-10-19,Standard Class,Corporate,East,Office Supplies,Paper,210.5,3,0.0,44.53
+ORD-2023-101616,2022-06-30,Same Day,Consumer,West,Office Supplies,Staples,398.0,6,0.0,91.68
+ORD-2023-101617,2021-06-13,Standard Class,Consumer,South,Technology,Smartphones,5325.92,3,0.0,784.76
+ORD-2023-101618,2022-01-10,Standard Class,Corporate,South,Technology,Tablets,2334.8,3,0.1,647.67
+ORD-2023-101619,2022-05-22,Second Class,Consumer,East,Technology,Smartphones,1682.5,2,0.0,434.51
+ORD-2023-101620,2022-10-12,Same Day,Home Office,West,Technology,Keyboards,5059.93,3,0.0,1012.12
+ORD-2023-101621,2023-12-22,First Class,Consumer,South,Technology,Monitors,407.28,1,0.0,47.25
+ORD-2023-101622,2023-02-04,Standard Class,Corporate,South,Furniture,Desks,363.63,1,0.3,15.59
+ORD-2023-101623,2022-02-09,Standard Class,Consumer,South,Office Supplies,Envelopes,214.41,2,0.0,54.29
+ORD-2023-101624,2023-05-04,Standard Class,Home Office,West,Technology,Keyboards,418.26,1,0.1,65.56
+ORD-2023-101625,2023-04-04,Second Class,Consumer,East,Furniture,Desks,254.95,3,0.1,37.25
+ORD-2023-101626,2023-06-20,First Class,Corporate,South,Office Supplies,Envelopes,1085.15,16,0.0,280.49
+ORD-2023-101627,2023-01-20,Same Day,Corporate,South,Office Supplies,Envelopes,287.74,12,0.2,91.6
+ORD-2023-101628,2022-08-29,Same Day,Consumer,East,Furniture,Desks,1468.68,3,0.2,99.67
+ORD-2023-101629,2021-02-26,Second Class,Home Office,West,Technology,Laptops,959.09,1,0.1,246.54
+ORD-2023-101630,2021-07-04,First Class,Corporate,West,Office Supplies,Pens,178.91,4,0.0,60.98
+ORD-2023-101631,2021-11-28,Same Day,Consumer,Central,Technology,Tablets,771.59,3,0.3,94.38
+ORD-2023-101632,2022-01-22,Second Class,Consumer,East,Office Supplies,Paper,1113.67,17,0.2,255.95
+ORD-2023-101633,2022-11-16,Second Class,Corporate,Central,Furniture,Sofas,712.18,1,0.2,121.48
+ORD-2023-101634,2022-01-24,Standard Class,Consumer,Central,Office Supplies,Envelopes,152.45,5,0.1,31.23
+ORD-2023-101635,2021-04-27,Second Class,Corporate,East,Furniture,Desks,783.56,1,0.1,105.58
+ORD-2023-101636,2022-01-05,Same Day,Consumer,West,Office Supplies,Paper,804.3,10,0.0,189.4
+ORD-2023-101637,2021-09-25,Same Day,Home Office,West,Office Supplies,Pens,473.17,17,0.0,153.55
+ORD-2023-101638,2021-01-28,Second Class,Corporate,Central,Office Supplies,Envelopes,317.81,5,0.1,109.83
+ORD-2023-101639,2022-08-12,Standard Class,Consumer,East,Office Supplies,Envelopes,556.6,7,0.3,159.15
+ORD-2023-101640,2023-09-08,Second Class,Home Office,East,Furniture,Office Chairs,864.11,1,0.0,81.11
+ORD-2023-101641,2023-10-12,Second Class,Consumer,East,Office Supplies,Envelopes,746.13,13,0.0,218.53
+ORD-2023-101642,2022-03-04,Standard Class,Home Office,West,Technology,Tablets,3962.27,3,0.2,1084.8
+ORD-2023-101643,2021-11-14,Second Class,Corporate,West,Office Supplies,Staples,1172.65,13,0.1,256.38
+ORD-2023-101644,2022-02-28,Same Day,Home Office,West,Furniture,Bookcases,3291.01,4,0.0,298.77
+ORD-2023-101645,2021-11-02,Second Class,Consumer,West,Furniture,Office Chairs,1610.51,4,0.0,173.15
+ORD-2023-101646,2023-01-04,First Class,Consumer,South,Office Supplies,Envelopes,143.69,4,0.0,41.72
+ORD-2023-101647,2021-09-03,Second Class,Consumer,West,Office Supplies,Pens,259.27,7,0.2,68.93
+ORD-2023-101648,2021-03-15,First Class,Corporate,West,Office Supplies,Envelopes,1255.28,18,0.2,277.41
+ORD-2023-101649,2023-08-03,Standard Class,Consumer,West,Office Supplies,Binders,235.9,8,0.0,62.54
+ORD-2023-101650,2022-03-31,Second Class,Corporate,West,Furniture,Bookcases,654.33,4,0.1,28.2
+ORD-2023-101651,2023-06-20,Same Day,Consumer,South,Furniture,Bookcases,837.69,2,0.0,113.99
+ORD-2023-101652,2022-04-05,Same Day,Consumer,East,Furniture,Sofas,3238.26,4,0.0,523.35
+ORD-2023-101653,2022-06-12,Standard Class,Consumer,East,Office Supplies,Binders,1728.17,16,0.0,373.7
+ORD-2023-101654,2021-03-26,Second Class,Consumer,West,Technology,Tablets,879.13,2,0.1,134.11
+ORD-2023-101655,2021-11-15,Standard Class,Home Office,West,Technology,Tablets,5018.85,3,0.0,856.13
+ORD-2023-101656,2023-03-20,Same Day,Consumer,Central,Office Supplies,Staples,546.69,5,0.0,89.18
+ORD-2023-101657,2022-04-19,Second Class,Consumer,East,Furniture,Desks,184.18,1,0.0,30.81
+ORD-2023-101658,2022-02-06,Same Day,Home Office,Central,Technology,Smartphones,2951.28,3,0.3,413.27
+ORD-2023-101659,2022-04-29,Same Day,Consumer,South,Furniture,Tables,450.72,1,0.0,44.44
+ORD-2023-101660,2021-05-26,Same Day,Consumer,South,Office Supplies,Envelopes,1061.96,12,0.1,241.79
+ORD-2023-101661,2023-04-30,Same Day,Consumer,West,Furniture,Bookcases,347.16,1,0.2,46.52
+ORD-2023-101662,2021-02-16,Standard Class,Consumer,West,Office Supplies,Binders,900.43,13,0.0,288.47
+ORD-2023-101663,2022-08-21,First Class,Consumer,East,Office Supplies,Envelopes,732.93,9,0.2,226.23
+ORD-2023-101664,2021-09-18,Second Class,Corporate,South,Office Supplies,Binders,274.55,6,0.1,95.94
+ORD-2023-101665,2023-03-29,First Class,Consumer,West,Technology,Smartphones,2156.8,2,0.0,287.73
+ORD-2023-101666,2022-10-24,Standard Class,Corporate,South,Furniture,Office Chairs,1427.7,2,0.2,150.76
+ORD-2023-101667,2023-01-24,Same Day,Consumer,Central,Office Supplies,Binders,36.32,1,0.0,12.16
+ORD-2023-101668,2022-02-06,First Class,Consumer,Central,Office Supplies,Paper,610.04,11,0.3,96.54
+ORD-2023-101669,2022-03-31,First Class,Home Office,East,Office Supplies,Binders,731.34,11,0.0,211.14
+ORD-2023-101670,2022-12-27,Standard Class,Consumer,West,Office Supplies,Envelopes,446.81,6,0.2,144.8
+ORD-2023-101671,2021-06-03,First Class,Corporate,East,Technology,Monitors,2513.37,2,0.0,449.66
+ORD-2023-101672,2023-01-28,First Class,Consumer,West,Furniture,Sofas,207.63,2,0.0,22.48
+ORD-2023-101673,2023-10-18,Standard Class,Consumer,Central,Office Supplies,Envelopes,182.4,4,0.3,33.94
+ORD-2023-101674,2021-05-11,First Class,Consumer,East,Furniture,Office Chairs,561.7,2,0.0,66.09
+ORD-2023-101675,2022-05-16,Standard Class,Corporate,West,Office Supplies,Paper,535.68,15,0.3,180.62
+ORD-2023-101676,2021-06-28,First Class,Consumer,South,Office Supplies,Pens,295.18,3,0.0,75.34
+ORD-2023-101677,2023-09-17,Second Class,Corporate,Central,Office Supplies,Pens,29.88,5,0.0,9.83
+ORD-2023-101678,2022-10-30,First Class,Consumer,West,Technology,Smartphones,325.94,1,0.3,70.27
+ORD-2023-101679,2021-02-01,First Class,Home Office,South,Office Supplies,Binders,1217.24,13,0.0,343.8
+ORD-2023-101680,2021-05-12,Standard Class,Consumer,Central,Furniture,Bookcases,2342.16,4,0.3,322.87
+ORD-2023-101681,2022-10-16,First Class,Consumer,East,Technology,Smartphones,1096.17,1,0.1,151.24
+ORD-2023-101682,2022-01-01,Standard Class,Consumer,Central,Furniture,Office Chairs,1768.18,4,0.0,252.39
+ORD-2023-101683,2023-08-10,Same Day,Consumer,Central,Furniture,Sofas,1191.9,3,0.0,75.92
+ORD-2023-101684,2021-11-14,Same Day,Consumer,Central,Office Supplies,Paper,260.9,4,0.0,68.34
+ORD-2023-101685,2021-04-07,First Class,Consumer,West,Office Supplies,Staples,371.12,18,0.1,71.56
+ORD-2023-101686,2021-09-30,First Class,Consumer,West,Technology,Tablets,1549.73,2,0.0,312.0
+ORD-2023-101687,2021-09-07,First Class,Consumer,West,Furniture,Tables,167.21,1,0.2,25.31
+ORD-2023-101688,2023-07-29,Second Class,Corporate,South,Furniture,Tables,127.68,1,0.0,19.52
+ORD-2023-101689,2022-12-01,Same Day,Home Office,West,Technology,Tablets,819.7,1,0.0,223.5
+ORD-2023-101690,2022-07-29,First Class,Consumer,East,Technology,Keyboards,2232.69,3,0.3,624.43
+ORD-2023-101691,2023-09-05,Second Class,Home Office,Central,Furniture,Office Chairs,589.49,2,0.3,62.67
+ORD-2023-101692,2023-05-26,Standard Class,Consumer,Central,Furniture,Sofas,1089.57,4,0.1,93.39
+ORD-2023-101693,2022-02-02,Same Day,Corporate,South,Office Supplies,Envelopes,337.83,3,0.0,59.35
+ORD-2023-101694,2021-06-20,Second Class,Consumer,South,Office Supplies,Paper,148.39,11,0.0,29.2
+ORD-2023-101695,2022-06-17,Standard Class,Consumer,Central,Furniture,Bookcases,1241.43,3,0.0,111.66
+ORD-2023-101696,2022-08-11,Standard Class,Consumer,South,Office Supplies,Envelopes,90.34,1,0.0,20.81
+ORD-2023-101697,2023-09-07,Second Class,Consumer,Central,Office Supplies,Binders,1074.96,15,0.3,330.14
+ORD-2023-101698,2021-09-08,Same Day,Consumer,South,Office Supplies,Pens,396.2,9,0.1,72.14
+ORD-2023-101699,2023-02-05,Same Day,Home Office,West,Office Supplies,Paper,260.29,11,0.0,53.57
+ORD-2023-101700,2022-06-16,Second Class,Consumer,East,Technology,Laptops,2006.19,2,0.2,218.89
+ORD-2023-101701,2023-12-05,First Class,Consumer,Central,Office Supplies,Staples,122.28,2,0.0,33.97
+ORD-2023-101702,2021-10-21,First Class,Consumer,South,Office Supplies,Paper,708.11,12,0.0,154.11
+ORD-2023-101703,2021-01-25,Standard Class,Home Office,West,Furniture,Bookcases,390.6,2,0.1,28.07
+ORD-2023-101704,2023-12-09,First Class,Corporate,West,Technology,Keyboards,2774.94,3,0.1,589.82
+ORD-2023-101705,2023-07-13,First Class,Consumer,West,Office Supplies,Staples,12.44,2,0.0,3.67
+ORD-2023-101706,2021-11-03,Standard Class,Corporate,East,Furniture,Sofas,2452.6,4,0.2,323.4
+ORD-2023-101707,2021-12-19,Standard Class,Home Office,West,Office Supplies,Staples,73.27,16,0.3,19.56
+ORD-2023-101708,2022-11-23,First Class,Consumer,West,Technology,Tablets,809.37,1,0.2,123.38
+ORD-2023-101709,2022-08-03,Second Class,Corporate,East,Furniture,Bookcases,1923.74,3,0.0,108.43
+ORD-2023-101710,2021-11-08,Second Class,Corporate,West,Technology,Tablets,2023.04,3,0.0,332.02
+ORD-2023-101711,2022-03-15,Second Class,Consumer,East,Office Supplies,Pens,287.88,16,0.1,61.73
+ORD-2023-101712,2021-03-25,First Class,Consumer,Central,Furniture,Tables,1124.06,2,0.1,89.88
+ORD-2023-101713,2021-03-08,Same Day,Consumer,Central,Office Supplies,Envelopes,1837.75,19,0.0,533.19
+ORD-2023-101714,2021-02-07,Same Day,Home Office,Central,Office Supplies,Staples,127.39,3,0.0,30.27
+ORD-2023-101715,2023-09-07,Same Day,Consumer,East,Office Supplies,Binders,227.49,8,0.1,35.12
+ORD-2023-101716,2023-05-15,Standard Class,Home Office,East,Office Supplies,Binders,1150.62,18,0.3,313.19
+ORD-2023-101717,2022-07-31,First Class,Corporate,West,Technology,Smartphones,1225.52,3,0.1,284.9
+ORD-2023-101718,2022-11-04,Same Day,Consumer,Central,Office Supplies,Staples,176.21,2,0.0,26.68
+ORD-2023-101719,2022-01-27,First Class,Corporate,East,Technology,Monitors,2224.31,2,0.2,378.59
+ORD-2023-101720,2023-11-18,Standard Class,Home Office,West,Furniture,Sofas,1546.79,3,0.2,189.5
+ORD-2023-101721,2023-05-12,Second Class,Corporate,West,Office Supplies,Paper,1570.63,15,0.0,463.17
+ORD-2023-101722,2022-10-29,Second Class,Consumer,East,Furniture,Desks,341.29,4,0.0,47.48
+ORD-2023-101723,2021-10-22,Standard Class,Consumer,West,Furniture,Tables,1597.0,2,0.1,83.44
+ORD-2023-101724,2021-11-08,Same Day,Home Office,West,Furniture,Bookcases,1232.47,2,0.0,220.43
+ORD-2023-101725,2023-01-05,Second Class,Corporate,Central,Furniture,Tables,2431.12,4,0.0,353.94
+ORD-2023-101726,2022-04-13,First Class,Home Office,Central,Furniture,Sofas,1715.54,3,0.2,289.28
+ORD-2023-101727,2023-05-24,First Class,Consumer,East,Office Supplies,Envelopes,414.08,14,0.0,72.15
+ORD-2023-101728,2023-09-08,Same Day,Consumer,Central,Technology,Keyboards,793.95,1,0.1,103.26
+ORD-2023-101729,2023-10-29,First Class,Corporate,Central,Furniture,Tables,325.26,1,0.2,41.87
+ORD-2023-101730,2021-01-14,Standard Class,Consumer,East,Furniture,Sofas,926.75,2,0.2,116.25
+ORD-2023-101731,2023-07-13,First Class,Consumer,West,Office Supplies,Pens,145.43,2,0.2,35.26
+ORD-2023-101732,2023-02-13,Standard Class,Corporate,West,Office Supplies,Envelopes,234.12,13,0.1,67.0
+ORD-2023-101733,2023-08-13,Second Class,Consumer,West,Office Supplies,Binders,121.56,3,0.0,29.3
+ORD-2023-101734,2022-06-21,Standard Class,Home Office,West,Furniture,Desks,2773.61,4,0.1,236.73
+ORD-2023-101735,2023-12-07,Same Day,Consumer,East,Office Supplies,Envelopes,1161.58,14,0.0,374.27
+ORD-2023-101736,2021-07-01,First Class,Home Office,East,Technology,Smartphones,2239.69,2,0.1,391.58
+ORD-2023-101737,2022-03-16,Second Class,Consumer,Central,Office Supplies,Paper,9.29,1,0.0,2.83
+ORD-2023-101738,2021-09-26,Same Day,Home Office,East,Technology,Laptops,693.91,1,0.1,105.86
+ORD-2023-101739,2021-02-05,Standard Class,Corporate,South,Furniture,Tables,1762.55,3,0.0,301.39
+ORD-2023-101740,2023-12-20,Same Day,Consumer,East,Technology,Laptops,1297.21,2,0.0,343.33
+ORD-2023-101741,2023-04-14,Same Day,Corporate,West,Technology,Monitors,4355.44,3,0.0,561.27
+ORD-2023-101742,2022-12-17,First Class,Consumer,Central,Office Supplies,Binders,492.32,16,0.2,125.09
+ORD-2023-101743,2021-03-21,Standard Class,Corporate,East,Furniture,Office Chairs,3398.97,4,0.0,236.39
+ORD-2023-101744,2021-09-12,Same Day,Home Office,East,Office Supplies,Pens,113.4,14,0.1,30.52
+ORD-2023-101745,2023-01-21,First Class,Home Office,West,Technology,Smartphones,3949.82,3,0.0,940.65
+ORD-2023-101746,2021-08-26,Second Class,Consumer,Central,Office Supplies,Staples,184.59,2,0.0,40.95
+ORD-2023-101747,2022-01-07,First Class,Corporate,West,Furniture,Sofas,775.95,2,0.1,50.56
+ORD-2023-101748,2022-04-12,Standard Class,Home Office,West,Office Supplies,Envelopes,414.38,17,0.2,100.02
+ORD-2023-101749,2022-12-30,Standard Class,Home Office,South,Office Supplies,Pens,610.17,19,0.1,199.92
+ORD-2023-101750,2021-07-18,Second Class,Consumer,West,Furniture,Office Chairs,1196.45,2,0.0,172.6
+ORD-2023-101751,2023-12-09,Second Class,Home Office,West,Furniture,Desks,1099.95,2,0.1,79.86
+ORD-2023-101752,2023-03-14,Second Class,Corporate,West,Office Supplies,Paper,452.05,9,0.0,90.46
+ORD-2023-101753,2023-06-08,Second Class,Consumer,East,Furniture,Desks,501.34,3,0.2,63.19
+ORD-2023-101754,2023-06-18,Same Day,Corporate,Central,Technology,Keyboards,1331.76,3,0.0,237.44
+ORD-2023-101755,2023-03-13,Second Class,Corporate,East,Office Supplies,Binders,713.64,16,0.0,209.15
+ORD-2023-101756,2021-03-17,Same Day,Consumer,West,Office Supplies,Binders,628.92,6,0.0,202.72
+ORD-2023-101757,2021-07-05,Standard Class,Consumer,Central,Furniture,Tables,3149.98,4,0.0,325.49
+ORD-2023-101758,2023-04-04,Same Day,Consumer,East,Office Supplies,Pens,178.68,14,0.0,60.18
+ORD-2023-101759,2023-04-28,Second Class,Corporate,East,Furniture,Office Chairs,405.7,2,0.0,47.83
+ORD-2023-101760,2021-11-25,Second Class,Consumer,West,Technology,Tablets,3584.65,2,0.0,677.59
+ORD-2023-101761,2023-05-26,Second Class,Consumer,East,Furniture,Office Chairs,1174.28,2,0.3,54.76
+ORD-2023-101762,2021-12-22,Same Day,Home Office,West,Technology,Tablets,1514.6,2,0.1,247.81
+ORD-2023-101763,2021-11-09,Second Class,Consumer,East,Technology,Laptops,725.18,1,0.0,162.27
+ORD-2023-101764,2023-07-25,First Class,Consumer,West,Technology,Keyboards,1120.16,1,0.0,260.67
+ORD-2023-101765,2022-02-09,Same Day,Home Office,West,Office Supplies,Binders,1308.43,17,0.0,360.02
+ORD-2023-101766,2022-01-08,Same Day,Consumer,East,Technology,Tablets,3343.23,3,0.0,350.48
+ORD-2023-101767,2021-11-15,Same Day,Consumer,Central,Office Supplies,Binders,546.77,13,0.2,83.62
+ORD-2023-101768,2021-02-12,Standard Class,Consumer,East,Office Supplies,Pens,425.91,10,0.0,76.09
+ORD-2023-101769,2023-02-11,Second Class,Corporate,East,Technology,Laptops,3711.6,3,0.1,554.08
+ORD-2023-101770,2023-01-14,Same Day,Consumer,East,Furniture,Desks,966.05,2,0.0,45.46
+ORD-2023-101771,2021-04-03,Second Class,Home Office,West,Furniture,Office Chairs,1014.28,4,0.0,116.93
+ORD-2023-101772,2023-01-01,First Class,Consumer,East,Office Supplies,Paper,46.57,1,0.0,11.53
+ORD-2023-101773,2022-03-17,Second Class,Consumer,East,Technology,Tablets,3334.43,2,0.0,527.21
+ORD-2023-101774,2022-12-06,Standard Class,Home Office,South,Technology,Laptops,3051.17,3,0.0,472.92
+ORD-2023-101775,2023-06-20,First Class,Consumer,West,Office Supplies,Pens,1024.94,10,0.1,155.3
+ORD-2023-101776,2021-09-05,Second Class,Home Office,South,Office Supplies,Pens,442.08,5,0.0,152.48
+ORD-2023-101777,2021-02-18,Standard Class,Consumer,East,Technology,Monitors,1405.91,2,0.0,214.4
+ORD-2023-101778,2021-02-10,Same Day,Corporate,South,Furniture,Sofas,1504.66,2,0.0,206.88
+ORD-2023-101779,2023-03-28,Same Day,Corporate,East,Technology,Monitors,397.76,1,0.3,57.49
+ORD-2023-101780,2022-02-23,First Class,Corporate,Central,Office Supplies,Staples,588.81,6,0.0,124.79
+ORD-2023-101781,2022-12-02,Second Class,Consumer,South,Office Supplies,Staples,977.27,11,0.2,257.4
+ORD-2023-101782,2023-07-10,Same Day,Corporate,Central,Office Supplies,Binders,740.87,10,0.2,164.6
+ORD-2023-101783,2022-09-05,Second Class,Consumer,South,Technology,Smartphones,2374.51,2,0.0,324.34
+ORD-2023-101784,2023-08-24,First Class,Corporate,West,Furniture,Bookcases,1472.57,4,0.0,113.52
+ORD-2023-101785,2021-09-24,Second Class,Consumer,East,Office Supplies,Staples,1902.93,16,0.0,395.41
+ORD-2023-101786,2023-06-15,Standard Class,Home Office,Central,Office Supplies,Envelopes,923.4,11,0.2,198.95
+ORD-2023-101787,2022-10-13,Standard Class,Corporate,West,Furniture,Bookcases,1092.81,2,0.0,126.66
+ORD-2023-101788,2022-03-12,Same Day,Consumer,West,Office Supplies,Paper,125.77,4,0.0,35.35
+ORD-2023-101789,2021-12-13,Same Day,Consumer,South,Office Supplies,Staples,1377.42,17,0.3,210.49
+ORD-2023-101790,2023-02-26,Same Day,Corporate,East,Furniture,Tables,524.77,3,0.3,75.83
+ORD-2023-101791,2022-04-18,Standard Class,Consumer,West,Office Supplies,Paper,78.7,1,0.0,13.57
+ORD-2023-101792,2021-04-24,Second Class,Consumer,South,Furniture,Bookcases,651.55,1,0.1,40.47
+ORD-2023-101793,2023-02-12,Second Class,Home Office,West,Office Supplies,Pens,427.05,19,0.0,68.86
+ORD-2023-101794,2022-03-02,Second Class,Corporate,Central,Technology,Tablets,845.03,1,0.0,181.34
+ORD-2023-101795,2021-08-27,Same Day,Consumer,West,Furniture,Sofas,2719.65,4,0.1,216.23
+ORD-2023-101796,2023-09-23,Standard Class,Home Office,West,Office Supplies,Binders,306.24,6,0.1,100.06
+ORD-2023-101797,2022-09-05,Second Class,Corporate,Central,Furniture,Desks,105.78,1,0.1,18.89
+ORD-2023-101798,2022-01-17,Second Class,Consumer,East,Furniture,Sofas,2234.67,4,0.0,330.32
+ORD-2023-101799,2021-09-10,Same Day,Consumer,Central,Office Supplies,Paper,458.15,9,0.0,157.4
+ORD-2023-101800,2021-05-16,Second Class,Corporate,West,Office Supplies,Staples,454.05,9,0.2,141.17
+ORD-2023-101801,2023-11-02,Same Day,Consumer,East,Office Supplies,Binders,286.42,19,0.3,69.97
+ORD-2023-101802,2023-02-22,Same Day,Consumer,Central,Technology,Tablets,2877.9,3,0.1,653.66
+ORD-2023-101803,2022-12-29,First Class,Consumer,South,Office Supplies,Paper,1285.8,15,0.1,365.83
+ORD-2023-101804,2021-09-16,First Class,Consumer,East,Office Supplies,Pens,76.57,7,0.0,22.77
+ORD-2023-101805,2023-10-09,Same Day,Corporate,East,Office Supplies,Pens,517.44,7,0.0,120.42
+ORD-2023-101806,2023-03-16,Second Class,Consumer,East,Office Supplies,Envelopes,1161.61,13,0.2,237.35
+ORD-2023-101807,2022-11-06,Second Class,Corporate,South,Technology,Monitors,4942.81,3,0.0,1213.26
+ORD-2023-101808,2023-02-14,Same Day,Corporate,South,Office Supplies,Binders,32.94,2,0.2,6.23
+ORD-2023-101809,2022-12-28,Same Day,Consumer,West,Technology,Laptops,3406.4,3,0.1,595.39
+ORD-2023-101810,2021-11-18,First Class,Corporate,Central,Technology,Laptops,951.42,3,0.2,170.62
+ORD-2023-101811,2022-07-05,Same Day,Consumer,West,Office Supplies,Pens,1033.9,19,0.0,257.58
+ORD-2023-101812,2023-12-13,Second Class,Consumer,West,Office Supplies,Binders,287.75,6,0.0,54.53
+ORD-2023-101813,2023-03-29,Second Class,Corporate,West,Office Supplies,Binders,1005.08,9,0.0,271.61
+ORD-2023-101814,2021-01-13,Standard Class,Consumer,East,Furniture,Sofas,2357.32,4,0.0,340.81
+ORD-2023-101815,2021-05-16,Same Day,Corporate,West,Furniture,Sofas,233.01,2,0.2,25.85
+ORD-2023-101816,2021-10-23,Same Day,Consumer,South,Furniture,Tables,320.16,2,0.0,29.0
+ORD-2023-101817,2022-12-18,Same Day,Consumer,West,Furniture,Desks,577.15,2,0.0,37.59
+ORD-2023-101818,2022-02-23,Standard Class,Consumer,South,Office Supplies,Paper,78.14,11,0.1,19.25
+ORD-2023-101819,2022-07-20,First Class,Corporate,Central,Furniture,Desks,1591.98,2,0.0,187.01
+ORD-2023-101820,2023-07-15,Same Day,Consumer,East,Furniture,Bookcases,469.65,1,0.0,45.94
+ORD-2023-101821,2023-02-07,First Class,Consumer,East,Furniture,Tables,281.93,4,0.2,29.19
+ORD-2023-101822,2023-09-13,Standard Class,Consumer,West,Furniture,Sofas,309.9,1,0.1,25.13
+ORD-2023-101823,2023-04-18,Standard Class,Home Office,Central,Office Supplies,Envelopes,774.07,15,0.0,219.83
+ORD-2023-101824,2022-10-18,Second Class,Consumer,Central,Furniture,Tables,1420.88,4,0.2,137.72
+ORD-2023-101825,2023-10-26,Second Class,Corporate,Central,Office Supplies,Staples,442.17,5,0.0,101.24
+ORD-2023-101826,2023-06-25,Standard Class,Home Office,West,Office Supplies,Envelopes,994.69,12,0.2,218.06
+ORD-2023-101827,2023-10-05,Same Day,Consumer,Central,Technology,Tablets,2181.59,2,0.1,314.68
+ORD-2023-101828,2023-07-27,First Class,Consumer,East,Office Supplies,Envelopes,675.83,8,0.2,124.26
+ORD-2023-101829,2021-07-16,Second Class,Corporate,East,Office Supplies,Paper,247.15,19,0.1,58.05
+ORD-2023-101830,2022-02-20,First Class,Consumer,West,Furniture,Bookcases,958.95,2,0.3,106.88
+ORD-2023-101831,2021-04-17,Second Class,Consumer,East,Technology,Smartphones,2591.67,3,0.0,573.17
+ORD-2023-101832,2022-05-20,Second Class,Corporate,East,Office Supplies,Paper,44.02,4,0.1,9.85
+ORD-2023-101833,2022-04-28,Second Class,Home Office,West,Office Supplies,Paper,230.7,3,0.0,63.34
+ORD-2023-101834,2023-05-12,Second Class,Consumer,West,Office Supplies,Binders,495.5,7,0.3,114.65
+ORD-2023-101835,2021-04-18,Second Class,Home Office,South,Furniture,Bookcases,1800.37,3,0.0,112.58
+ORD-2023-101836,2021-01-29,Same Day,Corporate,Central,Technology,Smartphones,625.47,1,0.3,99.4
+ORD-2023-101837,2021-12-22,Standard Class,Corporate,South,Furniture,Sofas,1528.43,3,0.0,143.1
+ORD-2023-101838,2021-01-03,Same Day,Consumer,West,Office Supplies,Pens,102.06,2,0.2,15.31
+ORD-2023-101839,2022-10-28,Standard Class,Corporate,South,Technology,Laptops,2870.82,2,0.2,802.18
+ORD-2023-101840,2023-03-12,First Class,Home Office,West,Office Supplies,Binders,1295.41,14,0.1,325.14
+ORD-2023-101841,2023-07-19,Standard Class,Consumer,South,Technology,Keyboards,376.93,1,0.1,95.53
+ORD-2023-101842,2022-07-26,Standard Class,Corporate,South,Furniture,Sofas,2082.58,4,0.1,135.86
+ORD-2023-101843,2023-01-19,First Class,Corporate,East,Furniture,Office Chairs,3131.94,4,0.1,219.48
+ORD-2023-101844,2022-05-28,Same Day,Home Office,East,Office Supplies,Pens,568.0,12,0.1,90.61
+ORD-2023-101845,2023-11-07,First Class,Consumer,East,Technology,Tablets,1108.89,1,0.0,161.98
+ORD-2023-101846,2022-09-13,Second Class,Corporate,East,Furniture,Office Chairs,302.71,1,0.0,21.78
+ORD-2023-101847,2021-03-25,Same Day,Home Office,East,Technology,Tablets,1522.54,3,0.3,348.34
+ORD-2023-101848,2023-08-01,First Class,Corporate,Central,Office Supplies,Paper,476.87,16,0.0,84.94
+ORD-2023-101849,2022-11-06,First Class,Corporate,East,Office Supplies,Envelopes,88.51,4,0.1,21.28
+ORD-2023-101850,2023-03-31,First Class,Corporate,South,Office Supplies,Paper,91.16,2,0.3,25.12
+ORD-2023-101851,2023-12-31,Second Class,Consumer,East,Furniture,Tables,2082.14,3,0.0,320.29
+ORD-2023-101852,2022-08-27,First Class,Home Office,West,Furniture,Desks,2661.77,3,0.0,436.26
+ORD-2023-101853,2022-06-23,First Class,Corporate,East,Furniture,Bookcases,2673.52,4,0.0,154.12
+ORD-2023-101854,2021-11-13,Standard Class,Home Office,West,Office Supplies,Binders,138.19,4,0.1,33.87
+ORD-2023-101855,2022-10-04,Same Day,Consumer,Central,Office Supplies,Binders,878.71,14,0.0,262.1
+ORD-2023-101856,2021-10-19,First Class,Consumer,South,Office Supplies,Pens,831.15,16,0.0,265.29
+ORD-2023-101857,2023-05-30,Same Day,Consumer,South,Office Supplies,Envelopes,119.62,2,0.0,30.04
+ORD-2023-101858,2021-09-09,Second Class,Consumer,East,Technology,Keyboards,362.1,1,0.2,71.76
+ORD-2023-101859,2021-03-24,Standard Class,Consumer,West,Furniture,Bookcases,1530.09,2,0.0,241.67
+ORD-2023-101860,2021-07-31,Second Class,Corporate,Central,Office Supplies,Envelopes,891.54,15,0.0,161.16
+ORD-2023-101861,2023-03-31,Same Day,Consumer,Central,Office Supplies,Envelopes,324.11,5,0.2,82.86
+ORD-2023-101862,2022-09-10,Same Day,Corporate,West,Furniture,Sofas,3127.6,4,0.0,436.17
+ORD-2023-101863,2022-04-02,Second Class,Home Office,Central,Furniture,Bookcases,810.76,3,0.2,73.72
+ORD-2023-101864,2021-06-28,Same Day,Corporate,West,Furniture,Tables,476.94,1,0.1,82.88
+ORD-2023-101865,2021-11-04,Second Class,Corporate,West,Technology,Smartphones,1310.38,3,0.3,141.79
+ORD-2023-101866,2023-08-25,Second Class,Corporate,South,Office Supplies,Binders,1487.8,16,0.2,505.95
+ORD-2023-101867,2022-02-13,Same Day,Home Office,Central,Office Supplies,Staples,1105.65,17,0.1,255.78
+ORD-2023-101868,2021-08-12,Same Day,Corporate,West,Furniture,Office Chairs,715.86,4,0.0,71.6
+ORD-2023-101869,2021-11-05,Standard Class,Home Office,West,Technology,Tablets,3919.56,3,0.2,983.54
+ORD-2023-101870,2023-07-26,First Class,Consumer,Central,Office Supplies,Staples,1310.65,12,0.0,433.33
+ORD-2023-101871,2021-12-25,Same Day,Corporate,Central,Office Supplies,Envelopes,144.71,3,0.0,30.11
+ORD-2023-101872,2021-05-10,Standard Class,Home Office,East,Office Supplies,Paper,864.99,10,0.0,147.28
+ORD-2023-101873,2022-07-13,First Class,Home Office,East,Furniture,Desks,1803.47,3,0.1,126.1
+ORD-2023-101874,2022-07-25,Standard Class,Home Office,West,Furniture,Tables,2357.87,4,0.0,145.89
+ORD-2023-101875,2022-09-21,Second Class,Corporate,South,Furniture,Tables,1961.18,4,0.3,195.77
+ORD-2023-101876,2023-07-22,First Class,Corporate,East,Office Supplies,Staples,1172.97,17,0.1,341.13
+ORD-2023-101877,2021-06-21,Standard Class,Consumer,South,Office Supplies,Envelopes,1019.61,18,0.0,352.41
+ORD-2023-101878,2023-11-10,Second Class,Consumer,South,Furniture,Sofas,1687.38,3,0.1,76.75
+ORD-2023-101879,2021-08-04,Same Day,Corporate,South,Furniture,Desks,1413.08,3,0.2,88.74
+ORD-2023-101880,2021-10-20,Standard Class,Consumer,South,Office Supplies,Paper,36.81,3,0.0,8.04
+ORD-2023-101881,2021-08-02,Same Day,Consumer,East,Technology,Smartphones,1421.17,2,0.2,273.89
+ORD-2023-101882,2022-11-08,First Class,Corporate,West,Furniture,Tables,1504.91,2,0.0,76.8
+ORD-2023-101883,2023-12-08,First Class,Home Office,Central,Office Supplies,Staples,639.26,12,0.1,157.33
+ORD-2023-101884,2022-12-26,Same Day,Corporate,Central,Office Supplies,Staples,1201.64,12,0.0,348.63
+ORD-2023-101885,2021-04-29,Standard Class,Consumer,South,Office Supplies,Pens,739.44,13,0.1,135.38
+ORD-2023-101886,2021-08-04,Same Day,Home Office,East,Furniture,Bookcases,423.09,2,0.0,67.31
+ORD-2023-101887,2021-03-19,Same Day,Home Office,South,Furniture,Sofas,932.92,2,0.0,41.54
+ORD-2023-101888,2021-05-30,First Class,Corporate,Central,Furniture,Desks,1493.23,2,0.0,183.28
+ORD-2023-101889,2023-06-19,Standard Class,Corporate,Central,Office Supplies,Staples,348.01,11,0.2,116.81
+ORD-2023-101890,2023-03-30,Second Class,Consumer,Central,Office Supplies,Paper,1786.37,17,0.0,538.46
+ORD-2023-101891,2022-12-26,First Class,Corporate,South,Office Supplies,Paper,296.52,7,0.0,70.86
+ORD-2023-101892,2021-06-04,First Class,Consumer,South,Office Supplies,Binders,950.87,9,0.1,239.58
+ORD-2023-101893,2021-04-10,Second Class,Consumer,Central,Office Supplies,Staples,406.52,12,0.0,113.6
+ORD-2023-101894,2022-09-13,Same Day,Consumer,East,Technology,Laptops,374.07,2,0.0,85.87
+ORD-2023-101895,2021-01-12,First Class,Home Office,West,Office Supplies,Binders,1000.37,14,0.0,200.91
+ORD-2023-101896,2023-03-07,Same Day,Home Office,South,Office Supplies,Binders,437.43,12,0.2,98.33
+ORD-2023-101897,2023-03-12,Same Day,Corporate,South,Furniture,Office Chairs,2539.19,4,0.0,383.98
+ORD-2023-101898,2023-11-20,Standard Class,Corporate,West,Office Supplies,Binders,712.19,18,0.0,220.95
+ORD-2023-101899,2021-02-12,Second Class,Consumer,Central,Technology,Smartphones,1014.9,3,0.1,147.77
+ORD-2023-101900,2022-01-22,First Class,Consumer,West,Office Supplies,Pens,56.54,11,0.1,12.56
+ORD-2023-101901,2021-01-02,Standard Class,Consumer,West,Furniture,Desks,713.64,4,0.0,81.24
+ORD-2023-101902,2021-12-29,First Class,Consumer,Central,Technology,Smartphones,3239.58,3,0.0,549.15
+ORD-2023-101903,2023-02-05,Second Class,Corporate,South,Technology,Keyboards,1030.65,1,0.3,257.05
+ORD-2023-101904,2021-09-14,Same Day,Corporate,Central,Office Supplies,Staples,257.56,6,0.1,87.71
+ORD-2023-101905,2021-09-07,Second Class,Consumer,Central,Office Supplies,Paper,200.54,12,0.0,58.04
+ORD-2023-101906,2023-09-11,Standard Class,Home Office,East,Furniture,Desks,1752.41,2,0.0,209.9
+ORD-2023-101907,2022-03-04,Standard Class,Home Office,East,Furniture,Bookcases,1634.0,4,0.0,230.03
+ORD-2023-101908,2022-12-05,Same Day,Home Office,South,Office Supplies,Binders,871.14,15,0.0,169.41
+ORD-2023-101909,2021-07-26,First Class,Consumer,West,Technology,Smartphones,3999.74,3,0.0,610.86
+ORD-2023-101910,2023-08-29,First Class,Home Office,West,Furniture,Desks,503.06,2,0.0,49.6
+ORD-2023-101911,2023-03-22,First Class,Consumer,East,Office Supplies,Binders,1309.59,13,0.0,295.3
+ORD-2023-101912,2023-08-14,Standard Class,Consumer,West,Technology,Monitors,2646.75,3,0.0,433.67
+ORD-2023-101913,2021-03-26,Same Day,Corporate,West,Technology,Smartphones,5150.13,3,0.0,1002.2
+ORD-2023-101914,2023-04-24,Standard Class,Corporate,Central,Office Supplies,Envelopes,227.63,4,0.3,69.48
+ORD-2023-101915,2023-03-22,Second Class,Consumer,West,Furniture,Office Chairs,692.89,3,0.2,103.4
+ORD-2023-101916,2022-01-02,Second Class,Consumer,Central,Technology,Smartphones,3249.89,3,0.0,440.86
+ORD-2023-101917,2022-07-01,First Class,Home Office,East,Office Supplies,Paper,1440.67,18,0.0,475.05
+ORD-2023-101918,2022-10-05,Second Class,Consumer,South,Technology,Tablets,1540.85,1,0.0,254.61
+ORD-2023-101919,2021-08-31,Same Day,Consumer,Central,Furniture,Tables,1565.27,4,0.0,86.71
+ORD-2023-101920,2023-12-17,Same Day,Consumer,East,Furniture,Bookcases,649.3,2,0.0,99.58
+ORD-2023-101921,2023-06-15,Same Day,Home Office,Central,Technology,Tablets,1142.58,1,0.0,189.95
+ORD-2023-101922,2021-02-26,Same Day,Consumer,Central,Technology,Tablets,2833.06,2,0.0,283.89
+ORD-2023-101923,2022-09-14,First Class,Consumer,Central,Office Supplies,Staples,971.95,18,0.2,264.08
+ORD-2023-101924,2021-02-02,Same Day,Corporate,West,Technology,Keyboards,2945.54,3,0.0,586.12
+ORD-2023-101925,2023-02-26,Standard Class,Consumer,West,Furniture,Desks,774.86,3,0.0,138.35
+ORD-2023-101926,2023-01-30,Standard Class,Corporate,West,Technology,Laptops,1311.64,1,0.1,293.45
+ORD-2023-101927,2022-12-04,Standard Class,Consumer,East,Furniture,Office Chairs,456.81,2,0.0,60.22
+ORD-2023-101928,2023-02-24,Second Class,Corporate,South,Furniture,Desks,161.14,2,0.3,11.54
+ORD-2023-101929,2023-12-24,First Class,Corporate,South,Technology,Monitors,2448.47,2,0.0,354.42
+ORD-2023-101930,2022-06-10,Second Class,Consumer,South,Technology,Smartphones,5230.16,3,0.0,1233.91
+ORD-2023-101931,2022-06-06,Second Class,Corporate,Central,Technology,Keyboards,3877.06,3,0.1,620.15
+ORD-2023-101932,2021-06-04,Standard Class,Consumer,West,Office Supplies,Staples,309.49,8,0.3,56.39
+ORD-2023-101933,2023-04-29,Same Day,Corporate,West,Office Supplies,Paper,246.76,3,0.0,80.59
+ORD-2023-101934,2022-09-01,Standard Class,Consumer,East,Technology,Keyboards,1148.65,3,0.0,224.53
+ORD-2023-101935,2021-11-20,Second Class,Consumer,South,Furniture,Tables,792.13,1,0.1,66.9
+ORD-2023-101936,2022-08-22,Same Day,Corporate,West,Technology,Tablets,1220.21,2,0.0,129.31
+ORD-2023-101937,2022-06-17,Same Day,Home Office,Central,Office Supplies,Pens,1485.53,18,0.0,365.3
+ORD-2023-101938,2021-03-21,Same Day,Consumer,East,Technology,Tablets,128.58,1,0.2,22.52
+ORD-2023-101939,2021-11-23,Same Day,Home Office,West,Furniture,Sofas,1638.33,3,0.1,118.29
+ORD-2023-101940,2021-01-21,Same Day,Consumer,Central,Technology,Monitors,5328.32,3,0.0,729.85
+ORD-2023-101941,2021-08-10,First Class,Consumer,East,Furniture,Sofas,670.47,2,0.0,91.62
+ORD-2023-101942,2023-12-27,Same Day,Consumer,East,Office Supplies,Staples,587.49,16,0.2,149.94
+ORD-2023-101943,2021-03-01,First Class,Home Office,West,Furniture,Desks,536.28,2,0.1,82.2
+ORD-2023-101944,2023-10-06,First Class,Consumer,West,Furniture,Sofas,385.9,3,0.1,47.52
+ORD-2023-101945,2022-11-22,First Class,Home Office,West,Office Supplies,Binders,633.0,18,0.0,146.47
+ORD-2023-101946,2021-02-22,Standard Class,Corporate,East,Office Supplies,Paper,273.89,7,0.1,51.23
+ORD-2023-101947,2022-12-06,Same Day,Consumer,South,Office Supplies,Pens,770.16,17,0.1,213.17
+ORD-2023-101948,2021-09-27,Standard Class,Consumer,South,Office Supplies,Binders,831.13,16,0.3,218.1
+ORD-2023-101949,2023-07-28,Second Class,Consumer,Central,Furniture,Tables,1425.19,3,0.1,191.91
+ORD-2023-101950,2021-02-14,Second Class,Corporate,West,Office Supplies,Paper,1525.65,19,0.2,389.9
+ORD-2023-101951,2022-12-26,Same Day,Corporate,Central,Office Supplies,Pens,682.69,9,0.3,209.03
+ORD-2023-101952,2023-05-13,First Class,Consumer,West,Technology,Laptops,274.05,2,0.3,63.31
+ORD-2023-101953,2023-03-14,First Class,Home Office,South,Furniture,Bookcases,1051.94,2,0.1,138.15
+ORD-2023-101954,2022-06-29,Same Day,Home Office,West,Office Supplies,Envelopes,73.42,1,0.0,21.41
+ORD-2023-101955,2022-12-22,Standard Class,Consumer,Central,Office Supplies,Staples,347.01,18,0.0,106.54
+ORD-2023-101956,2022-02-08,First Class,Corporate,East,Technology,Tablets,1089.57,1,0.2,181.31
+ORD-2023-101957,2021-02-06,First Class,Consumer,South,Office Supplies,Pens,749.15,10,0.0,251.32
+ORD-2023-101958,2022-05-03,Standard Class,Corporate,South,Furniture,Tables,218.58,1,0.0,23.95
+ORD-2023-101959,2021-02-23,Same Day,Consumer,East,Furniture,Desks,2113.93,3,0.1,167.05
+ORD-2023-101960,2021-03-27,First Class,Home Office,South,Furniture,Sofas,2144.72,4,0.2,104.2
+ORD-2023-101961,2023-12-19,Same Day,Corporate,West,Technology,Smartphones,542.37,2,0.0,143.49
+ORD-2023-101962,2021-05-20,Same Day,Corporate,South,Technology,Laptops,788.14,1,0.2,100.34
+ORD-2023-101963,2023-08-19,Second Class,Corporate,South,Technology,Keyboards,778.75,1,0.0,173.54
+ORD-2023-101964,2023-02-12,Same Day,Corporate,East,Furniture,Bookcases,248.5,2,0.3,43.16
+ORD-2023-101965,2021-03-07,Second Class,Consumer,West,Office Supplies,Envelopes,98.52,14,0.0,21.87
+ORD-2023-101966,2021-06-16,First Class,Consumer,Central,Office Supplies,Pens,205.74,4,0.2,46.54
+ORD-2023-101967,2023-08-22,First Class,Consumer,Central,Furniture,Bookcases,487.98,3,0.0,87.12
+ORD-2023-101968,2021-12-24,Same Day,Consumer,East,Furniture,Tables,558.37,2,0.0,29.77
+ORD-2023-101969,2021-07-01,Standard Class,Home Office,Central,Technology,Keyboards,388.01,1,0.0,51.1
+ORD-2023-101970,2022-01-11,Same Day,Consumer,Central,Office Supplies,Pens,406.7,8,0.2,107.32
+ORD-2023-101971,2021-02-27,Same Day,Consumer,Central,Furniture,Tables,1641.57,2,0.0,292.44
+ORD-2023-101972,2022-09-22,First Class,Consumer,Central,Furniture,Tables,1262.28,3,0.0,135.95
+ORD-2023-101973,2023-03-22,First Class,Corporate,West,Office Supplies,Binders,401.95,4,0.0,108.15
+ORD-2023-101974,2023-06-13,Same Day,Consumer,Central,Furniture,Tables,594.78,1,0.1,60.36
+ORD-2023-101975,2022-08-04,Standard Class,Consumer,East,Office Supplies,Binders,1388.83,17,0.0,327.51
+ORD-2023-101976,2021-09-23,Second Class,Corporate,West,Office Supplies,Staples,516.97,14,0.0,125.84
+ORD-2023-101977,2022-10-31,Second Class,Consumer,West,Technology,Monitors,945.88,2,0.3,259.99
+ORD-2023-101978,2021-08-17,Second Class,Consumer,South,Technology,Smartphones,1053.24,1,0.2,232.61
+ORD-2023-101979,2021-01-31,Standard Class,Consumer,East,Technology,Keyboards,1784.66,2,0.0,451.11
+ORD-2023-101980,2021-05-06,Same Day,Consumer,Central,Furniture,Tables,931.97,2,0.3,155.36
+ORD-2023-101981,2023-10-05,First Class,Consumer,East,Office Supplies,Pens,872.58,16,0.0,140.25
+ORD-2023-101982,2023-11-25,Same Day,Consumer,South,Technology,Tablets,713.33,1,0.0,72.32
+ORD-2023-101983,2023-12-23,Same Day,Corporate,South,Furniture,Office Chairs,1166.16,2,0.0,197.31
+ORD-2023-101984,2023-10-30,First Class,Corporate,East,Office Supplies,Binders,458.63,19,0.0,160.36
+ORD-2023-101985,2022-03-21,Same Day,Consumer,West,Technology,Keyboards,223.95,1,0.0,41.61
+ORD-2023-101986,2021-01-23,First Class,Consumer,West,Office Supplies,Pens,146.77,8,0.2,30.56
+ORD-2023-101987,2023-09-30,Same Day,Consumer,West,Office Supplies,Pens,762.86,9,0.1,168.47
+ORD-2023-101988,2021-04-25,Same Day,Corporate,West,Furniture,Desks,2862.47,4,0.1,472.72
+ORD-2023-101989,2022-03-12,Standard Class,Consumer,West,Furniture,Bookcases,1651.92,2,0.0,199.88
+ORD-2023-101990,2021-04-27,Same Day,Home Office,Central,Office Supplies,Envelopes,237.0,9,0.1,55.74
+ORD-2023-101991,2021-10-16,First Class,Corporate,South,Office Supplies,Binders,718.88,17,0.0,131.78
+ORD-2023-101992,2022-09-19,Same Day,Consumer,Central,Furniture,Desks,671.44,4,0.1,32.33
+ORD-2023-101993,2021-07-19,Standard Class,Corporate,West,Furniture,Sofas,641.49,4,0.0,61.07
+ORD-2023-101994,2023-04-14,Standard Class,Consumer,East,Office Supplies,Envelopes,119.01,2,0.1,33.33
+ORD-2023-101995,2023-11-19,Same Day,Consumer,South,Office Supplies,Staples,232.79,7,0.0,45.08
+ORD-2023-101996,2021-05-02,First Class,Home Office,West,Furniture,Office Chairs,990.35,3,0.0,128.52
+ORD-2023-101997,2023-05-26,Same Day,Consumer,West,Furniture,Office Chairs,1835.1,4,0.0,242.21
+ORD-2023-101998,2023-02-15,First Class,Home Office,East,Office Supplies,Binders,131.77,15,0.0,35.52
+ORD-2023-101999,2021-09-17,Standard Class,Home Office,Central,Furniture,Tables,847.28,4,0.1,131.34
